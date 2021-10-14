@@ -10,7 +10,9 @@ Choose a method and click “Try it out”:
 For the above method, insert valid search properties, e.g.:
 
 Click Execute:
+
 ![](https://github.com/danmarksmiljoeportal/DkJord/blob/master/Swagger/Pic7.jpg)
 
 Check the response:
+
 ![](https://github.com/danmarksmiljoeportal/DkJord/blob/master/Swagger/Pic8.jpg)
