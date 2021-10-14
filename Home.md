@@ -1,6 +1,6 @@
 # Purpose and Reading Guide
 
-Natur (a.k.a. "Naturdatabasen") collects and distributes information about nature observations and occurrences in Denmark. The information is retrieved from a variety of stakeholders including Miljøstyrelsen, the municipalities, private companies, and many others. Besides both a REST and SOAP endpoint, Naturdatabasen also offers a web site where users can analyze the collected data. [Click here](https://naturdata.miljoeportal.dk/) to read more.
+Natur (a.k.a. "Naturdatabasen") collects and distributes information about nature observations and occurrences in Denmark. The information is retrieved from a variety of stakeholders including Miljøstyrelsen, the municipalities, private companies, and many others. Besides both a REST and SOAP endpoint, Naturdatabasen also offers a web site where users can analyze the collected data. [Click here](https://naturdata.miljoeportal.dk/) to try it out.
 
 The REST API has predictable resource-oriented URLs, accepts form-encoded request bodies, returns JSON-encoded responses, and uses standard HTTP response codes, authentication, and verbs.
 
