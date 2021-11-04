@@ -9,10 +9,8 @@ Choose a method and click “Try it out”:
 
 For the above method, insert valid search properties, e.g.:
 
-Click Execute:
-
 ![](https://github.com/danmarksmiljoeportal/natur/blob/main/pic3.png)
 
-Check the response:
+Click Execute and check the response:
 
 ![](https://github.com/danmarksmiljoeportal/natur/blob/main/pic4.png)
