@@ -17,18 +17,21 @@ Click Execute and check the response:
 
 Let us look at 5 different methods and how you could potentially use swagger to test them.
 
-Example 1: Test
-//// Chinh fill in with example
+## Scenario 1: Testing POST /species/search
 
-Example 2: Test
-//// Chinh fill in with example
+### Example A: Search for .....
 
-Example 3: Test
-//// Chinh fill in with example
+### Example B: Search for .....
 
-Example 4: Test
-//// Chinh fill in with example
+### Example C: Search for .....
 
-Example 5: Test
-//// Chinh fill in with example
+## Example 2: Test POST /activity/search
+
+### Example A: Search for .....
+
+### Example B: Search for .....
+
+### Example C: Search for .....
+
+
 
