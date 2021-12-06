@@ -51,7 +51,7 @@ Let us look at 5 different methods and how you could potentially use swagger to 
 
 ## Example 2: Test POST /activity/search
 
-#### Example A: Search for the activities by `searchText' with the match exactly
+#### Example A: Search for the activities by `searchText` with the match exactly
 - Input
 ```
 {"includeShape":true,"includeTotal":true,"searchText":"\"Eng nord for Bjørnemosegård\"","shape":"","shapeSrId":25832,"locationName":"","activityId":0,"journalNumber":"","fromDate":"","toDate":"2021-12-06T16:59:59.000Z","programIds":[],"purposeIds":null,"authorityIds":[],"year":null,"mainAreaIds":null,"natureTypeIds":null,"biologicalStatusIndexes":[],"speciesIndexes":[],"structuralIndexes":[],"speciesListTypeIds":null,"speciesIds":[],"skip":0,"take":500}
