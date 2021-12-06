@@ -51,7 +51,16 @@ Let us look at 5 different methods and how you could potentially use swagger to 
 
 ## Example 2: Test POST /activity/search
 
-#### Example A: Search for .....
+#### Example A: Search for the activities by `searchText' with the match exactly
+- Input
+```
+{"includeShape":true,"includeTotal":true,"searchText":"\"Eng nord for Bjørnemosegård\"","shape":"","shapeSrId":25832,"locationName":"","activityId":0,"journalNumber":"","fromDate":"","toDate":"2021-12-06T16:59:59.000Z","programIds":[],"purposeIds":null,"authorityIds":[],"year":null,"mainAreaIds":null,"natureTypeIds":null,"biologicalStatusIndexes":[],"speciesIndexes":[],"structuralIndexes":[],"speciesListTypeIds":null,"speciesIds":[],"skip":0,"take":500}
+```
+
+- Output
+```
+{"total":1,"data":[{"id":917982,"activityTypeId":510,"activityTypeName":"§3 Besigtigelser  (Alle naturtyper, 2010-)","authorityId":479,"authorityName":"Svendborg Kommune","startDateTime":"2021-11-26T00:00:00","locationName":"Eng nord for Bjørnemosegård","journalNr":null,"shape":"POLYGON ((605869.76947639673 6102783.3171001943, 605947.604307357 6102690.5550413793, 606150.72122924612 6102817.96959343, 606000.38272013131 6102802.5092502944, 605893.75966402143 6102787.5820224388, 605869.76947639673 6102783.3171001943))"}]}
+```
 
 #### Example B: Search for .....
 
