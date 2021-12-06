@@ -39,7 +39,15 @@ Let us look at 5 different methods and how you could potentially use swagger to 
 {"total":1,"data":[{"id":5749,"name":"Bittersød natskygge","latinName":"Solanum dulcamara"}]}
 ```
 
-#### Example C: Search for .....
+#### Example C: Search for the species by `speciesListTypeIds` with `Fredede arter` and  `shape` - Selected polygon (the max area of the polygon is 50km2)
+- Input
+```
+{"speciesListTypeIds":[542],"searchText":"","shape":"POLYGON((498735.5669958692 6240459.802312614,498735.5669958692 6235593.267937614,505548.7044958692 6235593.267937614,505548.7044958692 6240459.802312614,498735.5669958692 6240459.802312614))","shapeSrId":25832}
+```
+- Output
+```
+{"total":4,"data":[{"id":12014,"name":"Skrubtudse","latinName":"Bufo bufo"},{"id":12019,"name":"Butsnudet frø","latinName":"Rana temporaria"},{"id":13533,"name":"Natravn","latinName":"Caprimulgus europaeus"},{"id":13104,"name":"Sangsvane","latinName":"Cygnus cygnus"}]}
+```
 
 ## Example 2: Test POST /activity/search
 
