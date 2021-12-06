@@ -21,6 +21,11 @@ Let us look at 5 different methods and how you could potentially use swagger to 
 
 ### Example A: Search for .....
 
+```
+{"speciesListTypeIds":[],"searchText":"","shape":"POLYGON((494417.57292859117 6254009.059370897,494417.57292859117 6248947.871870897,504150.6729285912 6248947.871870897,504150.6729285912 6254009.059370897,494417.57292859117 6254009.059370897))","shapeSrId":25832}
+```
+
+
 ### Example B: Search for .....
 
 ### Example C: Search for .....
