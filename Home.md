@@ -12,7 +12,7 @@ You can learn more about using the REST service via Swagger or OpenAPI. You can 
 | UDV       |  https://naturdata.udv.miljoeportal.dk/ | https://naturdata.udv.miljoeportal.dk/services/swagger/ | https://naturdata.udv.miljoeportal.dk/services/openapi/|
 | TEST        | https://naturdata.test.miljoeportal.dk/ | https://naturdata.test.miljoeportal.dk/services/swagger/ | https://naturdata.test.miljoeportal.dk/services/openapi/|
 | DEMO        | https://naturdata.demo.miljoeportal.dk/ | https://naturdata.demo.miljoeportal.dk/services/swagger/ | https://naturdata.demo.miljoeportal.dk/services/openapi/|
-| PROD        | https://naturdata.miljoeportal.dk/ | https://dkjord-api.miljoeportal.dk/swagger/ | https://naturdata.miljoeportal.dk/services/openapi/ |
+| PROD        | https://naturdata.miljoeportal.dk/ | https://naturdata.miljoeportal.dk/swagger/ | https://naturdata.miljoeportal.dk/services/openapi/ |
 
 If you need information on how to use Swagger, we have added a small guideline [here](https://github.com/danmarksmiljoeportal/natur/wiki/Swagger---How-To).
 
