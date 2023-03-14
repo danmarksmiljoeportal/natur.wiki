@@ -16,6 +16,6 @@ You can learn more about using the REST service via Swagger or OpenAPI. You can 
 
 If you need information on how to use Swagger, we have added a small guideline [here](https://github.com/danmarksmiljoeportal/natur/wiki/Swagger---How-To).
 
-If you need information on how to get authorized for using the SOAP endpoint, please click [here](https://github.com/danmarksmiljoeportal/natur/wiki/Authentication-and-Authorisation).
+If you need information on how to get authorized for using the REST endpoint, please click [here](https://github.com/danmarksmiljoeportal/natur/wiki/Authentication-and-Authorisation).
 
-If you need information on the necessary roles and rights in order to use methods in the SOAP service, please click [here](https://github.com/danmarksmiljoeportal/natur/wiki/Roles).
+If you need information on the necessary roles and rights in order to use methods in the REST service, please click [here](https://github.com/danmarksmiljoeportal/natur/wiki/Roles).
