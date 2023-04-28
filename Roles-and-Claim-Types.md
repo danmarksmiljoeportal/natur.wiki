@@ -13,12 +13,12 @@ Required Claim Types
 Roles
 | Name | Rights |
 | -- | -- |
-| miljoe_natur_naturdata_sagsbehandler |  | 
-| miljoe_natur_naturdata_sagsbehandler_KS |  |
-| miljoe_natur_naturdata_QA |  |
-| miljoe_natur_naturdata_MC |  |
-| miljoe_natur_naturdata_FDC |  |
-| miljoe_natur_ekstern_ks |  |
+| miljoe_natur_naturdata_sagsbehandler | Access to perform status changes: 10->20, 20->30, 20->10, 30->10 | 
+| miljoe_natur_naturdata_sagsbehandler_KS | Full access to change activity status |
+| miljoe_natur_naturdata_QA | Full access to change activity status |
+| miljoe_natur_naturdata_MC | Full access to change activity status |
+| miljoe_natur_naturdata_FDC | Full access to change activity status |
+| miljoe_natur_ekstern_ks | Full access to change activity status |
 | miljoe_natur_indsamlingsformaal_kom | Ability to choose "Indsamlingsformål" options: Kommunal besigtigelse, VVM-analyse, LIFE-projekt m.m., Andre myndighedsdata, Øvrige data |
 | miljoe_natur_indsamlingsformaal_stat | Ability to choose "Indsamlingsformål" options: NOVANA, VVM-analyse, LIFE-projekt m.m., Andre myndighedsdata, Øvrige data |
 | miljoe_natur_indsamlingsformaal_ekstern | Ability to choose "Indsamlingsformål" options: VVM-analyse, Øvrige data |
