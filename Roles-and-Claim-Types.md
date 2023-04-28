@@ -4,8 +4,8 @@ Required Claim Types
 
 | Type | Claim Type | Function |
 | -- | -- | -- |
-| Unique Account Key | [unique_name](http://schemas.xmlsoap.org/claims/uniqueAccountKey) | ? |
-| Roles | [role](http://schemas.microsoft.com/ws/2008/06/identity/claims/role) | ? |
-| CVR Number | [vat](dk:gov:saml:attribute/CvrNumberIdentifier) | ? |
-| User Name | [name](urn:oid/0.9.2342.19200300.100.1.1) | ? |
-| Mail | [email](urn:oid/0.9.2342.19200300.100.1.3) | ? |
+| Unique Account Key | unique_name (http://schemas.xmlsoap.org/claims/uniqueAccountKey) | ? |
+| Roles | role (http://schemas.microsoft.com/ws/2008/06/identity/claims/role) | ? |
+| CVR Number | vat (dk:gov:saml:attribute/CvrNumberIdentifier) | ? |
+| User Name | name (urn:oid/0.9.2342.19200300.100.1.1) | ? |
+| Mail | email (urn:oid/0.9.2342.19200300.100.1.3) | ? |
