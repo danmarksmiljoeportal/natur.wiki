@@ -4,8 +4,23 @@ Required Claim Types
 
 | Type | Claim Type | Function |
 | -- | -- | -- |
-| Unique Account Key | unique_name (http://schemas.xmlsoap.org/claims/uniqueAccountKey) | ? |
-| Roles | role (http://schemas.microsoft.com/ws/2008/06/identity/claims/role) | ? |
-| CVR Number | vat (dk:gov:saml:attribute/CvrNumberIdentifier) | ? |
-| User Name | name (urn:oid/0.9.2342.19200300.100.1.1) | ? |
-| Mail | email (urn:oid/0.9.2342.19200300.100.1.3) | ? |
+| Unique Account Key | unique_name (http://schemas.xmlsoap.org/claims/uniqueAccountKey) | Used to uniquely identify your user account |
+| Roles | role (http://schemas.microsoft.com/ws/2008/06/identity/claims/role) | Used to grant you system rights |
+| CVR Number | vat (dk:gov:saml:attribute/CvrNumberIdentifier) | Used to identify organisation data you can edit |
+| User Name | name (urn:oid/0.9.2342.19200300.100.1.1) | Used to show logged in user |
+| Mail | email (urn:oid/0.9.2342.19200300.100.1.3) | Used to send you information from system |
+
+Roles
+| Name | Rights |
+| -- | -- |
+| miljoe_natur_naturdata_sagsbehandler |  | 
+| miljoe_natur_naturdata_sagsbehandler_KS |  |
+| miljoe_natur_naturdata_QA |  |
+| miljoe_natur_naturdata_MC |  |
+| miljoe_natur_naturdata_FDC |  |
+| miljoe_natur_ekstern_ks |  |
+| miljoe_natur_indsamlingsformaal_kom | Ability to choose "Indsamlingsformål" options: Kommunal besigtigelse, VVM-analyse, LIFE-projekt m.m., Andre myndighedsdata, Øvrige data |
+| miljoe_natur_indsamlingsformaal_stat | Ability to choose "Indsamlingsformål" options: NOVANA, VVM-analyse, LIFE-projekt m.m., Andre myndighedsdata, Øvrige data |
+| miljoe_natur_indsamlingsformaal_ekstern | Ability to choose "Indsamlingsformål" options: VVM-analyse, Øvrige data |
+| miljoe_natur_indsamlingsformaal_nst | Ability to choose "Indsamlingsformål" options: VVM-analyse, LIFE-projekt m.m., Andre myndighedsdata, Øvrige data |
+| miljoe_natur_support_administration | Read only used for support purposes |
