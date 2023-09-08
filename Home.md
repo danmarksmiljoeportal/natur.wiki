@@ -7,12 +7,12 @@ The REST API has predictable resource-oriented URLs, accepts form-encoded reques
 You can learn more about using the REST service via Swagger or OpenAPI. You can find links to these below.
 
 ### Endpoints
-| Environment | Url | Swagger | API Document| WFS/WMS |
-| ----------- | ---------------- |----|---|---|
-| UDV       |  https://naturdata.udv.miljoeportal.dk/ | https://nature-api.udv.miljoeportal.dk/swagger/index.html | https://nature-api.udv.miljoeportal.dk/openapi/| https://b0401-udv-dai-geo-app.azurewebsites.net/geoserver/ows?service=wms&version=1.3.0&request=GetCapabilities<br>https://b0401-udv-dai-geo-app.azurewebsites.net/geoserver/ows?service=wfs&version=1.3.0&request=GetCapabilities |
-| TEST        | https://naturdata.test.miljoeportal.dk/ | https://nature-api.test.miljoeportal.dk/swagger/index.html | https://nature-api.test.miljoeportal.dk/openapi/| https://b0401-test-dai-geo-app.azurewebsites.net/geoserver/ows?service=wms&version=1.3.0&request=GetCapabilities<br>https://b0401-test-dai-geo-app.azurewebsites.net/geoserver/ows?service=wfs&version=1.3.0&request=GetCapabilities |
-| DEMO        | https://naturdata.demo.miljoeportal.dk/ | https://nature-api.demo.miljoeportal.dk/swagger/index.html | https://nature-api.demo.miljoeportal.dk/openapi/| https://b0401-demo-dai-geo-app.azurewebsites.net/geoserver/ows?service=wms&version=1.3.0&request=GetCapabilities<br>https://b0401-demo-dai-geo-app.azurewebsites.net/geoserver/ows?service=wfs&version=1.3.0&request=GetCapabilities |
-| PROD        | https://naturdata.miljoeportal.dk/ | https://nature-api.miljoeportal.dk/swagger/index.html | https://nature-api.miljoeportal.dk/openapi/ | https://b0401-prod-dai-geo-app.azurewebsites.net/geoserver/ows?service=wms&version=1.3.0&request=GetCapabilities<br>https://b0401-prod-dai-geo-app.azurewebsites.net/geoserver/ows?service=wfs&version=1.3.0&request=GetCapabilities |
+| Environment | Url | Swagger | API Document|
+| ----------- | ---------------- |----|---|
+| UDV       |  https://naturdata.udv.miljoeportal.dk/ | https://nature-api.udv.miljoeportal.dk/swagger/index.html | https://nature-api.udv.miljoeportal.dk/openapi/|
+| TEST        | https://naturdata.test.miljoeportal.dk/ | https://nature-api.test.miljoeportal.dk/swagger/index.html | https://nature-api.test.miljoeportal.dk/openapi/|
+| DEMO        | https://naturdata.demo.miljoeportal.dk/ | https://nature-api.demo.miljoeportal.dk/swagger/index.html | https://nature-api.demo.miljoeportal.dk/openapi/| 
+| PROD        | https://naturdata.miljoeportal.dk/ | https://nature-api.miljoeportal.dk/swagger/index.html | https://nature-api.miljoeportal.dk/openapi/ |
 
 If you need information on how to use Swagger, we have added a small guideline [here](https://github.com/danmarksmiljoeportal/natur/wiki/Swagger---How-To).
 
