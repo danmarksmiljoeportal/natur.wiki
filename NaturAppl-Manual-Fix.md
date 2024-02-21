@@ -51,6 +51,7 @@ WARNING: Only use this if you do not have any non committed data for that user!
 ![image](https://github.com/danmarksmiljoeportal/natur/assets/33823923/770fc6c2-840b-48b8-974f-e28d58f8afd1)
 
 Script to insert:
+
 `ALTER TABLE [AktivitetStruktur] ADD [IsAlternative] bit NULL;
 UPDATE [AktivitetStruktur] SET [StatusKode] = 20 WHERE [StatusKode] = 10;`
  
