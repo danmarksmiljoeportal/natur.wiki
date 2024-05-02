@@ -4,11 +4,11 @@ System rights depend on the roles and claim types that you bring along in your a
 
 | Type | Claim Type | Function |
 | -- | -- | -- |
-| Unique Account Key | unique_name (http://schemas.xmlsoap.org/claims/uniqueAccountKey) | Used to uniquely identify your user account |
-| Roles | role (http://schemas.microsoft.com/ws/2008/06/identity/claims/role) | Used to grant you system rights |
-| CVR Number | vat (dk:gov:saml:attribute/CvrNumberIdentifier) | Used to identify organisation data you can edit |
-| User Name | name (urn:oid/0.9.2342.19200300.100.1.1) | Used to show logged in user |
-| Mail | email (urn:oid/0.9.2342.19200300.100.1.3) | Used to send you information from system |
+| Unique Account Key | unique_name | Used to uniquely identify your user account |
+| Roles | role  | Used to grant you system rights |
+| CVR Number | vat | Used to identify organisation data you can edit |
+| User Name | name  | Used to show logged in user |
+| Mail | email | Used to send you information from system |
 
 ## Roles
 | Name | Rights |
