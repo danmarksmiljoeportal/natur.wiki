@@ -33,13 +33,17 @@ Some claims are required and some are optional in the token user gets access wit
 
 | Claim type | Description |
 |-|-|
-|dk:gov:saml:attribute/CvrNumberIdentifier| This claim contains the CVR number, which identifies the user's organisation and role in the Rotte system |
-|name| Name of user, which is used to identity user in Rotte system|
+|sub| Sub of user, which is used to identity user in Natur system |
+|vat| This is the CVR number, which identifies the user's organisation |
+|name| Name of user, which is used to identity user in Natur system|
 
 ## Optional Claims
 
 | Claim type | Description |
 |-|-|
-|urn:oid/0.9.2342.19200300.100.1.3| This claim contains the email of user|
+|role| This claim contains the email of user|
+|name| This claim contains the email of user|
+|unique_name| This claim contains the email of user|
+
 |http://schemas.xmlsoap.org/ws/2005/05/identity/claims/x500distinguishedname| Id when user is logged in by MitID|
 |urn:oid/2.5.4.3| Used to detect users who are logged in by MitID |
