@@ -45,5 +45,3 @@ Some claims are required and some are optional in the token user gets access wit
 |name| This claim contains the email of user|
 |unique_name| This claim contains the email of user|
 
-|http://schemas.xmlsoap.org/ws/2005/05/identity/claims/x500distinguishedname| Id when user is logged in by MitID|
-|urn:oid/2.5.4.3| Used to detect users who are logged in by MitID |
