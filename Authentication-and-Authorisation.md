@@ -33,15 +33,15 @@ Some claims are required and some are optional in the token user gets access wit
 
 | Claim type | Description |
 |-|-|
-|sub| Sub of user, which is used to identity user in Natur system |
+|sub| The Object Guid of user, which is used to identity user in Natur system |
 |vat| This is the CVR number, which identifies the user's organisation |
-|name| Name of user, which is used to identity user in Natur system|
+|email| Email of user|
 
 ## Optional Claims
 
 | Claim type | Description |
 |-|-|
 |role| Contains all roles assigned to this user. |
-|name| Contains the name of the user. |
+|name| Contains the The Frist Name and Last Name of the user. |
 |unique_name| Contains the unique name of the user. |
 
