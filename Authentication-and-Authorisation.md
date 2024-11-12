@@ -1,11 +1,11 @@
-The Nature API is user specific, i.e. the scope of commands and queries are determined by the user's organization specified in the attached access token.
+The Nature REST API is user specific, i.e. the scope of commands and queries are determined by the user's organization specified in the attached access token.
 
 ## Security and Authorization 
 The Nature SOAP API is secured using Danmarks Miljøportal's identity provider, that requires a set of client credentials. Please contact Danmarks Mlijøportal's support at support@miljoeportal.dk to get a client id and client secret for authorization.
 
 In order to communicate with the api, the code has to use the OAUTH codeflow against the endpoint. That means you have to contact DMP for registration on the DMP useradm for both test and production.
 
-You will need the roles in order to access the endpoint. To read more on each role and what specific rights they grant you, please review the [Roles WIKI page](https://github.com/danmarksmiljoeportal/natur/wiki/Roles).
+You will need the roles in order to access the endpoint. To read more on each role and what specific rights they grant you, please review the [Roles WIKI page](https://github.com/danmarksmiljoeportal/natur/wiki/Roles-and-Claim-Types#required-claim-types).
 
 Please contact Danmarks Miljøportal's support at support@miljoeportal.dk to get a client id and client secret for authorization.
 
@@ -24,3 +24,22 @@ OpenID Connect defines a discovery mechanism, called OpenID Connect Discovery, w
 The identity provider supports the OAuth 2.0 / OpenID Connect flow Authorization code. The Authorization Code grant type is used by confidential and public clients to exchange an authorization code for an access token.
 
 When the user returns to the client via the redirect URL, the application will get the authorization code from the URL that can be used to request an access token (and refresh token if needed).
+
+# Claims
+
+Some claims are required and some are optional in the token user gets access with.
+
+## Required Claims
+
+| Claim type | Description |
+|-|-|
+|dk:gov:saml:attribute/CvrNumberIdentifier| This claim contains the CVR number, which identifies the user's organisation and role in the Rotte system |
+|name| Name of user, which is used to identity user in Rotte system|
+
+## Optional Claims
+
+| Claim type | Description |
+|-|-|
+|urn:oid/0.9.2342.19200300.100.1.3| This claim contains the email of user|
+|http://schemas.xmlsoap.org/ws/2005/05/identity/claims/x500distinguishedname| Id when user is logged in by MitID|
+|urn:oid/2.5.4.3| Used to detect users who are logged in by MitID |
