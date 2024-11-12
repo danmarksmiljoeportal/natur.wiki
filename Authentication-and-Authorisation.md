@@ -41,7 +41,7 @@ Some claims are required and some are optional in the token user gets access wit
 
 | Claim type | Description |
 |-|-|
-|role| This claim contains the email of user|
-|name| This claim contains the email of user|
-|unique_name| This claim contains the email of user|
+|role| Contains all roles assigned to this user. |
+|name| Contains the name of the user. |
+|unique_name| Contains the unique name of the user. |
 
