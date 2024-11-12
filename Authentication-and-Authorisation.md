@@ -33,9 +33,9 @@ Some claims are required and some are optional in the token user gets access wit
 
 | Claim type | Description |
 |-|-|
-|sub| The Object Guid of user, which is used to identity user in Natur system |
-|vat| This is the CVR number, which identifies the user's organisation |
-|email| Email of user|
+|sub| The Object GUID of the user, used to identify the user in the Natur system. |
+|vat| The CVR number, identifying the user’s organization. |
+|email| Contains the email of the user. |
 
 ## Optional Claims
 
