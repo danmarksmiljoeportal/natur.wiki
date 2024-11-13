@@ -5,7 +5,7 @@ The Nature REST API is secured using Danmarks Miljøportal's identity provider, 
 
 In order to communicate with the api, the code has to use the OAUTH codeflow against the endpoint. That means you have to contact DMP for registration on the DMP useradm for both test and production.
 
-You will need the roles in order to access the endpoint. To read more on each role and what specific rights they grant you, please review the [Roles WIKI page](https://github.com/danmarksmiljoeportal/natur/wiki/Roles-and-Claim-Types#required-claim-types).
+You will need the claims and roles in order to access the endpoint. To read more on these and what specific rights they grant you, please review the [Roles and Claim Types](https://github.com/danmarksmiljoeportal/natur/wiki/Roles-and-Claim-Types#required-claim-types) wiki page.
 
 Please contact Danmarks Miljøportal's support at support@miljoeportal.dk to get a client id and client secret for authorization.
 
@@ -24,24 +24,3 @@ OpenID Connect defines a discovery mechanism, called OpenID Connect Discovery, w
 The identity provider supports the OAuth 2.0 / OpenID Connect flow Authorization code. The Authorization Code grant type is used by confidential and public clients to exchange an authorization code for an access token.
 
 When the user returns to the client via the redirect URL, the application will get the authorization code from the URL that can be used to request an access token (and refresh token if needed).
-
-# Claims
-
-Some claims are required and some are optional in the token user gets access with.
-
-## Required Claims
-
-| Claim type | Description |
-|-|-|
-|sub| The Object GUID of the user, used to identify the user in the Natur system. |
-|vat| The CVR number, identifying the user’s organization. |
-|email| Contains the email of the user. |
-
-## Optional Claims
-
-| Claim type | Description |
-|-|-|
-|role| Contains all roles assigned to this user. |
-|name| Contains the The Frist Name and Last Name of the user. |
-|unique_name| Contains the unique name of the user. |
-
