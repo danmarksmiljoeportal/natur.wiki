@@ -233,6 +233,8 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | KSStatus | nvarchar(100) | [dbo].[KORTLAEG_NATURTYPER_FL].[KSStatus] | 
 | Godkendt | bit | [dbo].[KORTLAEG_NATURTYPER_FL].[Godkendt] | 
 | Fladegeometri | geometry | [dbo].[KORTLAEG_NATURTYPER_FL].[Fladegeometri] | 
+| Fladegeometri | geometry | [dbo].[KORTLAEG_NATURTYPER_FL].[Fladegeometri] | 
+P25-noeglepunkt
 
 ## Distribution Table: [NAT_BESIGTIGELSER_FL]
 Extract one record per location having at least one StatusDeclarationXGeometry from Jord to the distribution database in Arealdata
