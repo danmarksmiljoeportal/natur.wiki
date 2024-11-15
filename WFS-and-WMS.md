@@ -336,3 +336,53 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | Stjernearter2 | int | [dbo].[NAT_BESIGTIGELSER_PKT].[Stjernearter2] | 
 | Problemarter | int | [dbo].[NAT_BESIGTIGELSER_PKT].[Problemarter] | 
 | EstimeretNaturtilstand | nvarchar(250) | [dbo].[NAT_BESIGTIGELSER_PKT].[EstimeretNaturtilstand] | 
+
+## Distribution Table: [OVERVAAGN_BILAGSARTER_FL]
+Extract one record per location having at least one StatusDeclarationXGeometry from Jord to the distribution database in Arealdata
+
+## WFS example of data
+https://naturarealdatageo.miljoeportal.dk/geoserver/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:OVERVAAGN_BILAGSARTER_FL&version=2.0.0
+https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:OVERVAAGN_BILAGSARTER_FL&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
+
+### Columns
+
+| Name | Type | Data source |  
+| --- | --- | --- | 
+| AktivitetsID | int | [dbo].[OVERVAAGN_BILAGSARTER_FL].[AktivitetsID]| 
+| OpdateretDato | datetime | [dbo].[OVERVAAGN_BILAGSARTER_FL].[OpdateretDato] | 
+| Link | nvarchar(250)| [dbo].[OVERVAAGN_BILAGSARTER_FL].[Link] | 
+| Indsamlingsformal | nvarchar(64) | [dbo].[OVERVAAGN_BILAGSARTER_FL].[Indsamlingsformal] | 
+| AnsvarligInstitution | nvarchar(64) | [dbo].[OVERVAAGN_BILAGSARTER_FL].[AnsvarligInstitution] | 
+| AnsvarligInstitutionCVR | int | [dbo].[OVERVAAGN_BILAGSARTER_FL].[AnsvarligInstitutionCVR] | 
+| StartDato | datetime | [dbo].[OVERVAAGN_BILAGSARTER_FL].[StartDato] | 
+| StedNavn | nvarchar(100) | [dbo].[OVERVAAGN_BILAGSARTER_FL].[StedNavn] | 
+| Program | nvarchar(128)| [dbo].[OVERVAAGN_BILAGSARTER_FL].[Program] | 
+| AktivitetsType | nvarchar(128) | [dbo].[OVERVAAGN_BILAGSARTER_FL].[AktivitetsType] | 
+| KSStatus | nvarchar(100) | [dbo].[OVERVAAGN_BILAGSARTER_FL].[KSStatus] | 
+| Godkendt | bit | [dbo].[OVERVAAGN_BILAGSARTER_FL].[Godkendt] | 
+| Fladegeometri | geometry | [dbo].[OVERVAAGN_BILAGSARTER_FL].[Fladegeometri] | 
+
+## Distribution Table: [OVERVAAGN_BILAGSARTER_PKT]
+Extract one record per location having at least one StatusDeclarationXGeometry from Jord to the distribution database in Arealdata
+
+## WFS example of data
+https://naturarealdatageo.miljoeportal.dk/geoserver/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:OVERVAAGN_BILAGSARTER_PKT&version=2.0.0
+https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:OVERVAAGN_BILAGSARTER_PKT&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
+
+### Columns
+
+| Name | Type | Data source |  
+| --- | --- | --- | 
+| AktivitetsID | int | [dbo].[OVERVAAGN_BILAGSARTER_PKT].[AktivitetsID]| 
+| OpdateretDato | datetime | [dbo].[OVERVAAGN_BILAGSARTER_PKT].[OpdateretDato] | 
+| Link | nvarchar(250)| [dbo].[OVERVAAGN_BILAGSARTER_PKT].[Link] | 
+| Indsamlingsformal | nvarchar(64) | [dbo].[OVERVAAGN_BILAGSARTER_PKT].[Indsamlingsformal] | 
+| AnsvarligInstitution | nvarchar(64) | [dbo].[OVERVAAGN_BILAGSARTER_PKT].[AnsvarligInstitution] | 
+| AnsvarligInstitutionCVR | int | [dbo].[OVERVAAGN_BILAGSARTER_PKT].[AnsvarligInstitutionCVR] | 
+| StartDato | datetime | [dbo].[OVERVAAGN_BILAGSARTER_PKT].[StartDato] | 
+| StedNavn | nvarchar(100) | [dbo].[OVERVAAGN_BILAGSARTER_PKT].[StedNavn] | 
+| Program | nvarchar(64)| [dbo].[OVERVAAGN_BILAGSARTER_PKT].[Program] | 
+| AktivitetsType | nvarchar(128) | [dbo].[OVERVAAGN_BILAGSARTER_PKT].[AktivitetsType] | 
+| KSStatus | nvarchar(100) | [dbo].[OVERVAAGN_BILAGSARTER_PKT].[KSStatus] | 
+| Godkendt | bit | [dbo].[OVERVAAGN_BILAGSARTER_PKT].[Godkendt] | 
+| Punktgeometri | geometry | [dbo].[OVERVAAGN_BILAGSARTER_PKT].[Punktgeometri] | 
