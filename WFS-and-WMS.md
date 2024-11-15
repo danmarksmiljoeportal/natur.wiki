@@ -107,7 +107,7 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | AktivitetsType | geometry | [dbo].[GEN_ARTSFUND_LN].[AktivitetsType] | 
 | KSStatus | nvarchar(100) | [dbo].[GEN_ARTSFUND_LN].[KSStatus] | 
 | Godkendt | bit | [dbo].[GEN_ARTSFUND_LN].[Godkendt] | 
-| Fladegeometri | bit | [dbo].[GEN_ARTSFUND_LN].[Fladegeometri] | 
+| Fladegeometri | geometry | [dbo].[GEN_ARTSFUND_LN].[Punktgeometri] | 
 
 ## Distribution Table: [GEN_ARTSFUND_FL]
 Extract one record per location having at least one StatusDeclarationXGeometry from Jord to the distribution database in Arealdata
@@ -132,4 +132,29 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | AktivitetsType | geometry | [dbo].[GEN_ARTSFUND_FL].[AktivitetsType] | 
 | KSStatus | nvarchar(100) | [dbo].[GEN_ARTSFUND_FL].[KSStatus] | 
 | Godkendt | bit | [dbo].[GEN_ARTSFUND_FL].[Godkendt] | 
-| Fladegeometri | bit | [dbo].[GEN_ARTSFUND_FL].[Fladegeometri] | 
+| Fladegeometri | geometry | [dbo].[GEN_ARTSFUND_FL].[Punktgeometri] | 
+
+## Distribution Table: [GEN_ARTSFUND_PKT]
+Extract one record per location having at least one StatusDeclarationXGeometry from Jord to the distribution database in Arealdata
+
+## WFS example of data
+https://naturarealdatageo.miljoeportal.dk/geoserver/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:GEN_ARTSFUND_PKT&version=2.0.0
+https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:GEN_ARTSFUND_PKT&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
+
+### Columns
+
+| Name | Type | Data source |  
+| --- | --- | --- | 
+| AktivitetsID | int | [dbo].[GEN_ARTSFUND_PKT].[AktivitetsID]| 
+| OpdateretDato | datetime | [dbo].[GEN_ARTSFUND_PKT].[OpdateretDato] | 
+| Link | nvarchar(250)| [dbo].[GEN_ARTSFUND_PKT].[Link] | 
+| Indsamlingsformal | nvarchar(64) | [dbo].[GEN_ARTSFUND_PKT].[Indsamlingsformal] | 
+| AnsvarligInstitution | nvarchar(64) | [dbo].[GEN_ARTSFUND_PKT].[AnsvarligInstitution] | 
+| AnsvarligInstitutionCVR | int | [dbo].[GEN_ARTSFUND_PKT].[AnsvarligInstitutionCVR] | 
+| StartDato | datetime | [dbo].[GEN_ARTSFUND_PKT].[StartDato] | 
+| StedNavn | nvarchar(128) | [dbo].[GEN_ARTSFUND_PKT].[StedNavn] | 
+| Program | nvarchar(64)| [dbo].[GEN_ARTSFUND_PKT].[Program] | 
+| AktivitetsType | geometry | [dbo].[GEN_ARTSFUND_PKT].[AktivitetsType] | 
+| KSStatus | nvarchar(100) | [dbo].[GEN_ARTSFUND_PKT].[KSStatus] | 
+| Godkendt | bit | [dbo].[GEN_ARTSFUND_PKT].[Godkendt] | 
+| Fladegeometri | geometry | [dbo].[GEN_ARTSFUND_PKT].[Punktgeometri] | 
