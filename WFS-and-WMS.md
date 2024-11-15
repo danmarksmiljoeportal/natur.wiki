@@ -267,3 +267,72 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | Stjernearter2 | int | [dbo].[NAT_BESIGTIGELSER_FL].[Stjernearter2] | 
 | Problemarter | int | [dbo].[NAT_BESIGTIGELSER_FL].[Problemarter] | 
 | EstimeretNaturtilstand | nvarchar(250) | [dbo].[NAT_BESIGTIGELSER_FL].[EstimeretNaturtilstand] | 
+
+
+## Distribution Table: [NAT_BESIGTIGELSER_LN]
+Extract one record per location having at least one StatusDeclarationXGeometry from Jord to the distribution database in Arealdata
+
+## WFS example of data
+https://naturarealdatageo.miljoeportal.dk/geoserver/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:NAT_BESIGTIGELSER_LN&version=2.0.0
+https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:NAT_BESIGTIGELSER_LN&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
+
+### Columns
+
+| Name | Type | Data source |  
+| --- | --- | --- | 
+| AktivitetsID | int | [dbo].[NAT_BESIGTIGELSER_LN].[AktivitetsID]| 
+| OpdateretDato | datetime | [dbo].[NAT_BESIGTIGELSER_LN].[OpdateretDato] | 
+| Link | nvarchar(250)| [dbo].[NAT_BESIGTIGELSER_LN].[Link] | 
+| Indsamlingsformal | nvarchar(64) | [dbo].[NAT_BESIGTIGELSER_LN].[Indsamlingsformal] | 
+| AnsvarligInstitution | nvarchar(64) | [dbo].[NAT_BESIGTIGELSER_LN].[AnsvarligInstitution] | 
+| AnsvarligInstitutionCVR | int | [dbo].[NAT_BESIGTIGELSER_LN].[AnsvarligInstitutionCVR] | 
+| StartDato | datetime | [dbo].[NAT_BESIGTIGELSER_LN].[StartDato] | 
+| StedNavn | nvarchar(100) | [dbo].[NAT_BESIGTIGELSER_LN].[StedNavn] | 
+| Program | nvarchar(128)| [dbo].[NAT_BESIGTIGELSER_LN].[Program] | 
+| AktivitetsType | nvarchar(128) | [dbo].[NAT_BESIGTIGELSER_LN].[AktivitetsType] | 
+| KSStatus | nvarchar(100) | [dbo].[NAT_BESIGTIGELSER_LN].[KSStatus] | 
+| Godkendt | bit | [dbo].[NAT_BESIGTIGELSER_LN].[Godkendt] | 
+| Linjegeometri | geometry | [dbo].[NAT_BESIGTIGELSER_LN].[Linjegeometri] | 
+| Naturtype | nvarchar(250) | [dbo].[NAT_BESIGTIGELSER_LN].[Naturtype] | 
+| ArealandelPct | float | [dbo].[NAT_BESIGTIGELSER_LN].[ArealandelPct] | 
+| NaturTilstandsIndeks | float | [dbo].[NAT_BESIGTIGELSER_LN].[NaturTilstandsIndeks] | 
+| StrukturIndeks | float | [dbo].[NAT_BESIGTIGELSER_LN].[StrukturIndeks] | 
+| ArtsIndeks | float | [dbo].[NAT_BESIGTIGELSER_LN].[ArtsIndeks] | 
+| Stjernearter1 | int | [dbo].[NAT_BESIGTIGELSER_LN].[Stjernearter1] | 
+| Stjernearter2 | int | [dbo].[NAT_BESIGTIGELSER_LN].[Stjernearter2] | 
+| Problemarter | int | [dbo].[NAT_BESIGTIGELSER_LN].[Problemarter] | 
+| EstimeretNaturtilstand | nvarchar(250) | [dbo].[NAT_BESIGTIGELSER_LN].[EstimeretNaturtilstand] | 
+
+## Distribution Table: [NAT_BESIGTIGELSER_PKT]
+Extract one record per location having at least one StatusDeclarationXGeometry from Jord to the distribution database in Arealdata
+
+## WFS example of data
+https://naturarealdatageo.miljoeportal.dk/geoserver/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:NAT_BESIGTIGELSER_PKT&version=2.0.0
+https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:NAT_BESIGTIGELSER_PKT&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
+
+### Columns
+
+| Name | Type | Data source |  
+| --- | --- | --- | 
+| AktivitetsID | int | [dbo].[NAT_BESIGTIGELSER_PKT].[AktivitetsID]| 
+| OpdateretDato | datetime | [dbo].[NAT_BESIGTIGELSER_PKT].[OpdateretDato] | 
+| Link | nvarchar(250)| [dbo].[NAT_BESIGTIGELSER_PKT].[Link] | 
+| Indsamlingsformal | nvarchar(64) | [dbo].[NAT_BESIGTIGELSER_PKT].[Indsamlingsformal] | 
+| AnsvarligInstitution | nvarchar(64) | [dbo].[NAT_BESIGTIGELSER_PKT].[AnsvarligInstitution] | 
+| AnsvarligInstitutionCVR | int | [dbo].[NAT_BESIGTIGELSER_PKT].[AnsvarligInstitutionCVR] | 
+| StartDato | datetime | [dbo].[NAT_BESIGTIGELSER_PKT].[StartDato] | 
+| StedNavn | nvarchar(100) | [dbo].[NAT_BESIGTIGELSER_PKT].[StedNavn] | 
+| Program | nvarchar(128)| [dbo].[NAT_BESIGTIGELSER_PKT].[Program] | 
+| AktivitetsType | nvarchar(128) | [dbo].[NAT_BESIGTIGELSER_PKT].[AktivitetsType] | 
+| KSStatus | nvarchar(100) | [dbo].[NAT_BESIGTIGELSER_PKT].[KSStatus] | 
+| Godkendt | bit | [dbo].[NAT_BESIGTIGELSER_PKT].[Godkendt] | 
+| Punktgeometri | geometry | [dbo].[NAT_BESIGTIGELSER_PKT].[Punktgeometri] | 
+| Naturtype | nvarchar(250) | [dbo].[NAT_BESIGTIGELSER_PKT].[Naturtype] | 
+| ArealandelPct | float | [dbo].[NAT_BESIGTIGELSER_PKT].[ArealandelPct] | 
+| NaturTilstandsIndeks | float | [dbo].[NAT_BESIGTIGELSER_PKT].[NaturTilstandsIndeks] | 
+| StrukturIndeks | float | [dbo].[NAT_BESIGTIGELSER_PKT].[StrukturIndeks] | 
+| ArtsIndeks | float | [dbo].[NAT_BESIGTIGELSER_PKT].[ArtsIndeks] | 
+| Stjernearter1 | int | [dbo].[NAT_BESIGTIGELSER_PKT].[Stjernearter1] | 
+| Stjernearter2 | int | [dbo].[NAT_BESIGTIGELSER_PKT].[Stjernearter2] | 
+| Problemarter | int | [dbo].[NAT_BESIGTIGELSER_PKT].[Problemarter] | 
+| EstimeretNaturtilstand | nvarchar(250) | [dbo].[NAT_BESIGTIGELSER_PKT].[EstimeretNaturtilstand] | 
