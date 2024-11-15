@@ -107,7 +107,7 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | AktivitetsType | nvarchar(128) | [dbo].[GEN_ARTSFUND_LN].[AktivitetsType] | 
 | KSStatus | nvarchar(100) | [dbo].[GEN_ARTSFUND_LN].[KSStatus] | 
 | Godkendt | bit | [dbo].[GEN_ARTSFUND_LN].[Godkendt] | 
-| Fladegeometri | geometry | [dbo].[GEN_ARTSFUND_LN].[Punktgeometri] | 
+| Fladegeometri | geometry | [dbo].[GEN_ARTSFUND_LN].[Linjegeometri] | 
 
 ## Distribution Table: [GEN_ARTSFUND_FL]
 Extract one record per location having at least one StatusDeclarationXGeometry from Jord to the distribution database in Arealdata
@@ -132,7 +132,7 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | AktivitetsType | nvarchar(128) | [dbo].[GEN_ARTSFUND_FL].[AktivitetsType] | 
 | KSStatus | nvarchar(100) | [dbo].[GEN_ARTSFUND_FL].[KSStatus] | 
 | Godkendt | bit | [dbo].[GEN_ARTSFUND_FL].[Godkendt] | 
-| Fladegeometri | geometry | [dbo].[GEN_ARTSFUND_FL].[Punktgeometri] | 
+| Fladegeometri | geometry | [dbo].[GEN_ARTSFUND_FL].[Fladegeometri] | 
 
 ## Distribution Table: [GEN_ARTSFUND_PKT]
 Extract one record per location having at least one StatusDeclarationXGeometry from Jord to the distribution database in Arealdata
@@ -157,7 +157,7 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | AktivitetsType | nvarchar(128) | [dbo].[GEN_ARTSFUND_PKT].[AktivitetsType] | 
 | KSStatus | nvarchar(100) | [dbo].[GEN_ARTSFUND_PKT].[KSStatus] | 
 | Godkendt | bit | [dbo].[GEN_ARTSFUND_PKT].[Godkendt] | 
-| Fladegeometri | geometry | [dbo].[GEN_ARTSFUND_PKT].[Punktgeometri] | 
+| Fladegeometri | geometry | [dbo].[GEN_ARTSFUND_PKT].[Fladegeometri] | 
 
 ## Distribution Table: [KORTLAEG_LEVESTEDER_FL]
 Extract one record per location having at least one StatusDeclarationXGeometry from Jord to the distribution database in Arealdata
@@ -182,7 +182,7 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | AktivitetsType | geometry | [dbo].[KORTLAEG_LEVESTEDER_FL].[AktivitetsType] | 
 | KSStatus | nvarchar(100) | [dbo].[KORTLAEG_LEVESTEDER_FL].[KSStatus] | 
 | Godkendt | bit | [dbo].[KORTLAEG_LEVESTEDER_FL].[Godkendt] | 
-| Fladegeometri | geometry | [dbo].[KORTLAEG_LEVESTEDER_FL].[Punktgeometri] | 
+| Fladegeometri | geometry | [dbo].[KORTLAEG_LEVESTEDER_FL].[Fladegeometri] | 
 
 ## Distribution Table: [KORTLAEG_LEVESTEDER_PKT]
 Extract one record per location having at least one StatusDeclarationXGeometry from Jord to the distribution database in Arealdata
@@ -207,7 +207,7 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | AktivitetsType | nvarchar(128) | [dbo].[KORTLAEG_LEVESTEDER_PKT].[AktivitetsType] | 
 | KSStatus | nvarchar(100) | [dbo].[KORTLAEG_LEVESTEDER_PKT].[KSStatus] | 
 | Godkendt | bit | [dbo].[KORTLAEG_LEVESTEDER_PKT].[Godkendt] | 
-| Fladegeometri | geometry | [dbo].[KORTLAEG_LEVESTEDER_PKT].[Punktgeometri] | 
+| Fladegeometri | geometry | [dbo].[KORTLAEG_LEVESTEDER_PKT].[Fladegeometri] | 
 
 ## Distribution Table: [KORTLAEG_LEVESTEDER_FL]
 Extract one record per location having at least one StatusDeclarationXGeometry from Jord to the distribution database in Arealdata
@@ -232,7 +232,7 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | AktivitetsType | nvarchar(128) | [dbo].[KORTLAEG_LEVESTEDER_FL].[AktivitetsType] | 
 | KSStatus | nvarchar(100) | [dbo].[KORTLAEG_LEVESTEDER_FL].[KSStatus] | 
 | Godkendt | bit | [dbo].[KORTLAEG_LEVESTEDER_FL].[Godkendt] | 
-| Fladegeometri | geometry | [dbo].[KORTLAEG_LEVESTEDER_FL].[Punktgeometri] | 
+| Fladegeometri | geometry | [dbo].[KORTLAEG_LEVESTEDER_FL].[Fladegeometri] | 
 
 ## Distribution Table: [NAT_BESIGTIGELSER_FL]
 Extract one record per location having at least one StatusDeclarationXGeometry from Jord to the distribution database in Arealdata
@@ -257,13 +257,13 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | AktivitetsType | nvarchar(128) | [dbo].[NAT_BESIGTIGELSER_FL].[AktivitetsType] | 
 | KSStatus | nvarchar(100) | [dbo].[NAT_BESIGTIGELSER_FL].[KSStatus] | 
 | Godkendt | bit | [dbo].[NAT_BESIGTIGELSER_FL].[Godkendt] | 
-| Fladegeometri | geometry | [dbo].[NAT_BESIGTIGELSER_FL].[Punktgeometri] | 
-| Naturtype | nvarchar(250) | [dbo].[NAT_BESIGTIGELSER_FL].[Punktgeometri] | 
-| ArealandelPct | float | [dbo].[NAT_BESIGTIGELSER_FL].[Punktgeometri] | 
-| NaturTilstandsIndeks | float | [dbo].[NAT_BESIGTIGELSER_FL].[Punktgeometri] | 
-| StrukturIndeks | float | [dbo].[NAT_BESIGTIGELSER_FL].[Punktgeometri] | 
-| ArtsIndeks | float | [dbo].[NAT_BESIGTIGELSER_FL].[Punktgeometri] | 
-| Stjernearter1 | int | [dbo].[NAT_BESIGTIGELSER_FL].[Punktgeometri] | 
-| Stjernearter2 | int | [dbo].[NAT_BESIGTIGELSER_FL].[Punktgeometri] | 
-| Problemarter | int | [dbo].[NAT_BESIGTIGELSER_FL].[Punktgeometri] | 
-| EstimeretNaturtilstand | nvarchar(250) | [dbo].[NAT_BESIGTIGELSER_FL].[Punktgeometri] | 
+| Fladegeometri | geometry | [dbo].[NAT_BESIGTIGELSER_FL].[Fladegeometri] | 
+| Naturtype | nvarchar(250) | [dbo].[NAT_BESIGTIGELSER_FL].[Naturtype] | 
+| ArealandelPct | float | [dbo].[NAT_BESIGTIGELSER_FL].[ArealandelPct] | 
+| NaturTilstandsIndeks | float | [dbo].[NAT_BESIGTIGELSER_FL].[NaturTilstandsIndeks] | 
+| StrukturIndeks | float | [dbo].[NAT_BESIGTIGELSER_FL].[StrukturIndeks] | 
+| ArtsIndeks | float | [dbo].[NAT_BESIGTIGELSER_FL].[ArtsIndeks] | 
+| Stjernearter1 | int | [dbo].[NAT_BESIGTIGELSER_FL].[Stjernearter1] | 
+| Stjernearter2 | int | [dbo].[NAT_BESIGTIGELSER_FL].[Stjernearter2] | 
+| Problemarter | int | [dbo].[NAT_BESIGTIGELSER_FL].[Problemarter] | 
+| EstimeretNaturtilstand | nvarchar(250) | [dbo].[NAT_BESIGTIGELSER_FL].[EstimeretNaturtilstand] | 
