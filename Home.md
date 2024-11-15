@@ -10,7 +10,22 @@ You can learn more about using the REST service via Swagger or OpenAPI. You can 
 | UDV | Url | https://naturdata.udv.miljoeportal.dk/ |
 | UDV | Swagger | https://nature-api.udv.miljoeportal.dk/swagger/index.html |
 | UDV | API Document | https://nature-api.udv.miljoeportal.dk/openapi/ |
-| UDV | Report | https://jord-report.udv.miljoeportal.dk/ |
+| UDV | Report | https://naturereport.udv.miljoeportal.dk/ |
+| UDV | Geoserver WMS | https://naturarealdatageo.miljoeportal.dk/geoserver/ows?  |
+| UDV | Url | https://naturdata.udv.miljoeportal.dk/ |
+| UDV | Swagger | https://nature-api.udv.miljoeportal.dk/swagger/index.html |
+| UDV | API Document | https://nature-api.udv.miljoeportal.dk/openapi/ |
+| UDV | Report | https://naturereport.udv.miljoeportal.dk/ |
+| UDV | Geoserver WMS | https://naturarealdatageo.miljoeportal.dk/geoserver/ows?  |
+| UDV | Url | https://naturdata.udv.miljoeportal.dk/ |
+| UDV | Swagger | https://nature-api.udv.miljoeportal.dk/swagger/index.html |
+| UDV | API Document | https://nature-api.udv.miljoeportal.dk/openapi/ |
+| UDV | Report | https://naturereport.udv.miljoeportal.dk/ |
+| UDV | Geoserver WMS | https://naturarealdatageo.miljoeportal.dk/geoserver/ows?  |
+| UDV | Url | https://naturdata.udv.miljoeportal.dk/ |
+| UDV | Swagger | https://nature-api.udv.miljoeportal.dk/swagger/index.html |
+| UDV | API Document | https://nature-api.udv.miljoeportal.dk/openapi/ |
+| UDV | Report | https://naturereport.udv.miljoeportal.dk/ |
 | UDV | Geoserver WMS | https://naturarealdatageo.miljoeportal.dk/geoserver/ows?  |
 
 ### Endpoints
