@@ -104,7 +104,7 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | StartDato | datetime | [dbo].[GEN_ARTSFUND_LN].[StartDato] | 
 | StedNavn | nvarchar(128) | [dbo].[GEN_ARTSFUND_LN].[StedNavn] | 
 | Program | nvarchar(64)| [dbo].[GEN_ARTSFUND_LN].[Program] | 
-| AktivitetsType | geometry | [dbo].[GEN_ARTSFUND_LN].[AktivitetsType] | 
+| AktivitetsType | nvarchar(128) | [dbo].[GEN_ARTSFUND_LN].[AktivitetsType] | 
 | KSStatus | nvarchar(100) | [dbo].[GEN_ARTSFUND_LN].[KSStatus] | 
 | Godkendt | bit | [dbo].[GEN_ARTSFUND_LN].[Godkendt] | 
 | Fladegeometri | geometry | [dbo].[GEN_ARTSFUND_LN].[Punktgeometri] | 
@@ -129,7 +129,7 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | StartDato | datetime | [dbo].[GEN_ARTSFUND_FL].[StartDato] | 
 | StedNavn | nvarchar(128) | [dbo].[GEN_ARTSFUND_FL].[StedNavn] | 
 | Program | nvarchar(64)| [dbo].[GEN_ARTSFUND_FL].[Program] | 
-| AktivitetsType | geometry | [dbo].[GEN_ARTSFUND_FL].[AktivitetsType] | 
+| AktivitetsType | nvarchar(128) | [dbo].[GEN_ARTSFUND_FL].[AktivitetsType] | 
 | KSStatus | nvarchar(100) | [dbo].[GEN_ARTSFUND_FL].[KSStatus] | 
 | Godkendt | bit | [dbo].[GEN_ARTSFUND_FL].[Godkendt] | 
 | Fladegeometri | geometry | [dbo].[GEN_ARTSFUND_FL].[Punktgeometri] | 
@@ -154,7 +154,7 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | StartDato | datetime | [dbo].[GEN_ARTSFUND_PKT].[StartDato] | 
 | StedNavn | nvarchar(128) | [dbo].[GEN_ARTSFUND_PKT].[StedNavn] | 
 | Program | nvarchar(64)| [dbo].[GEN_ARTSFUND_PKT].[Program] | 
-| AktivitetsType | geometry | [dbo].[GEN_ARTSFUND_PKT].[AktivitetsType] | 
+| AktivitetsType | nvarchar(128) | [dbo].[GEN_ARTSFUND_PKT].[AktivitetsType] | 
 | KSStatus | nvarchar(100) | [dbo].[GEN_ARTSFUND_PKT].[KSStatus] | 
 | Godkendt | bit | [dbo].[GEN_ARTSFUND_PKT].[Godkendt] | 
 | Fladegeometri | geometry | [dbo].[GEN_ARTSFUND_PKT].[Punktgeometri] | 
@@ -204,7 +204,7 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | StartDato | datetime | [dbo].[KORTLAEG_LEVESTEDER_PKT].[StartDato] | 
 | StedNavn | nvarchar(128) | [dbo].[KORTLAEG_LEVESTEDER_PKT].[StedNavn] | 
 | Program | nvarchar(64)| [dbo].[KORTLAEG_LEVESTEDER_PKT].[Program] | 
-| AktivitetsType | geometry | [dbo].[KORTLAEG_LEVESTEDER_PKT].[AktivitetsType] | 
+| AktivitetsType | nvarchar(128) | [dbo].[KORTLAEG_LEVESTEDER_PKT].[AktivitetsType] | 
 | KSStatus | nvarchar(100) | [dbo].[KORTLAEG_LEVESTEDER_PKT].[KSStatus] | 
 | Godkendt | bit | [dbo].[KORTLAEG_LEVESTEDER_PKT].[Godkendt] | 
 | Fladegeometri | geometry | [dbo].[KORTLAEG_LEVESTEDER_PKT].[Punktgeometri] | 
@@ -229,7 +229,7 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | StartDato | datetime | [dbo].[KORTLAEG_LEVESTEDER_FL].[StartDato] | 
 | StedNavn | nvarchar(128) | [dbo].[KORTLAEG_LEVESTEDER_FL].[StedNavn] | 
 | Program | nvarchar(64)| [dbo].[KORTLAEG_LEVESTEDER_FL].[Program] | 
-| AktivitetsType | geometry | [dbo].[KORTLAEG_LEVESTEDER_FL].[AktivitetsType] | 
+| AktivitetsType | nvarchar(128) | [dbo].[KORTLAEG_LEVESTEDER_FL].[AktivitetsType] | 
 | KSStatus | nvarchar(100) | [dbo].[KORTLAEG_LEVESTEDER_FL].[KSStatus] | 
 | Godkendt | bit | [dbo].[KORTLAEG_LEVESTEDER_FL].[Godkendt] | 
 | Fladegeometri | geometry | [dbo].[KORTLAEG_LEVESTEDER_FL].[Punktgeometri] | 
