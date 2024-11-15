@@ -228,13 +228,21 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | AnsvarligInstitutionCVR | int | [dbo].[KORTLAEG_NATURTYPER_FL].[AnsvarligInstitutionCVR] | 
 | StartDato | datetime | [dbo].[KORTLAEG_NATURTYPER_FL].[StartDato] | 
 | StedNavn | nvarchar(100) | [dbo].[KORTLAEG_NATURTYPER_FL].[StedNavn] | 
-| Program | nvarchar(64)| [dbo].[KORTLAEG_NATURTYPER_FL].[Program] | 
+| Program | nvarchar(128)| [dbo].[KORTLAEG_NATURTYPER_FL].[Program] | 
 | AktivitetsType | nvarchar(128) | [dbo].[KORTLAEG_NATURTYPER_FL].[AktivitetsType] | 
 | KSStatus | nvarchar(100) | [dbo].[KORTLAEG_NATURTYPER_FL].[KSStatus] | 
 | Godkendt | bit | [dbo].[KORTLAEG_NATURTYPER_FL].[Godkendt] | 
 | Fladegeometri | geometry | [dbo].[KORTLAEG_NATURTYPER_FL].[Fladegeometri] | 
-| Fladegeometri | geometry | [dbo].[KORTLAEG_NATURTYPER_FL].[Fladegeometri] | 
-P25-noeglepunkt
+| Naturtype | nvarchar(250) | [dbo].[KORTLAEG_NATURTYPER_FL].[Naturtype] | 
+| ArealandelPct | float | [dbo].[KORTLAEG_NATURTYPER_FL].[ArealandelPct] | 
+| NaturTilstandsIndeks | float | [dbo].[KORTLAEG_NATURTYPER_FL].[NaturTilstandsIndeks] | 
+| StrukturIndeks | float | [dbo].[KORTLAEG_NATURTYPER_FL].[StrukturIndeks] | 
+| ArtsIndeks | float | [dbo].[KORTLAEG_NATURTYPER_FL].[ArtsIndeks] | 
+| Stjernearter1 | int | [dbo].[KORTLAEG_NATURTYPER_FL].[Stjernearter1] | 
+| Stjernearter2 | int | [dbo].[KORTLAEG_NATURTYPER_FL].[Stjernearter2] | 
+| Problemarter | int | [dbo].[KORTLAEG_NATURTYPER_FL].[Problemarter] | 
+| P25-noeglepunkt | nvarchar(250) | [dbo].[KORTLAEG_NATURTYPER_FL].[P25-noeglepunkt] | 
+
 
 ## Distribution Table: [NAT_BESIGTIGELSER_FL]
 Extract one record per location having at least one StatusDeclarationXGeometry from Jord to the distribution database in Arealdata
