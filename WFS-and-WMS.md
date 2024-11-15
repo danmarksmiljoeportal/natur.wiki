@@ -21,4 +21,10 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | DanskNavn | nvarchar(64) | [dbo].[ART_BILAGSARTER].[DanskNavn] | 
 | VidenskabeligtNavn | nvarchar(64)| [dbo].[ART_BILAGSARTER].[VidenskabeligtNavn] | 
 | Rige| nvarchar(64)| [dbo].[ART_BILAGSARTER].[Rige] | 
+| Punktgeometri| geometry | [dbo].[ART_BILAGSARTER].[Punktgeometri] | 
+| Usikkerhed | float | [dbo].[ART_BILAGSARTER].[Usikkerhed] | 
+| StedNavn| nvarchar(100)| [dbo].[ART_BILAGSARTER].[StedNavn] | 
+| AdministrativeLister| nvarchar(1024)| [dbo].[ART_BILAGSARTER].[AdministrativeLister] | 
+| KSStatus| nvarchar(100) | [dbo].[ART_BILAGSARTER].[KSStatus] | 
+| Godkendt| bit | [dbo].[ART_BILAGSARTER].[Godkendt] | 
 
