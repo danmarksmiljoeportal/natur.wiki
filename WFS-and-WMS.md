@@ -102,7 +102,7 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | AnsvarligInstitution | nvarchar(64) | [dbo].[GEN_ARTSFUND_LN].[AnsvarligInstitution] | 
 | AnsvarligInstitutionCVR | int | [dbo].[GEN_ARTSFUND_LN].[AnsvarligInstitutionCVR] | 
 | StartDato | datetime | [dbo].[GEN_ARTSFUND_LN].[StartDato] | 
-| StedNavn | nvarchar(128) | [dbo].[GEN_ARTSFUND_LN].[StedNavn] | 
+| StedNavn | nvarchar(100) | [dbo].[GEN_ARTSFUND_LN].[StedNavn] | 
 | Program | nvarchar(64)| [dbo].[GEN_ARTSFUND_LN].[Program] | 
 | AktivitetsType | nvarchar(128) | [dbo].[GEN_ARTSFUND_LN].[AktivitetsType] | 
 | KSStatus | nvarchar(100) | [dbo].[GEN_ARTSFUND_LN].[KSStatus] | 
@@ -127,7 +127,7 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | AnsvarligInstitution | nvarchar(64) | [dbo].[GEN_ARTSFUND_FL].[AnsvarligInstitution] | 
 | AnsvarligInstitutionCVR | int | [dbo].[GEN_ARTSFUND_FL].[AnsvarligInstitutionCVR] | 
 | StartDato | datetime | [dbo].[GEN_ARTSFUND_FL].[StartDato] | 
-| StedNavn | nvarchar(128) | [dbo].[GEN_ARTSFUND_FL].[StedNavn] | 
+| StedNavn | nvarchar(100) | [dbo].[GEN_ARTSFUND_FL].[StedNavn] | 
 | Program | nvarchar(64)| [dbo].[GEN_ARTSFUND_FL].[Program] | 
 | AktivitetsType | nvarchar(128) | [dbo].[GEN_ARTSFUND_FL].[AktivitetsType] | 
 | KSStatus | nvarchar(100) | [dbo].[GEN_ARTSFUND_FL].[KSStatus] | 
@@ -152,7 +152,7 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | AnsvarligInstitution | nvarchar(64) | [dbo].[GEN_ARTSFUND_PKT].[AnsvarligInstitution] | 
 | AnsvarligInstitutionCVR | int | [dbo].[GEN_ARTSFUND_PKT].[AnsvarligInstitutionCVR] | 
 | StartDato | datetime | [dbo].[GEN_ARTSFUND_PKT].[StartDato] | 
-| StedNavn | nvarchar(128) | [dbo].[GEN_ARTSFUND_PKT].[StedNavn] | 
+| StedNavn | nvarchar(100) | [dbo].[GEN_ARTSFUND_PKT].[StedNavn] | 
 | Program | nvarchar(64)| [dbo].[GEN_ARTSFUND_PKT].[Program] | 
 | AktivitetsType | nvarchar(128) | [dbo].[GEN_ARTSFUND_PKT].[AktivitetsType] | 
 | KSStatus | nvarchar(100) | [dbo].[GEN_ARTSFUND_PKT].[KSStatus] | 
@@ -177,7 +177,7 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | AnsvarligInstitution | nvarchar(64) | [dbo].[KORTLAEG_LEVESTEDER_FL].[AnsvarligInstitution] | 
 | AnsvarligInstitutionCVR | int | [dbo].[KORTLAEG_LEVESTEDER_FL].[AnsvarligInstitutionCVR] | 
 | StartDato | datetime | [dbo].[KORTLAEG_LEVESTEDER_FL].[StartDato] | 
-| StedNavn | nvarchar(128) | [dbo].[KORTLAEG_LEVESTEDER_FL].[StedNavn] | 
+| StedNavn | nvarchar(100) | [dbo].[KORTLAEG_LEVESTEDER_FL].[StedNavn] | 
 | Program | nvarchar(64)| [dbo].[KORTLAEG_LEVESTEDER_FL].[Program] | 
 | AktivitetsType | geometry | [dbo].[KORTLAEG_LEVESTEDER_FL].[AktivitetsType] | 
 | KSStatus | nvarchar(100) | [dbo].[KORTLAEG_LEVESTEDER_FL].[KSStatus] | 
@@ -202,7 +202,7 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | AnsvarligInstitution | nvarchar(64) | [dbo].[KORTLAEG_LEVESTEDER_PKT].[AnsvarligInstitution] | 
 | AnsvarligInstitutionCVR | int | [dbo].[KORTLAEG_LEVESTEDER_PKT].[AnsvarligInstitutionCVR] | 
 | StartDato | datetime | [dbo].[KORTLAEG_LEVESTEDER_PKT].[StartDato] | 
-| StedNavn | nvarchar(128) | [dbo].[KORTLAEG_LEVESTEDER_PKT].[StedNavn] | 
+| StedNavn | nvarchar(100) | [dbo].[KORTLAEG_LEVESTEDER_PKT].[StedNavn] | 
 | Program | nvarchar(64)| [dbo].[KORTLAEG_LEVESTEDER_PKT].[Program] | 
 | AktivitetsType | nvarchar(128) | [dbo].[KORTLAEG_LEVESTEDER_PKT].[AktivitetsType] | 
 | KSStatus | nvarchar(100) | [dbo].[KORTLAEG_LEVESTEDER_PKT].[KSStatus] | 
@@ -227,7 +227,7 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | AnsvarligInstitution | nvarchar(64) | [dbo].[KORTLAEG_LEVESTEDER_FL].[AnsvarligInstitution] | 
 | AnsvarligInstitutionCVR | int | [dbo].[KORTLAEG_LEVESTEDER_FL].[AnsvarligInstitutionCVR] | 
 | StartDato | datetime | [dbo].[KORTLAEG_LEVESTEDER_FL].[StartDato] | 
-| StedNavn | nvarchar(128) | [dbo].[KORTLAEG_LEVESTEDER_FL].[StedNavn] | 
+| StedNavn | nvarchar(100) | [dbo].[KORTLAEG_LEVESTEDER_FL].[StedNavn] | 
 | Program | nvarchar(64)| [dbo].[KORTLAEG_LEVESTEDER_FL].[Program] | 
 | AktivitetsType | nvarchar(128) | [dbo].[KORTLAEG_LEVESTEDER_FL].[AktivitetsType] | 
 | KSStatus | nvarchar(100) | [dbo].[KORTLAEG_LEVESTEDER_FL].[KSStatus] | 
