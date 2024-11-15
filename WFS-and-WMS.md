@@ -107,7 +107,7 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | AktivitetsType | nvarchar(128) | [dbo].[GEN_ARTSFUND_LN].[AktivitetsType] | 
 | KSStatus | nvarchar(100) | [dbo].[GEN_ARTSFUND_LN].[KSStatus] | 
 | Godkendt | bit | [dbo].[GEN_ARTSFUND_LN].[Godkendt] | 
-| Fladegeometri | geometry | [dbo].[GEN_ARTSFUND_LN].[Linjegeometri] | 
+| Linjegeometri | geometry | [dbo].[GEN_ARTSFUND_LN].[Linjegeometri] | 
 
 ## Distribution Table: [GEN_ARTSFUND_FL]
 Extract one record per location having at least one StatusDeclarationXGeometry from Jord to the distribution database in Arealdata
@@ -157,7 +157,7 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | AktivitetsType | nvarchar(128) | [dbo].[GEN_ARTSFUND_PKT].[AktivitetsType] | 
 | KSStatus | nvarchar(100) | [dbo].[GEN_ARTSFUND_PKT].[KSStatus] | 
 | Godkendt | bit | [dbo].[GEN_ARTSFUND_PKT].[Godkendt] | 
-| Fladegeometri | geometry | [dbo].[GEN_ARTSFUND_PKT].[Fladegeometri] | 
+| Punktgeometri | geometry | [dbo].[GEN_ARTSFUND_PKT].[Punktgeometri] | 
 
 ## Distribution Table: [KORTLAEG_LEVESTEDER_FL]
 Extract one record per location having at least one StatusDeclarationXGeometry from Jord to the distribution database in Arealdata
@@ -207,7 +207,7 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | AktivitetsType | nvarchar(128) | [dbo].[KORTLAEG_LEVESTEDER_PKT].[AktivitetsType] | 
 | KSStatus | nvarchar(100) | [dbo].[KORTLAEG_LEVESTEDER_PKT].[KSStatus] | 
 | Godkendt | bit | [dbo].[KORTLAEG_LEVESTEDER_PKT].[Godkendt] | 
-| Fladegeometri | geometry | [dbo].[KORTLAEG_LEVESTEDER_PKT].[Fladegeometri] | 
+| Punktgeometri | geometry | [dbo].[KORTLAEG_LEVESTEDER_PKT].[Punktgeometri] | 
 
 ## Distribution Table: [KORTLAEG_LEVESTEDER_FL]
 Extract one record per location having at least one StatusDeclarationXGeometry from Jord to the distribution database in Arealdata
