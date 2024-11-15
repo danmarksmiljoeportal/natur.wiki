@@ -56,6 +56,34 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | KSStatus| nvarchar(100) | [dbo].[ART_INVASIVEARTER].[KSStatus] | 
 | Godkendt| bit | [dbo].[ART_INVASIVEARTER].[Godkendt] | 
 
+## Distribution Table: [GEN_ARTSFUND_FL]
+Extract one record per location having at least one StatusDeclarationXGeometry from Jord to the distribution database in Arealdata
+
+## WFS example of data
+https://naturarealdatageo.miljoeportal.dk/geoserver/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:GEN_ARTSFUND_FL&version=2.0.0
+https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:GEN_ARTSFUND_FL&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
+
+### Columns
+
+| Name | Type | Data source |  
+| --- | --- | --- | 
+| AktivitetsID | int | [dbo].[ART_ROEDLISTEARTER].[AktivitetsID]| 
+| Lokalitetsnr | datetime | [dbo].[ART_ROEDLISTEARTER].[OpdateretDato] | 
+| Link | nvarchar(250)| [dbo].[ART_ROEDLISTEARTER].[Link] | 
+| ArtRegID | int | [dbo].[ART_ROEDLISTEARTER].[ArtRegID] | 
+| Indsamlingsformal | nvarchar(64) | [dbo].[ART_ROEDLISTEARTER].[Indsamlingsformal] | 
+| AnsvarligInstitution | nvarchar(64) | [dbo].[ART_ROEDLISTEARTER].[AnsvarligInstitution] | 
+| Feltregistrering | datetime | [dbo].[ART_ROEDLISTEARTER].[Feltregistrering] | 
+| DanskNavn | nvarchar(64) | [dbo].[ART_ROEDLISTEARTER].[DanskNavn] | 
+| VidenskabeligtNavn | nvarchar(64)| [dbo].[ART_ROEDLISTEARTER].[VidenskabeligtNavn] | 
+| Rige| nvarchar(64)| [dbo].[ART_ROEDLISTEARTER].[Rige] | 
+| Punktgeometri| geometry | [dbo].[ART_ROEDLISTEARTER].[Punktgeometri] | 
+| Usikkerhed | float | [dbo].[ART_ROEDLISTEARTER].[Usikkerhed] | 
+| StedNavn| nvarchar(100)| [dbo].[ART_ROEDLISTEARTER].[StedNavn] | 
+| AdministrativeLister| nvarchar(1024)| [dbo].[ART_ROEDLISTEARTER].[AdministrativeLister] | 
+| KSStatus| nvarchar(100) | [dbo].[ART_ROEDLISTEARTER].[KSStatus] | 
+| Godkendt| bit | [dbo].[ART_ROEDLISTEARTER].[Godkendt] | 
+
 ## Distribution Table: [ART_ROEDLISTEARTER]
 Extract one record per location having at least one StatusDeclarationXGeometry from Jord to the distribution database in Arealdata
 
