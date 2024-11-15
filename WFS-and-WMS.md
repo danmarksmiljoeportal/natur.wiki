@@ -617,7 +617,7 @@ https://naturarealdatageo.udv.miljoeportal.dk/geoserver/ows?request=GetFeature&s
 | AktivitetsType | nvarchar(128) | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2022_2024_Private_Arealer].[AktivitetsType] | 
 | KSStatus | nvarchar(100) | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2022_2024_Private_Arealer].[KSStatus] | 
 | Godkendt | bit | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2022_2024_Private_Arealer].[Godkendt] | 
-| Geometri | geometry | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2022_2024_Private_Arealer].[Fladegeometri] | 
+| Geometri | geometry | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2022_2024_Private_Arealer].[Geometri] | 
 | Naturtype | nvarchar(250) | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2022_2024_Private_Arealer].[Naturtype] | 
 | ArealandelPct | float | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2022_2024_Private_Arealer].[ArealandelPct] | 
 | NaturTilstandsIndeks | float | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2022_2024_Private_Arealer].[NaturTilstandsIndeks] | 
