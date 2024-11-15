@@ -5,7 +5,13 @@ Natur (a.k.a. "Naturdatabasen") collects and distributes information about natur
 The REST API has predictable resource-oriented URLs, accepts form-encoded request bodies, returns JSON-encoded responses, and uses standard HTTP response codes, authentication, and verbs.
 
 You can learn more about using the REST service via Swagger or OpenAPI. You can find links to these below.
-
+| Environment | Type | Endpoint | 
+| ----------- | ---------------- |----| 
+| UDV | Url | https://naturdata.udv.miljoeportal.dk/ |
+| UDV | Swagger | https://nature-api.udv.miljoeportal.dk/swagger/index.html |
+| UDV | API Document | https://nature-api.udv.miljoeportal.dk/openapi/ |
+| UDV | Report | https://jord-report.udv.miljoeportal.dk/ |
+| UDV | Geoserver WMS | https://b0501-udv-arldgeo-app.azurewebsites.net/geoserver/ows?
 ### Endpoints
 | Environment | Url | Swagger | API Document|
 | ----------- | ---------------- |----|---|
