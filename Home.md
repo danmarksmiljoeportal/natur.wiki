@@ -27,7 +27,7 @@ You can learn more about using the REST service via Swagger or OpenAPI. You can 
 | PROD | API Document | https://nature-api.udv.miljoeportal.dk/openapi/ |
 | PROD | Report | https://naturereport.udv.miljoeportal.dk/ |
 | PROD | Geoserver WMS | https://naturarealdatageo.miljoeportal.dk/geoserver/ows?  |
-
+/*
 ### Endpoints
 | Environment | Url | Swagger | API Document|
 | ----------- | ---------------- |----|---|
@@ -35,7 +35,7 @@ You can learn more about using the REST service via Swagger or OpenAPI. You can 
 | TEST        | https://naturdata.test.miljoeportal.dk/ | https://nature-api.test.miljoeportal.dk/swagger/index.html | https://nature-api.test.miljoeportal.dk/openapi/|
 | DEMO        | https://naturdata.demo.miljoeportal.dk/ | https://nature-api.demo.miljoeportal.dk/swagger/index.html | https://nature-api.demo.miljoeportal.dk/openapi/| 
 | PROD        | https://naturdata.miljoeportal.dk/ | https://nature-api.miljoeportal.dk/swagger/index.html | https://nature-api.miljoeportal.dk/openapi/ |
-
+*/
 If you need information on how to use Swagger, we have added a small guideline [here](https://github.com/danmarksmiljoeportal/natur/wiki/Swagger---How-To).
 
 If you need information on how to get authorized for using the REST endpoint, please click [here](https://github.com/danmarksmiljoeportal/natur/wiki/Authentication-and-Authorisation).
