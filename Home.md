@@ -22,10 +22,10 @@ You can learn more about using the REST service via Swagger or OpenAPI. You can 
 | DEMO | API Document | https://nature-api.demo.miljoeportal.dk/openapi/ |
 | DEMO | Report | https://naturereport.demo.miljoeportal.dk/ |
 | DEMO | Geoserver WMS | https://naturarealdatageo.demo.miljoeportal.dk/geoserver/ows?  |
-| PROD | Url | https://naturdata.udv.miljoeportal.dk/ |
-| PROD | Swagger | https://nature-api.udv.miljoeportal.dk/swagger/index.html |
-| PROD | API Document | https://nature-api.udv.miljoeportal.dk/openapi/ |
-| PROD | Report | https://naturereport.udv.miljoeportal.dk/ |
+| PROD | Url | https://naturdata.miljoeportal.dk/ |
+| PROD | Swagger | https://nature-api.miljoeportal.dk/swagger/index.html |
+| PROD | API Document | https://nature-api.miljoeportal.dk/openapi/ |
+| PROD | Report | https://naturereport.miljoeportal.dk/ |
 | PROD | Geoserver WMS | https://naturarealdatageo.miljoeportal.dk/geoserver/ows?  |
 
 
