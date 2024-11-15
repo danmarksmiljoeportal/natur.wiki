@@ -244,6 +244,40 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | P25-noeglepunkt | nvarchar(250) | [dbo].[KORTLAEG_NATURTYPER_FL].[P25-noeglepunkt] | 
 
 
+## Distribution Table: [KORTLAEG_NATURTYPER_PKT]
+Extract one record per location having at least one StatusDeclarationXGeometry from Jord to the distribution database in Arealdata
+
+## WFS example of data
+https://naturarealdatageo.miljoeportal.dk/geoserver/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:KORTLAEG_NATURTYPER_PKT&version=2.0.0
+https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:KORTLAEG_NATURTYPER_PKT&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
+
+### Columns
+
+| Name | Type | Data source |  
+| --- | --- | --- | 
+| AktivitetsID | int | [dbo].[KORTLAEG_NATURTYPER_PKT].[AktivitetsID]| 
+| OpdateretDato | datetime | [dbo].[KORTLAEG_NATURTYPER_PKT].[OpdateretDato] | 
+| Link | nvarchar(250)| [dbo].[KORTLAEG_NATURTYPER_PKT].[Link] | 
+| Indsamlingsformal | nvarchar(64) | [dbo].[KORTLAEG_NATURTYPER_PKT].[Indsamlingsformal] | 
+| AnsvarligInstitution | nvarchar(64) | [dbo].[KORTLAEG_NATURTYPER_PKT].[AnsvarligInstitution] | 
+| AnsvarligInstitutionCVR | int | [dbo].[KORTLAEG_NATURTYPER_PKT].[AnsvarligInstitutionCVR] | 
+| StartDato | datetime | [dbo].[KORTLAEG_NATURTYPER_PKT].[StartDato] | 
+| StedNavn | nvarchar(100) | [dbo].[KORTLAEG_NATURTYPER_PKT].[StedNavn] | 
+| Program | nvarchar(128)| [dbo].[KORTLAEG_NATURTYPER_PKT].[Program] | 
+| AktivitetsType | nvarchar(128) | [dbo].[KORTLAEG_NATURTYPER_PKT].[AktivitetsType] | 
+| KSStatus | nvarchar(100) | [dbo].[KORTLAEG_NATURTYPER_PKT].[KSStatus] | 
+| Godkendt | bit | [dbo].[KORTLAEG_NATURTYPER_PKT].[Godkendt] | 
+| Punktgeometri | geometry | [dbo].[KORTLAEG_NATURTYPER_PKT].[Fladegeometri] | 
+| Naturtype | nvarchar(250) | [dbo].[KORTLAEG_NATURTYPER_PKT].[Naturtype] | 
+| ArealandelPct | float | [dbo].[KORTLAEG_NATURTYPER_PKT].[ArealandelPct] | 
+| NaturTilstandsIndeks | float | [dbo].[KORTLAEG_NATURTYPER_PKT].[NaturTilstandsIndeks] | 
+| StrukturIndeks | float | [dbo].[KORTLAEG_NATURTYPER_PKT].[StrukturIndeks] | 
+| ArtsIndeks | float | [dbo].[KORTLAEG_NATURTYPER_PKT].[ArtsIndeks] | 
+| Stjernearter1 | int | [dbo].[KORTLAEG_NATURTYPER_PKT].[Stjernearter1] | 
+| Stjernearter2 | int | [dbo].[KORTLAEG_NATURTYPER_PKT].[Stjernearter2] | 
+| Problemarter | int | [dbo].[KORTLAEG_NATURTYPER_PKT].[Problemarter] | 
+| P25-noeglepunkt | nvarchar(250) | [dbo].[KORTLAEG_NATURTYPER_PKT].[P25-noeglepunkt] | 
+
 ## Distribution Table: [NAT_BESIGTIGELSER_FL]
 Extract one record per location having at least one StatusDeclarationXGeometry from Jord to the distribution database in Arealdata
 
