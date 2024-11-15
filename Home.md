@@ -11,7 +11,8 @@ You can learn more about using the REST service via Swagger or OpenAPI. You can 
 | UDV | Swagger | https://nature-api.udv.miljoeportal.dk/swagger/index.html |
 | UDV | API Document | https://nature-api.udv.miljoeportal.dk/openapi/ |
 | UDV | Report | https://jord-report.udv.miljoeportal.dk/ |
-| UDV | Geoserver WMS | https://b0501-udv-arldgeo-app.azurewebsites.net/geoserver/ows?
+| UDV | Geoserver WMS | https://naturarealdatageo.miljoeportal.dk/geoserver/ows?  |
+
 ### Endpoints
 | Environment | Url | Swagger | API Document|
 | ----------- | ---------------- |----|---|
