@@ -208,3 +208,53 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | KSStatus | nvarchar(100) | [dbo].[KORTLAEG_LEVESTEDER_PKT].[KSStatus] | 
 | Godkendt | bit | [dbo].[KORTLAEG_LEVESTEDER_PKT].[Godkendt] | 
 | Fladegeometri | geometry | [dbo].[KORTLAEG_LEVESTEDER_PKT].[Punktgeometri] | 
+
+## Distribution Table: [KORTLAEG_LEVESTEDER_FL]
+Extract one record per location having at least one StatusDeclarationXGeometry from Jord to the distribution database in Arealdata
+
+## WFS example of data
+https://naturarealdatageo.miljoeportal.dk/geoserver/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:KORTLAEG_LEVESTEDER_FL&version=2.0.0
+https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:KORTLAEG_LEVESTEDER_FL&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
+
+### Columns
+
+| Name | Type | Data source |  
+| --- | --- | --- | 
+| AktivitetsID | int | [dbo].[KORTLAEG_LEVESTEDER_FL].[AktivitetsID]| 
+| OpdateretDato | datetime | [dbo].[KORTLAEG_LEVESTEDER_FL].[OpdateretDato] | 
+| Link | nvarchar(250)| [dbo].[KORTLAEG_LEVESTEDER_FL].[Link] | 
+| Indsamlingsformal | nvarchar(64) | [dbo].[KORTLAEG_LEVESTEDER_FL].[Indsamlingsformal] | 
+| AnsvarligInstitution | nvarchar(64) | [dbo].[KORTLAEG_LEVESTEDER_FL].[AnsvarligInstitution] | 
+| AnsvarligInstitutionCVR | int | [dbo].[KORTLAEG_LEVESTEDER_FL].[AnsvarligInstitutionCVR] | 
+| StartDato | datetime | [dbo].[KORTLAEG_LEVESTEDER_FL].[StartDato] | 
+| StedNavn | nvarchar(128) | [dbo].[KORTLAEG_LEVESTEDER_FL].[StedNavn] | 
+| Program | nvarchar(64)| [dbo].[KORTLAEG_LEVESTEDER_FL].[Program] | 
+| AktivitetsType | geometry | [dbo].[KORTLAEG_LEVESTEDER_FL].[AktivitetsType] | 
+| KSStatus | nvarchar(100) | [dbo].[KORTLAEG_LEVESTEDER_FL].[KSStatus] | 
+| Godkendt | bit | [dbo].[KORTLAEG_LEVESTEDER_FL].[Godkendt] | 
+| Fladegeometri | geometry | [dbo].[KORTLAEG_LEVESTEDER_FL].[Punktgeometri] | 
+
+## Distribution Table: [NAT_BESIGTIGELSER_FL]
+Extract one record per location having at least one StatusDeclarationXGeometry from Jord to the distribution database in Arealdata
+
+## WFS example of data
+https://naturarealdatageo.miljoeportal.dk/geoserver/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:NAT_BESIGTIGELSER_FL&version=2.0.0
+https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:NAT_BESIGTIGELSER_FL&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
+
+### Columns
+
+| Name | Type | Data source |  
+| --- | --- | --- | 
+| AktivitetsID | int | [dbo].[NAT_BESIGTIGELSER_FL].[AktivitetsID]| 
+| OpdateretDato | datetime | [dbo].[NAT_BESIGTIGELSER_FL].[OpdateretDato] | 
+| Link | nvarchar(250)| [dbo].[NAT_BESIGTIGELSER_FL].[Link] | 
+| Indsamlingsformal | nvarchar(64) | [dbo].[NAT_BESIGTIGELSER_FL].[Indsamlingsformal] | 
+| AnsvarligInstitution | nvarchar(64) | [dbo].[NAT_BESIGTIGELSER_FL].[AnsvarligInstitution] | 
+| AnsvarligInstitutionCVR | int | [dbo].[NAT_BESIGTIGELSER_FL].[AnsvarligInstitutionCVR] | 
+| StartDato | datetime | [dbo].[NAT_BESIGTIGELSER_FL].[StartDato] | 
+| StedNavn | nvarchar(128) | [dbo].[NAT_BESIGTIGELSER_FL].[StedNavn] | 
+| Program | nvarchar(64)| [dbo].[NAT_BESIGTIGELSER_FL].[Program] | 
+| AktivitetsType | geometry | [dbo].[NAT_BESIGTIGELSER_FL].[AktivitetsType] | 
+| KSStatus | nvarchar(100) | [dbo].[NAT_BESIGTIGELSER_FL].[KSStatus] | 
+| Godkendt | bit | [dbo].[NAT_BESIGTIGELSER_FL].[Godkendt] | 
+| Fladegeometri | geometry | [dbo].[NAT_BESIGTIGELSER_FL].[Punktgeometri] | 
