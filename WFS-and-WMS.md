@@ -11,14 +11,14 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 
 | Name | Type | Data source |  
 | --- | --- | --- | 
-| AktivitetsID | ?? | [dbo].[ART_BILAGSARTER].[??]| 
-| Lokalitetsnr | nvarchar(64)| [dbo].[ART_BILAGSARTER].[??] | 
-| Link | nvarchar(128)| [dbo].[ART_BILAGSARTER].[??] | 
-| ArtRegID | nvarchar(128)| [dbo].[ART_BILAGSARTER].[??] | 
-| Indsamlingsformal | nvarchar(128)| [dbo].[ART_BILAGSARTER].[??] | 
-| AnsvarligInstitution | nvarchar(128)| [dbo].[ART_BILAGSARTER].[??] | 
-| Feltregistrering | nvarchar(128)| [dbo].[ART_BILAGSARTER].[??] | 
-| DanskNavn | nvarchar(128)| [dbo].[ART_BILAGSARTER].[??] | 
-| VidenskabeligtNavn | nvarchar(128)| [dbo].[ART_BILAGSARTER].[??] | 
-| Rige| nvarchar(128)| [dbo].[ART_BILAGSARTER].[??] | 
+| AktivitetsID | int | [dbo].[ART_BILAGSARTER].[AktivitetsID]| 
+| Lokalitetsnr | datetime | [dbo].[ART_BILAGSARTER].[OpdateretDato] | 
+| Link | nvarchar(250)| [dbo].[ART_BILAGSARTER].[Link] | 
+| ArtRegID | int | [dbo].[ART_BILAGSARTER].[ArtRegID] | 
+| Indsamlingsformal | nvarchar(64) | [dbo].[ART_BILAGSARTER].[Indsamlingsformal] | 
+| AnsvarligInstitution | nvarchar(64) | [dbo].[ART_BILAGSARTER].[AnsvarligInstitution] | 
+| Feltregistrering | datetime | [dbo].[ART_BILAGSARTER].[Feltregistrering] | 
+| DanskNavn | nvarchar(64) | [dbo].[ART_BILAGSARTER].[DanskNavn] | 
+| VidenskabeligtNavn | nvarchar(64)| [dbo].[ART_BILAGSARTER].[VidenskabeligtNavn] | 
+| Rige| nvarchar(64)| [dbo].[ART_BILAGSARTER].[Rige] | 
 
