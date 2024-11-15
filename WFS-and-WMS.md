@@ -4,9 +4,8 @@ Natur offers distribution tables that extract data from the main database and ex
 Extract one record per location having at least one StatusDeclarationXGeometry from Jord to the distribution database in Arealdata
 
 ## WFS example of data
-https://b0501-prod-arldgeo-app.azurewebsites.net/geoserver/ows?request=GetFeature&service=WFS&version=1.0.0&Typename=DKJord:View_Lokaliteter&maxFeatures=5
-
-https://b0501-prod-arldgeo-app.azurewebsites.net/geoserver/ows?request=GetFeature&service=WFS&version=1.0.0&Typename=DKJord:View_Lokaliteter&maxFeatures=5&CQL_Filter=Lokalitetsnr=%27101-00030%27
+https://naturarealdatageo.miljoeportal.dk/geoserver/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:ART_BILAGSARTER&version=2.0.0
+https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:ART_BILAGSARTER&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
 
 ### Columns
 
