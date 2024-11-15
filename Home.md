@@ -17,10 +17,10 @@ You can learn more about using the REST service via Swagger or OpenAPI. You can 
 | TEST | API Document | https://nature-api.test.miljoeportal.dk/openapi/ |
 | TEST | Report | https://naturereport.test.miljoeportal.dk/ |
 | TEST | Geoserver WMS | https://naturarealdatageo.test.miljoeportal.dk/geoserver/ows?  |
-| DEMO | Url | https://naturdata.udv.miljoeportal.dk/ |
-| DEMO | Swagger | https://nature-api.udv.miljoeportal.dk/swagger/index.html |
-| DEMO | API Document | https://nature-api.udv.miljoeportal.dk/openapi/ |
-| DEMO | Report | https://naturereport.udv.miljoeportal.dk/ |
+| DEMO | Url | https://naturdata.demo.miljoeportal.dk/ |
+| DEMO | Swagger | https://nature-api.demo.miljoeportal.dk/swagger/index.html |
+| DEMO | API Document | https://nature-api.demo.miljoeportal.dk/openapi/ |
+| DEMO | Report | https://naturereport.demo.miljoeportal.dk/ |
 | DEMO | Geoserver WMS | https://naturarealdatageo.demo.miljoeportal.dk/geoserver/ows?  |
 | PROD | Url | https://naturdata.udv.miljoeportal.dk/ |
 | PROD | Swagger | https://nature-api.udv.miljoeportal.dk/swagger/index.html |
@@ -28,13 +28,7 @@ You can learn more about using the REST service via Swagger or OpenAPI. You can 
 | PROD | Report | https://naturereport.udv.miljoeportal.dk/ |
 | PROD | Geoserver WMS | https://naturarealdatageo.miljoeportal.dk/geoserver/ows?  |
 
-### Endpoints
-| Environment | Url | Swagger | API Document|
-| ----------- | ---------------- |----|---|
-| UDV       |  https://naturdata.udv.miljoeportal.dk/ | https://nature-api.udv.miljoeportal.dk/swagger/index.html | https://nature-api.udv.miljoeportal.dk/openapi/|
-| TEST        | https://naturdata.test.miljoeportal.dk/ | https://nature-api.test.miljoeportal.dk/swagger/index.html | https://nature-api.test.miljoeportal.dk/openapi/|
-| DEMO        | https://naturdata.demo.miljoeportal.dk/ | https://nature-api.demo.miljoeportal.dk/swagger/index.html | https://nature-api.demo.miljoeportal.dk/openapi/| 
-| PROD        | https://naturdata.miljoeportal.dk/ | https://nature-api.miljoeportal.dk/swagger/index.html | https://nature-api.miljoeportal.dk/openapi/ |
+
 
 If you need information on how to use Swagger, we have added a small guideline [here](https://github.com/danmarksmiljoeportal/natur/wiki/Swagger---How-To).
 
