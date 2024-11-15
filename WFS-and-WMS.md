@@ -12,7 +12,7 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | Name | Type | Data source |  
 | --- | --- | --- | 
 | AktivitetsID | int | [dbo].[ART_BILAGSARTER].[AktivitetsID]| 
-| Lokalitetsnr | datetime | [dbo].[ART_BILAGSARTER].[OpdateretDato] | 
+| OpdateretDato | datetime | [dbo].[ART_BILAGSARTER].[OpdateretDato] | 
 | Link | nvarchar(250)| [dbo].[ART_BILAGSARTER].[Link] | 
 | ArtRegID | int | [dbo].[ART_BILAGSARTER].[ArtRegID] | 
 | Indsamlingsformal | nvarchar(64) | [dbo].[ART_BILAGSARTER].[Indsamlingsformal] | 
@@ -40,7 +40,7 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | Name | Type | Data source |  
 | --- | --- | --- | 
 | AktivitetsID | int | [dbo].[ART_INVASIVEARTER].[AktivitetsID]| 
-| Lokalitetsnr | datetime | [dbo].[ART_INVASIVEARTER].[OpdateretDato] | 
+| OpdateretDato | datetime | [dbo].[ART_INVASIVEARTER].[OpdateretDato] | 
 | Link | nvarchar(250)| [dbo].[ART_INVASIVEARTER].[Link] | 
 | ArtRegID | int | [dbo].[ART_INVASIVEARTER].[ArtRegID] | 
 | Indsamlingsformal | nvarchar(64) | [dbo].[ART_INVASIVEARTER].[Indsamlingsformal] | 
@@ -68,7 +68,7 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | Name | Type | Data source |  
 | --- | --- | --- | 
 | AktivitetsID | int | [dbo].[ART_ROEDLISTEARTER].[AktivitetsID]| 
-| Lokalitetsnr | datetime | [dbo].[ART_ROEDLISTEARTER].[OpdateretDato] | 
+| OpdateretDato | datetime | [dbo].[ART_ROEDLISTEARTER].[OpdateretDato] | 
 | Link | nvarchar(250)| [dbo].[ART_ROEDLISTEARTER].[Link] | 
 | ArtRegID | int | [dbo].[ART_ROEDLISTEARTER].[ArtRegID] | 
 | Indsamlingsformal | nvarchar(64) | [dbo].[ART_ROEDLISTEARTER].[Indsamlingsformal] | 
@@ -96,15 +96,15 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | Name | Type | Data source |  
 | --- | --- | --- | 
 | AktivitetsID | int | [dbo].[GEN_ARTSFUND_FL].[AktivitetsID]| 
-| Lokalitetsnr | datetime | [dbo].[GEN_ARTSFUND_FL].[OpdateretDato] | 
+| OpdateretDato | datetime | [dbo].[GEN_ARTSFUND_FL].[OpdateretDato] | 
 | Link | nvarchar(250)| [dbo].[GEN_ARTSFUND_FL].[Link] | 
 | Indsamlingsformal | nvarchar(64) | [dbo].[GEN_ARTSFUND_FL].[Indsamlingsformal] | 
 | AnsvarligInstitution | nvarchar(64) | [dbo].[GEN_ARTSFUND_FL].[AnsvarligInstitution] | 
-| AnsvarligInstitutionCVR | nvarchar(64) | [dbo].[GEN_ARTSFUND_FL].[AnsvarligInstitution] | 
-| StartDato | datetime | [dbo].[GEN_ARTSFUND_FL].[Feltregistrering] | 
-| StedNavn | nvarchar(64) | [dbo].[GEN_ARTSFUND_FL].[DanskNavn] | 
-| VidenskabeligtNavn | nvarchar(64)| [dbo].[GEN_ARTSFUND_FL].[VidenskabeligtNavn] | 
-| Program | nvarchar(64)| [dbo].[GEN_ARTSFUND_FL].[Rige] | 
-| AktivitetsType | geometry | [dbo].[GEN_ARTSFUND_FL].[Punktgeometri] | 
-| KSStatus| nvarchar(100) | [dbo].[GEN_ARTSFUND_FL].[KSStatus] | 
-| Godkendt| bit | [dbo].[GEN_ARTSFUND_FL].[Godkendt] | 
+| AnsvarligInstitutionCVR | int | [dbo].[GEN_ARTSFUND_FL].[AnsvarligInstitutionCVR] | 
+| StartDato | datetime | [dbo].[GEN_ARTSFUND_FL].[StartDato] | 
+| StedNavn | nvarchar(128) | [dbo].[GEN_ARTSFUND_FL].[StedNavn] | 
+| Program | nvarchar(64)| [dbo].[GEN_ARTSFUND_FL].[Program] | 
+| AktivitetsType | geometry | [dbo].[GEN_ARTSFUND_FL].[AktivitetsType] | 
+| KSStatus | nvarchar(100) | [dbo].[GEN_ARTSFUND_FL].[KSStatus] | 
+| Godkendt | bit | [dbo].[GEN_ARTSFUND_FL].[Godkendt] | 
+| Fladegeometri | bit | [dbo].[GEN_ARTSFUND_FL].[Fladegeometri] | 
