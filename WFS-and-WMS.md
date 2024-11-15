@@ -570,28 +570,28 @@ https://naturarealdatageo.udv.miljoeportal.dk/geoserver/ows?request=GetFeature&s
 
 | Name | Type | Data source |  
 | --- | --- | --- | 
-| AktivitetsID | int | [dbo].[KORTLAEG_NATURTYPER_FL].[AktivitetsID]| 
-| OpdateretDato | datetime | [dbo].[KORTLAEG_NATURTYPER_FL].[OpdateretDato] | 
-| Link | nvarchar(250)| [dbo].[KORTLAEG_NATURTYPER_FL].[Link] | 
-| Indsamlingsformal | nvarchar(64) | [dbo].[KORTLAEG_NATURTYPER_FL].[Indsamlingsformal] | 
-| AnsvarligInstitution | nvarchar(64) | [dbo].[KORTLAEG_NATURTYPER_FL].[AnsvarligInstitution] | 
-| AnsvarligInstitutionCVR | int | [dbo].[KORTLAEG_NATURTYPER_FL].[AnsvarligInstitutionCVR] | 
-| StartDato | datetime | [dbo].[KORTLAEG_NATURTYPER_FL].[StartDato] | 
-| StedNavn | nvarchar(100) | [dbo].[KORTLAEG_NATURTYPER_FL].[StedNavn] | 
-| Program | nvarchar(128)| [dbo].[KORTLAEG_NATURTYPER_FL].[Program] | 
-| AktivitetsType | nvarchar(128) | [dbo].[KORTLAEG_NATURTYPER_FL].[AktivitetsType] | 
-| KSStatus | nvarchar(100) | [dbo].[KORTLAEG_NATURTYPER_FL].[KSStatus] | 
-| Godkendt | bit | [dbo].[KORTLAEG_NATURTYPER_FL].[Godkendt] | 
-| Fladegeometri | geometry | [dbo].[KORTLAEG_NATURTYPER_FL].[Fladegeometri] | 
-| Naturtype | nvarchar(250) | [dbo].[KORTLAEG_NATURTYPER_FL].[Naturtype] | 
-| ArealandelPct | float | [dbo].[KORTLAEG_NATURTYPER_FL].[ArealandelPct] | 
-| NaturTilstandsIndeks | float | [dbo].[KORTLAEG_NATURTYPER_FL].[NaturTilstandsIndeks] | 
-| StrukturIndeks | float | [dbo].[KORTLAEG_NATURTYPER_FL].[StrukturIndeks] | 
-| ArtsIndeks | float | [dbo].[KORTLAEG_NATURTYPER_FL].[ArtsIndeks] | 
-| Stjernearter1 | int | [dbo].[KORTLAEG_NATURTYPER_FL].[Stjernearter1] | 
-| Stjernearter2 | int | [dbo].[KORTLAEG_NATURTYPER_FL].[Stjernearter2] | 
-| Problemarter | int | [dbo].[KORTLAEG_NATURTYPER_FL].[Problemarter] | 
-| P25-noeglepunkt | nvarchar(250) | [dbo].[KORTLAEG_NATURTYPER_FL].[P25-noeglepunkt] | 
+| AktivitetsID | int | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2016_2017_Offentlige_Arealer].[AktivitetsID]| 
+| OpdateretDato | datetime | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2016_2017_Offentlige_Arealer].[OpdateretDato] | 
+| Link | nvarchar(250)| [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2016_2017_Offentlige_Arealer].[Link] | 
+| Indsamlingsformal | nvarchar(64) | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2016_2017_Offentlige_Arealer].[Indsamlingsformal] | 
+| AnsvarligInstitution | nvarchar(64) | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2016_2017_Offentlige_Arealer].[AnsvarligInstitution] | 
+| AnsvarligInstitutionCVR | int | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2016_2017_Offentlige_Arealer].[AnsvarligInstitutionCVR] | 
+| StartDato | datetime | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2016_2017_Offentlige_Arealer].[StartDato] | 
+| StedNavn | nvarchar(100) | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2016_2017_Offentlige_Arealer].[StedNavn] | 
+| Program | nvarchar(128)| [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2016_2017_Offentlige_Arealer].[Program] | 
+| AktivitetsType | nvarchar(128) | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2016_2017_Offentlige_Arealer].[AktivitetsType] | 
+| KSStatus | nvarchar(100) | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2016_2017_Offentlige_Arealer].[KSStatus] | 
+| Godkendt | bit | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2016_2017_Offentlige_Arealer].[Godkendt] | 
+| Geometri | geometry | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2016_2017_Offentlige_Arealer].[Geometri] | 
+| Naturtype | nvarchar(250) | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2016_2017_Offentlige_Arealer].[Naturtype] | 
+| ArealandelPct | float | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2016_2017_Offentlige_Arealer].[ArealandelPct] | 
+| NaturTilstandsIndeks | float | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2016_2017_Offentlige_Arealer].[NaturTilstandsIndeks] | 
+| StrukturIndeks | float | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2016_2017_Offentlige_Arealer].[StrukturIndeks] | 
+| ArtsIndeks | float | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2016_2017_Offentlige_Arealer].[ArtsIndeks] | 
+| Stjernearter1 | int | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2016_2017_Offentlige_Arealer].[Stjernearter1] | 
+| Stjernearter2 | int | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2016_2017_Offentlige_Arealer].[Stjernearter2] | 
+| Problemarter | int | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2016_2017_Offentlige_Arealer].[Problemarter] | 
+| P25-noeglepunkt | nvarchar(250) | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2016_2017_Offentlige_Arealer].[P25-noeglepunkt] | 
 
 
 ## Distribution View: [Naturmaessigt_Saerlig_Vaerdifuld_Skov_2022_2024_Private_Arealer]
@@ -605,27 +605,27 @@ https://naturarealdatageo.udv.miljoeportal.dk/geoserver/ows?request=GetFeature&s
 
 | Name | Type | Data source |  
 | --- | --- | --- | 
-| AktivitetsID | int | [dbo].[KORTLAEG_NATURTYPER_PKT].[AktivitetsID]| 
-| OpdateretDato | datetime | [dbo].[KORTLAEG_NATURTYPER_PKT].[OpdateretDato] | 
-| Link | nvarchar(250)| [dbo].[KORTLAEG_NATURTYPER_PKT].[Link] | 
-| Indsamlingsformal | nvarchar(64) | [dbo].[KORTLAEG_NATURTYPER_PKT].[Indsamlingsformal] | 
-| AnsvarligInstitution | nvarchar(64) | [dbo].[KORTLAEG_NATURTYPER_PKT].[AnsvarligInstitution] | 
-| AnsvarligInstitutionCVR | int | [dbo].[KORTLAEG_NATURTYPER_PKT].[AnsvarligInstitutionCVR] | 
-| StartDato | datetime | [dbo].[KORTLAEG_NATURTYPER_PKT].[StartDato] | 
-| StedNavn | nvarchar(100) | [dbo].[KORTLAEG_NATURTYPER_PKT].[StedNavn] | 
-| Program | nvarchar(128)| [dbo].[KORTLAEG_NATURTYPER_PKT].[Program] | 
-| AktivitetsType | nvarchar(128) | [dbo].[KORTLAEG_NATURTYPER_PKT].[AktivitetsType] | 
-| KSStatus | nvarchar(100) | [dbo].[KORTLAEG_NATURTYPER_PKT].[KSStatus] | 
-| Godkendt | bit | [dbo].[KORTLAEG_NATURTYPER_PKT].[Godkendt] | 
-| Punktgeometri | geometry | [dbo].[KORTLAEG_NATURTYPER_PKT].[Fladegeometri] | 
-| Naturtype | nvarchar(250) | [dbo].[KORTLAEG_NATURTYPER_PKT].[Naturtype] | 
-| ArealandelPct | float | [dbo].[KORTLAEG_NATURTYPER_PKT].[ArealandelPct] | 
-| NaturTilstandsIndeks | float | [dbo].[KORTLAEG_NATURTYPER_PKT].[NaturTilstandsIndeks] | 
-| StrukturIndeks | float | [dbo].[KORTLAEG_NATURTYPER_PKT].[StrukturIndeks] | 
-| ArtsIndeks | float | [dbo].[KORTLAEG_NATURTYPER_PKT].[ArtsIndeks] | 
-| Stjernearter1 | int | [dbo].[KORTLAEG_NATURTYPER_PKT].[Stjernearter1] | 
-| Stjernearter2 | int | [dbo].[KORTLAEG_NATURTYPER_PKT].[Stjernearter2] | 
-| Problemarter | int | [dbo].[KORTLAEG_NATURTYPER_PKT].[Problemarter] | 
-| P25-noeglepunkt | nvarchar(250) | [dbo].[KORTLAEG_NATURTYPER_PKT].[P25-noeglepunkt] | 
+| AktivitetsID | int | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2022_2024_Private_Arealer].[AktivitetsID]| 
+| OpdateretDato | datetime | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2022_2024_Private_Arealer].[OpdateretDato] | 
+| Link | nvarchar(250)| [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2022_2024_Private_Arealer].[Link] | 
+| Indsamlingsformal | nvarchar(64) | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2022_2024_Private_Arealer].[Indsamlingsformal] | 
+| AnsvarligInstitution | nvarchar(64) | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2022_2024_Private_Arealer].[AnsvarligInstitution] | 
+| AnsvarligInstitutionCVR | int | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2022_2024_Private_Arealer].[AnsvarligInstitutionCVR] | 
+| StartDato | datetime | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2022_2024_Private_Arealer].[StartDato] | 
+| StedNavn | nvarchar(100) | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2022_2024_Private_Arealer].[StedNavn] | 
+| Program | nvarchar(128)| [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2022_2024_Private_Arealer].[Program] | 
+| AktivitetsType | nvarchar(128) | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2022_2024_Private_Arealer].[AktivitetsType] | 
+| KSStatus | nvarchar(100) | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2022_2024_Private_Arealer].[KSStatus] | 
+| Godkendt | bit | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2022_2024_Private_Arealer].[Godkendt] | 
+| Geometri | geometry | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2022_2024_Private_Arealer].[Fladegeometri] | 
+| Naturtype | nvarchar(250) | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2022_2024_Private_Arealer].[Naturtype] | 
+| ArealandelPct | float | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2022_2024_Private_Arealer].[ArealandelPct] | 
+| NaturTilstandsIndeks | float | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2022_2024_Private_Arealer].[NaturTilstandsIndeks] | 
+| StrukturIndeks | float | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2022_2024_Private_Arealer].[StrukturIndeks] | 
+| ArtsIndeks | float | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2022_2024_Private_Arealer].[ArtsIndeks] | 
+| Stjernearter1 | int | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2022_2024_Private_Arealer].[Stjernearter1] | 
+| Stjernearter2 | int | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2022_2024_Private_Arealer].[Stjernearter2] | 
+| Problemarter | int | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2022_2024_Private_Arealer].[Problemarter] | 
+| P25-noeglepunkt | nvarchar(250) | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2022_2024_Private_Arealer].[P25-noeglepunkt] | 
 
 
