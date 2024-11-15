@@ -84,6 +84,31 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | KSStatus| nvarchar(100) | [dbo].[ART_ROEDLISTEARTER].[KSStatus] | 
 | Godkendt| bit | [dbo].[ART_ROEDLISTEARTER].[Godkendt] | 
 
+## Distribution Table: [GEN_ARTSFUND_LN]
+Extract one record per location having at least one StatusDeclarationXGeometry from Jord to the distribution database in Arealdata
+
+## WFS example of data
+https://naturarealdatageo.miljoeportal.dk/geoserver/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:GEN_ARTSFUND_LN&version=2.0.0
+https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:GEN_ARTSFUND_LN&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
+
+### Columns
+
+| Name | Type | Data source |  
+| --- | --- | --- | 
+| AktivitetsID | int | [dbo].[GEN_ARTSFUND_LN].[AktivitetsID]| 
+| OpdateretDato | datetime | [dbo].[GEN_ARTSFUND_LN].[OpdateretDato] | 
+| Link | nvarchar(250)| [dbo].[GEN_ARTSFUND_LN].[Link] | 
+| Indsamlingsformal | nvarchar(64) | [dbo].[GEN_ARTSFUND_LN].[Indsamlingsformal] | 
+| AnsvarligInstitution | nvarchar(64) | [dbo].[GEN_ARTSFUND_LN].[AnsvarligInstitution] | 
+| AnsvarligInstitutionCVR | int | [dbo].[GEN_ARTSFUND_LN].[AnsvarligInstitutionCVR] | 
+| StartDato | datetime | [dbo].[GEN_ARTSFUND_LN].[StartDato] | 
+| StedNavn | nvarchar(128) | [dbo].[GEN_ARTSFUND_LN].[StedNavn] | 
+| Program | nvarchar(64)| [dbo].[GEN_ARTSFUND_LN].[Program] | 
+| AktivitetsType | geometry | [dbo].[GEN_ARTSFUND_LN].[AktivitetsType] | 
+| KSStatus | nvarchar(100) | [dbo].[GEN_ARTSFUND_LN].[KSStatus] | 
+| Godkendt | bit | [dbo].[GEN_ARTSFUND_LN].[Godkendt] | 
+| Fladegeometri | bit | [dbo].[GEN_ARTSFUND_LN].[Fladegeometri] | 
+
 ## Distribution Table: [GEN_ARTSFUND_FL]
 Extract one record per location having at least one StatusDeclarationXGeometry from Jord to the distribution database in Arealdata
 
