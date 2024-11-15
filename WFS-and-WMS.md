@@ -557,3 +557,75 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | Godkendt | bit | [dbo].[OVERVAAGN_NATURTYPER_PKT].[Godkendt] | 
 | Punktgeometri | geometry | [dbo].[OVERVAAGN_NATURTYPER_PKT].[Punktgeometri] | 
 | Naturtype | nvarchar(250) | [dbo].[OVERVAAGN_NATURTYPER_PKT].[Naturtype ] | 
+
+
+## Distribution View: [Naturmaessigt_Saerlig_Vaerdifuld_Skov_2016_2017_Offentlige_Arealer]
+Extract one record per location having at least one StatusDeclarationXGeometry from Jord to the distribution database in Arealdata
+
+## WFS example of data
+https://naturarealdatageo.miljoeportal.dk/geoserver/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:Naturmaessigt_Saerlig_Vaerdifuld_Skov_2016_2017_Offentlige_Arealer&version=2.0.0
+https://naturarealdatageo.udv.miljoeportal.dk/geoserver/ows?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:NATURMAESSIGT_SAERLIG_VAERDIFULD_SKOV_2016_2017_OFFENTLIGE_AREALER&CQL_Filter=OpdateretDato%3E=2020-10-03T00:00:00
+
+### Columns
+
+| Name | Type | Data source |  
+| --- | --- | --- | 
+| AktivitetsID | int | [dbo].[KORTLAEG_NATURTYPER_FL].[AktivitetsID]| 
+| OpdateretDato | datetime | [dbo].[KORTLAEG_NATURTYPER_FL].[OpdateretDato] | 
+| Link | nvarchar(250)| [dbo].[KORTLAEG_NATURTYPER_FL].[Link] | 
+| Indsamlingsformal | nvarchar(64) | [dbo].[KORTLAEG_NATURTYPER_FL].[Indsamlingsformal] | 
+| AnsvarligInstitution | nvarchar(64) | [dbo].[KORTLAEG_NATURTYPER_FL].[AnsvarligInstitution] | 
+| AnsvarligInstitutionCVR | int | [dbo].[KORTLAEG_NATURTYPER_FL].[AnsvarligInstitutionCVR] | 
+| StartDato | datetime | [dbo].[KORTLAEG_NATURTYPER_FL].[StartDato] | 
+| StedNavn | nvarchar(100) | [dbo].[KORTLAEG_NATURTYPER_FL].[StedNavn] | 
+| Program | nvarchar(128)| [dbo].[KORTLAEG_NATURTYPER_FL].[Program] | 
+| AktivitetsType | nvarchar(128) | [dbo].[KORTLAEG_NATURTYPER_FL].[AktivitetsType] | 
+| KSStatus | nvarchar(100) | [dbo].[KORTLAEG_NATURTYPER_FL].[KSStatus] | 
+| Godkendt | bit | [dbo].[KORTLAEG_NATURTYPER_FL].[Godkendt] | 
+| Fladegeometri | geometry | [dbo].[KORTLAEG_NATURTYPER_FL].[Fladegeometri] | 
+| Naturtype | nvarchar(250) | [dbo].[KORTLAEG_NATURTYPER_FL].[Naturtype] | 
+| ArealandelPct | float | [dbo].[KORTLAEG_NATURTYPER_FL].[ArealandelPct] | 
+| NaturTilstandsIndeks | float | [dbo].[KORTLAEG_NATURTYPER_FL].[NaturTilstandsIndeks] | 
+| StrukturIndeks | float | [dbo].[KORTLAEG_NATURTYPER_FL].[StrukturIndeks] | 
+| ArtsIndeks | float | [dbo].[KORTLAEG_NATURTYPER_FL].[ArtsIndeks] | 
+| Stjernearter1 | int | [dbo].[KORTLAEG_NATURTYPER_FL].[Stjernearter1] | 
+| Stjernearter2 | int | [dbo].[KORTLAEG_NATURTYPER_FL].[Stjernearter2] | 
+| Problemarter | int | [dbo].[KORTLAEG_NATURTYPER_FL].[Problemarter] | 
+| P25-noeglepunkt | nvarchar(250) | [dbo].[KORTLAEG_NATURTYPER_FL].[P25-noeglepunkt] | 
+
+
+## Distribution View: [Naturmaessigt_Saerlig_Vaerdifuld_Skov_2022_2024_Private_Arealer]
+Extract one record per location having at least one StatusDeclarationXGeometry from Jord to the distribution database in Arealdata
+
+## WFS example of data
+https://naturarealdatageo.miljoeportal.dk/geoserver/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:Naturmaessigt_Saerlig_Vaerdifuld_Skov_2022_2024_Private_Arealer&version=2.0.0
+https://naturarealdatageo.udv.miljoeportal.dk/geoserver/ows?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:NATURMAESSIGT_SAERLIG_VAERDIFULD_SKOV_2022_2024_PRIVATE_AREALER&CQL_Filter=OpdateretDato%3E=2020-10-03T00:00:00
+
+### Columns
+
+| Name | Type | Data source |  
+| --- | --- | --- | 
+| AktivitetsID | int | [dbo].[KORTLAEG_NATURTYPER_PKT].[AktivitetsID]| 
+| OpdateretDato | datetime | [dbo].[KORTLAEG_NATURTYPER_PKT].[OpdateretDato] | 
+| Link | nvarchar(250)| [dbo].[KORTLAEG_NATURTYPER_PKT].[Link] | 
+| Indsamlingsformal | nvarchar(64) | [dbo].[KORTLAEG_NATURTYPER_PKT].[Indsamlingsformal] | 
+| AnsvarligInstitution | nvarchar(64) | [dbo].[KORTLAEG_NATURTYPER_PKT].[AnsvarligInstitution] | 
+| AnsvarligInstitutionCVR | int | [dbo].[KORTLAEG_NATURTYPER_PKT].[AnsvarligInstitutionCVR] | 
+| StartDato | datetime | [dbo].[KORTLAEG_NATURTYPER_PKT].[StartDato] | 
+| StedNavn | nvarchar(100) | [dbo].[KORTLAEG_NATURTYPER_PKT].[StedNavn] | 
+| Program | nvarchar(128)| [dbo].[KORTLAEG_NATURTYPER_PKT].[Program] | 
+| AktivitetsType | nvarchar(128) | [dbo].[KORTLAEG_NATURTYPER_PKT].[AktivitetsType] | 
+| KSStatus | nvarchar(100) | [dbo].[KORTLAEG_NATURTYPER_PKT].[KSStatus] | 
+| Godkendt | bit | [dbo].[KORTLAEG_NATURTYPER_PKT].[Godkendt] | 
+| Punktgeometri | geometry | [dbo].[KORTLAEG_NATURTYPER_PKT].[Fladegeometri] | 
+| Naturtype | nvarchar(250) | [dbo].[KORTLAEG_NATURTYPER_PKT].[Naturtype] | 
+| ArealandelPct | float | [dbo].[KORTLAEG_NATURTYPER_PKT].[ArealandelPct] | 
+| NaturTilstandsIndeks | float | [dbo].[KORTLAEG_NATURTYPER_PKT].[NaturTilstandsIndeks] | 
+| StrukturIndeks | float | [dbo].[KORTLAEG_NATURTYPER_PKT].[StrukturIndeks] | 
+| ArtsIndeks | float | [dbo].[KORTLAEG_NATURTYPER_PKT].[ArtsIndeks] | 
+| Stjernearter1 | int | [dbo].[KORTLAEG_NATURTYPER_PKT].[Stjernearter1] | 
+| Stjernearter2 | int | [dbo].[KORTLAEG_NATURTYPER_PKT].[Stjernearter2] | 
+| Problemarter | int | [dbo].[KORTLAEG_NATURTYPER_PKT].[Problemarter] | 
+| P25-noeglepunkt | nvarchar(250) | [dbo].[KORTLAEG_NATURTYPER_PKT].[P25-noeglepunkt] | 
+
+
