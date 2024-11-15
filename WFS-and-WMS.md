@@ -386,3 +386,78 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | KSStatus | nvarchar(100) | [dbo].[OVERVAAGN_BILAGSARTER_PKT].[KSStatus] | 
 | Godkendt | bit | [dbo].[OVERVAAGN_BILAGSARTER_PKT].[Godkendt] | 
 | Punktgeometri | geometry | [dbo].[OVERVAAGN_BILAGSARTER_PKT].[Punktgeometri] | 
+
+## Distribution Table: [OVERVAAGN_FUGLE_FL]
+Extract one record per location having at least one StatusDeclarationXGeometry from Jord to the distribution database in Arealdata
+
+## WFS example of data
+https://naturarealdatageo.miljoeportal.dk/geoserver/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:OVERVAAGN_FUGLE_FL&version=2.0.0
+https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:OVERVAAGN_FUGLE_FL&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
+
+### Columns
+
+| Name | Type | Data source |  
+| --- | --- | --- | 
+| AktivitetsID | int | [dbo].[OVERVAAGN_FUGLE_FL].[AktivitetsID]| 
+| OpdateretDato | datetime | [dbo].[OVERVAAGN_FUGLE_FL].[OpdateretDato] | 
+| Link | nvarchar(250)| [dbo].[OVERVAAGN_FUGLE_FL].[Link] | 
+| Indsamlingsformal | nvarchar(64) | [dbo].[OVERVAAGN_FUGLE_FL].[Indsamlingsformal] | 
+| AnsvarligInstitution | nvarchar(64) | [dbo].[OVERVAAGN_FUGLE_FL].[AnsvarligInstitution] | 
+| AnsvarligInstitutionCVR | int | [dbo].[OVERVAAGN_FUGLE_FL].[AnsvarligInstitutionCVR] | 
+| StartDato | datetime | [dbo].[OVERVAAGN_FUGLE_FL].[StartDato] | 
+| StedNavn | nvarchar(100) | [dbo].[OVERVAAGN_FUGLE_FL].[StedNavn] | 
+| Program | nvarchar(128)| [dbo].[OVERVAAGN_FUGLE_FL].[Program] | 
+| AktivitetsType | nvarchar(128) | [dbo].[OVERVAAGN_FUGLE_FL].[AktivitetsType] | 
+| KSStatus | nvarchar(100) | [dbo].[OVERVAAGN_FUGLE_FL].[KSStatus] | 
+| Godkendt | bit | [dbo].[OVERVAAGN_FUGLE_FL].[Godkendt] | 
+| Fladegeometri | geometry | [dbo].[OVERVAAGN_FUGLE_FL].[Fladegeometri] | 
+
+## Distribution Table: [OVERVAAGN_FUGLE_PKT]
+Extract one record per location having at least one StatusDeclarationXGeometry from Jord to the distribution database in Arealdata
+
+## WFS example of data
+https://naturarealdatageo.miljoeportal.dk/geoserver/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:OVERVAAGN_FUGLE_PKT&version=2.0.0
+https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:OVERVAAGN_FUGLE_PKT&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
+
+### Columns
+
+| Name | Type | Data source |  
+| --- | --- | --- | 
+| AktivitetsID | int | [dbo].[OVERVAAGN_FUGLE_PKT].[AktivitetsID]| 
+| OpdateretDato | datetime | [dbo].[OVERVAAGN_FUGLE_PKT].[OpdateretDato] | 
+| Link | nvarchar(250)| [dbo].[OVERVAAGN_FUGLE_PKT].[Link] | 
+| Indsamlingsformal | nvarchar(64) | [dbo].[OVERVAAGN_FUGLE_PKT].[Indsamlingsformal] | 
+| AnsvarligInstitution | nvarchar(64) | [dbo].[OVERVAAGN_FUGLE_PKT].[AnsvarligInstitution] | 
+| AnsvarligInstitutionCVR | int | [dbo].[OVERVAAGN_FUGLE_PKT].[AnsvarligInstitutionCVR] | 
+| StartDato | datetime | [dbo].[OVERVAAGN_FUGLE_PKT].[StartDato] | 
+| StedNavn | nvarchar(100) | [dbo].[OVERVAAGN_FUGLE_PKT].[StedNavn] | 
+| Program | nvarchar(64)| [dbo].[OVERVAAGN_FUGLE_PKT].[Program] | 
+| AktivitetsType | nvarchar(128) | [dbo].[OVERVAAGN_FUGLE_PKT].[AktivitetsType] | 
+| KSStatus | nvarchar(100) | [dbo].[OVERVAAGN_FUGLE_PKT].[KSStatus] | 
+| Godkendt | bit | [dbo].[OVERVAAGN_FUGLE_PKT].[Godkendt] | 
+| Punktgeometri | geometry | [dbo].[OVERVAAGN_FUGLE_PKT].[Punktgeometri] | 
+
+## Distribution Table: [OVERVAAGN_FUGLE_LN]
+Extract one record per location having at least one StatusDeclarationXGeometry from Jord to the distribution database in Arealdata
+
+## WFS example of data
+https://naturarealdatageo.miljoeportal.dk/geoserver/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:OVERVAAGN_FUGLE_LN&version=2.0.0
+https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:OVERVAAGN_FUGLE_LN&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
+
+### Columns
+
+| Name | Type | Data source |  
+| --- | --- | --- | 
+| AktivitetsID | int | [dbo].[OVERVAAGN_FUGLE_LN].[AktivitetsID]| 
+| OpdateretDato | datetime | [dbo].[OVERVAAGN_FUGLE_LN].[OpdateretDato] | 
+| Link | nvarchar(250)| [dbo].[OVERVAAGN_FUGLE_LN].[Link] | 
+| Indsamlingsformal | nvarchar(64) | [dbo].[OVERVAAGN_FUGLE_LN].[Indsamlingsformal] | 
+| AnsvarligInstitution | nvarchar(64) | [dbo].[OVERVAAGN_FUGLE_LN].[AnsvarligInstitution] | 
+| AnsvarligInstitutionCVR | int | [dbo].[OVERVAAGN_FUGLE_LN].[AnsvarligInstitutionCVR] | 
+| StartDato | datetime | [dbo].[OVERVAAGN_FUGLE_LN].[StartDato] | 
+| StedNavn | nvarchar(100) | [dbo].[OVERVAAGN_FUGLE_LN].[StedNavn] | 
+| Program | nvarchar(128)| [dbo].[OVERVAAGN_FUGLE_LN].[Program] | 
+| AktivitetsType | nvarchar(128) | [dbo].[OVERVAAGN_FUGLE_LN].[AktivitetsType] | 
+| KSStatus | nvarchar(100) | [dbo].[OVERVAAGN_FUGLE_LN].[KSStatus] | 
+| Godkendt | bit | [dbo].[OVERVAAGN_FUGLE_LN].[Godkendt] | 
+| Linjegeometri | geometry | [dbo].[OVERVAAGN_FUGLE_LN].[Linjegeometri] | 
