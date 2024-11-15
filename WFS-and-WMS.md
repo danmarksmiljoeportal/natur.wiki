@@ -252,9 +252,18 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | AnsvarligInstitution | nvarchar(64) | [dbo].[NAT_BESIGTIGELSER_FL].[AnsvarligInstitution] | 
 | AnsvarligInstitutionCVR | int | [dbo].[NAT_BESIGTIGELSER_FL].[AnsvarligInstitutionCVR] | 
 | StartDato | datetime | [dbo].[NAT_BESIGTIGELSER_FL].[StartDato] | 
-| StedNavn | nvarchar(128) | [dbo].[NAT_BESIGTIGELSER_FL].[StedNavn] | 
-| Program | nvarchar(64)| [dbo].[NAT_BESIGTIGELSER_FL].[Program] | 
-| AktivitetsType | geometry | [dbo].[NAT_BESIGTIGELSER_FL].[AktivitetsType] | 
+| StedNavn | nvarchar(100) | [dbo].[NAT_BESIGTIGELSER_FL].[StedNavn] | 
+| Program | nvarchar(128)| [dbo].[NAT_BESIGTIGELSER_FL].[Program] | 
+| AktivitetsType | nvarchar(128) | [dbo].[NAT_BESIGTIGELSER_FL].[AktivitetsType] | 
 | KSStatus | nvarchar(100) | [dbo].[NAT_BESIGTIGELSER_FL].[KSStatus] | 
 | Godkendt | bit | [dbo].[NAT_BESIGTIGELSER_FL].[Godkendt] | 
 | Fladegeometri | geometry | [dbo].[NAT_BESIGTIGELSER_FL].[Punktgeometri] | 
+| Naturtype | nvarchar(250) | [dbo].[NAT_BESIGTIGELSER_FL].[Punktgeometri] | 
+| ArealandelPct | float | [dbo].[NAT_BESIGTIGELSER_FL].[Punktgeometri] | 
+| NaturTilstandsIndeks | float | [dbo].[NAT_BESIGTIGELSER_FL].[Punktgeometri] | 
+| StrukturIndeks | float | [dbo].[NAT_BESIGTIGELSER_FL].[Punktgeometri] | 
+| ArtsIndeks | float | [dbo].[NAT_BESIGTIGELSER_FL].[Punktgeometri] | 
+| Stjernearter1 | int | [dbo].[NAT_BESIGTIGELSER_FL].[Punktgeometri] | 
+| Stjernearter2 | int | [dbo].[NAT_BESIGTIGELSER_FL].[Punktgeometri] | 
+| Problemarter | int | [dbo].[NAT_BESIGTIGELSER_FL].[Punktgeometri] | 
+| EstimeretNaturtilstand | nvarchar(250) | [dbo].[NAT_BESIGTIGELSER_FL].[Punktgeometri] | 
