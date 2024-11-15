@@ -28,3 +28,30 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | KSStatus| nvarchar(100) | [dbo].[ART_BILAGSARTER].[KSStatus] | 
 | Godkendt| bit | [dbo].[ART_BILAGSARTER].[Godkendt] | 
 
+## Distribution Table: [ART_INVASIVEARTER]
+Extract one record per location having at least one StatusDeclarationXGeometry from Jord to the distribution database in Arealdata
+
+## WFS example of data
+https://naturarealdatageo.miljoeportal.dk/geoserver/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:ART_INVASIVEARTER&version=2.0.0
+https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:ART_INVASIVEARTER&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
+
+### Columns
+
+| Name | Type | Data source |  
+| --- | --- | --- | 
+| AktivitetsID | int | [dbo].[ART_INVASIVEARTER].[AktivitetsID]| 
+| Lokalitetsnr | datetime | [dbo].[ART_INVASIVEARTER].[OpdateretDato] | 
+| Link | nvarchar(250)| [dbo].[ART_INVASIVEARTER].[Link] | 
+| ArtRegID | int | [dbo].[ART_BILAGSARTER].[ArtRegID] | 
+| Indsamlingsformal | nvarchar(64) | [dbo].[ART_INVASIVEARTER].[Indsamlingsformal] | 
+| AnsvarligInstitution | nvarchar(64) | [dbo].[ART_INVASIVEARTER].[AnsvarligInstitution] | 
+| Feltregistrering | datetime | [dbo].[ART_INVASIVEARTER].[Feltregistrering] | 
+| DanskNavn | nvarchar(64) | [dbo].[ART_INVASIVEARTER].[DanskNavn] | 
+| VidenskabeligtNavn | nvarchar(64)| [dbo].[ART_INVASIVEARTER].[VidenskabeligtNavn] | 
+| Rige| nvarchar(64)| [dbo].[ART_INVASIVEARTER].[Rige] | 
+| Punktgeometri| geometry | [dbo].[ART_INVASIVEARTER].[Punktgeometri] | 
+| Usikkerhed | float | [dbo].[ART_INVASIVEARTER].[Usikkerhed] | 
+| StedNavn| nvarchar(100)| [dbo].[ART_INVASIVEARTER].[StedNavn] | 
+| AdministrativeLister| nvarchar(1024)| [dbo].[ART_INVASIVEARTER].[AdministrativeLister] | 
+| KSStatus| nvarchar(100) | [dbo].[ART_INVASIVEARTER].[KSStatus] | 
+| Godkendt| bit | [dbo].[ART_INVASIVEARTER].[Godkendt] | 
