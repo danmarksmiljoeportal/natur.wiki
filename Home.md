@@ -7,7 +7,6 @@ The REST API has predictable resource-oriented URLs, accepts form-encoded reques
 You can learn more about using the REST service via Swagger or OpenAPI. You can find links to these below.
 | Environment | Type | Endpoint | 
 | ----------- | ---------------- |----| 
-
 | UDV | naturdatabasen web site | https://naturdatabasen.udv.miljoeportal.dk/ |
 | UDV | naturdata web site | https://naturdata.miljoeportal.dk/ |
 | UDV | Admin web site | https://dmpadmin-natur.udv.miljoeportal.dk/Program |
