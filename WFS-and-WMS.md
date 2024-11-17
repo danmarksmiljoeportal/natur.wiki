@@ -560,7 +560,7 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 
 
 ## Distribution View: [Naturmaessigt_Saerlig_Vaerdifuld_Skov_2016_2017_Offentlige_Arealer]
-This view get data form table KORTLAEG_NATURTYPER_FL (Startdato >= '2016-01-01' AND Startdato <= '2017-12-31') and KORTLAEG_NATURTYPER_PKT (Startdato >= '2016-01-01' AND Startdato <= '2017-12-31') where Aktivitetstype like 'Skovnaturtyper (2016-)' AND AnsvarligInstitutionCVR=25798376 AND Indsamlingsformal='Andre myndighedsdata' AND Naturtype = '4 - §25 Skov' AND [P25-noeglepunkt] IS NOT NULL
+This view get data form 2 tables : KORTLAEG_NATURTYPER_FL (Startdato >= '2016-01-01' AND Startdato <= '2017-12-31') and KORTLAEG_NATURTYPER_PKT (Startdato >= '2016-01-01' AND Startdato <= '2017-12-31') where Aktivitetstype like 'Skovnaturtyper (2016-)' AND AnsvarligInstitutionCVR=25798376 AND Indsamlingsformal='Andre myndighedsdata' AND Naturtype = '4 - §25 Skov' AND [P25-noeglepunkt] IS NOT NULL
 
 Extract one record from Natur dai sqd to the public Geoserver
 
@@ -597,7 +597,7 @@ https://naturarealdatageo.udv.miljoeportal.dk/geoserver/ows?request=GetFeature&s
 
 
 ## Distribution View: [Naturmaessigt_Saerlig_Vaerdifuld_Skov_2022_2024_Private_Arealer]
-This view get data form table KORTLAEG_NATURTYPER_FL (Startdato >= '2021-01-01' AND Startdato <= '2024-12-31') and KORTLAEG_NATURTYPER_PKT (Startdato >= '2021-01-01' AND Startdato <= '2024-12-31') where Aktivitetstype like 'Skovnaturtyper (2016-)' AND AnsvarligInstitutionCVR=25798376 AND Indsamlingsformal='Andre myndighedsdata' AND Naturtype = '4 - §25 Skov' AND [P25-noeglepunkt] IS NOT NULL
+This view get data 2 tables : KORTLAEG_NATURTYPER_FL (Startdato >= '2021-01-01' AND Startdato <= '2024-12-31') and KORTLAEG_NATURTYPER_PKT (Startdato >= '2021-01-01' AND Startdato <= '2024-12-31') where Aktivitetstype like 'Skovnaturtyper (2016-)' AND AnsvarligInstitutionCVR=25798376 AND Indsamlingsformal='Andre myndighedsdata' AND Naturtype = '4 - §25 Skov' AND [P25-noeglepunkt] IS NOT NULL
 
 Extract one record from Natur dai sqd to the public Geoserver
 
