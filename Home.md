@@ -7,30 +7,30 @@ The REST API has predictable resource-oriented URLs, accepts form-encoded reques
 You can learn more about using the REST service via Swagger or OpenAPI. You can find links to these below.
 | Environment | Type | Endpoint | 
 | ----------- | ---------------- |----| 
-| UDV | naturdatabasen web site | https://naturdatabasen.udv.miljoeportal.dk/ |
-| UDV | naturdata web site | https://naturdata.udv.miljoeportal.dk/ |
+| UDV | Naturdatabasen web site | https://naturdatabasen.udv.miljoeportal.dk/ |
+| UDV | Naturdata web site | https://naturdata.udv.miljoeportal.dk/ |
 | UDV | Admin web site | https://dmpadmin-natur.udv.miljoeportal.dk/Program |
 | UDV | Swagger | https://nature-api.udv.miljoeportal.dk/swagger/index.html |
 | UDV | API Document | https://nature-api.udv.miljoeportal.dk/openapi/ |
 | UDV | Report | https://naturereport.udv.miljoeportal.dk/ |
 | UDV | Geoserver WMS | https://naturarealdatageo.udv.miljoeportal.dk/geoserver/ows?  |
-| TEST | naturdatabasen web site | https://naturdatabasen.test.miljoeportal.dk/ |
-| TEST | naturdata web site | https://naturdata.test.miljoeportal.dk/ |
+| TEST | Naturdatabasen web site | https://naturdatabasen.test.miljoeportal.dk/ |
+| TEST | Naturdata web site | https://naturdata.test.miljoeportal.dk/ |
 | TEST | Admin| https://dmpadmin-natur.test.miljoeportal.dk/Program |
 | TEST | Swagger | https://nature-api.test.miljoeportal.dk/swagger/index.html |
 | TEST | API Document | https://nature-api.test.miljoeportal.dk/openapi/ |
 | TEST | Report | https://naturereport.test.miljoeportal.dk/ |
 | TEST | Geoserver WMS | https://naturarealdatageo.test.miljoeportal.dk/geoserver/ows?  |
-| DEMO  | naturdatabasen web site | https://naturdatabasen.demo.miljoeportal.dk/ |
-| DEMO  | naturdata web site | https://naturdata.demo.miljoeportal.dk/ |
+| DEMO  | Naturdatabasen web site | https://naturdatabasen.demo.miljoeportal.dk/ |
+| DEMO  | Naturdata web site | https://naturdata.demo.miljoeportal.dk/ |
 | DEMO  | Admin| https://dmpadmin-natur.demo.miljoeportal.dk/Program |
 | DEMO | Swagger | https://nature-api.demo.miljoeportal.dk/swagger/index.html |
 | DEMO | API Document | https://nature-api.demo.miljoeportal.dk/openapi/ |
 | DEMO | Report | https://naturereport.demo.miljoeportal.dk/ |
 | DEMO | Geoserver WMS | https://naturarealdatageo.demo.miljoeportal.dk/geoserver/ows?  |
-| PROD | naturdatabasen web site | https://naturdatabasen.miljoeportal.dk/ |
-| PROD | naturdata web site | https://naturdata.miljoeportal.dk/ |
-| PROD | Admin| https://dmpadmin-natur.miljoeportal.dk/Program |
+| PROD | Naturdatabasen web site | https://naturdatabasen.miljoeportal.dk/ |
+| PROD | Naturdata web site | https://naturdata.miljoeportal.dk/ |
+| PROD | Admin | https://dmpadmin-natur.miljoeportal.dk/Program |
 | PROD | Swagger | https://nature-api.miljoeportal.dk/swagger/index.html |
 | PROD | API Document | https://nature-api.miljoeportal.dk/openapi/ |
 | PROD | Report | https://naturereport.miljoeportal.dk/ |
