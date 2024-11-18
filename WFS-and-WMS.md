@@ -1,7 +1,7 @@
 Natur offers distribution tables that extract data from the main database and expose these in a simplified model to data consumers. These data consumers are e.g. geoserver (exposing the data as wfs/wms as well as "data banks" that offer ease access to large datasets). Below, we will explain each distribution table offered, where each column in each distribution table gets its data from, as well as how this data is consumed (especially how the geoserver filters the data for different themes).
 
 ## Distribution Table: [ART_BILAGSARTER]
-Extract one record from Natur dai sqd to the public Geoserver
+Extract one record per positive occurrence registration from Naturdatabasen that is specied to belong to the list "Bilagsarter".
 
 ## WFS example of data
 https://naturarealdatageo.miljoeportal.dk/geoserver/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:ART_BILAGSARTER&version=2.0.0
@@ -29,7 +29,7 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | Godkendt| bit | [dbo].[ART_BILAGSARTER].[Godkendt] | 
 
 ## Distribution Table: [ART_INVASIVEARTER]
-Extract one record from Natur dai sqd to the public Geoserver
+Extract one record per positive occurrence registration from Naturdatabasen that is specied to belong to the list "Invasive arter".
 
 ## WFS example of data
 https://naturarealdatageo.miljoeportal.dk/geoserver/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:ART_INVASIVEARTER&version=2.0.0
@@ -57,7 +57,7 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | Godkendt| bit | [dbo].[ART_INVASIVEARTER].[Godkendt] | 
 
 ## Distribution Table: [ART_ROEDLISTEARTER]
-Extract one record from Natur dai sqd to the public Geoserver
+Extract one record per positive occurrence registration from Naturdatabasen that is specied to belong to the list "Rødlistearter".
 
 ## WFS example of data
 https://naturarealdatageo.miljoeportal.dk/geoserver/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:ART_ROEDLISTEARTER&version=2.0.0
@@ -85,7 +85,7 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | Godkendt| bit | [dbo].[ART_ROEDLISTEARTER].[Godkendt] | 
 
 ## Distribution Table: [GEN_ARTSFUND_LN]
-Extract one record from Jord to the distribution database in Arealdata
+Extract one record per activity from Naturdatabasen that belongs to the Program "Generelle artsfund" and is a line geometry.
 
 ## WFS example of data
 https://naturarealdatageo.miljoeportal.dk/geoserver/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:GEN_ARTSFUND_LN&version=2.0.0
@@ -110,7 +110,7 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | Linjegeometri | geometry | [dbo].[GEN_ARTSFUND_LN].[Linjegeometri] | 
 
 ## Distribution Table: [GEN_ARTSFUND_FL]
-Extract one record from Natur dai sqd to the public Geoserver
+Extract one record per activity from Naturdatabasen that belongs to the Program "Generelle artsfund" and is a polygon geometry.
 
 ## WFS example of data
 https://naturarealdatageo.miljoeportal.dk/geoserver/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:GEN_ARTSFUND_FL&version=2.0.0
@@ -135,7 +135,7 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | Fladegeometri | geometry | [dbo].[GEN_ARTSFUND_FL].[Fladegeometri] | 
 
 ## Distribution Table: [GEN_ARTSFUND_PKT]
-Extract one record from Natur dai sqd to the public Geoserver
+Extract one record per activity from Naturdatabasen that belongs to the Program "Generelle artsfund" and is a point geometry.
 
 ## WFS example of data
 https://naturarealdatageo.miljoeportal.dk/geoserver/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:GEN_ARTSFUND_PKT&version=2.0.0
@@ -160,7 +160,7 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | Punktgeometri | geometry | [dbo].[GEN_ARTSFUND_PKT].[Punktgeometri] | 
 
 ## Distribution Table: [KORTLAEG_LEVESTEDER_FL]
-Extract one record from Natur dai sqd to the public Geoserver
+Extract one record per activity from Naturdatabasen that belongs to the Program "Kortlægning af levesteder" and is a polygon geometry.
 
 ## WFS example of data
 https://naturarealdatageo.miljoeportal.dk/geoserver/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:KORTLAEG_LEVESTEDER_FL&version=2.0.0
@@ -185,7 +185,7 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | Fladegeometri | geometry | [dbo].[KORTLAEG_LEVESTEDER_FL].[Fladegeometri] | 
 
 ## Distribution Table: [KORTLAEG_LEVESTEDER_PKT]
-Extract one record from Natur dai sqd to the public Geoserver
+Extract one record per activity from Naturdatabasen that belongs to the Program "Kortlægning af levesteder" and is a point geometry.
 
 ## WFS example of data
 https://naturarealdatageo.miljoeportal.dk/geoserver/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:KORTLAEG_LEVESTEDER_PKT&version=2.0.0
@@ -210,7 +210,7 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | Punktgeometri | geometry | [dbo].[KORTLAEG_LEVESTEDER_PKT].[Punktgeometri] | 
 
 ## Distribution Table: [KORTLAEG_NATURTYPER_FL]
-Extract one record from Natur dai sqd to the public Geoserver
+Extract one record per activity from Naturdatabasen that belongs to the Program "Kortlægning af naturtyper" and is a polygon geometry.
 
 ## WFS example of data
 https://naturarealdatageo.miljoeportal.dk/geoserver/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:KORTLAEG_NATURTYPER_FL&version=2.0.0
@@ -245,7 +245,7 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 
 
 ## Distribution Table: [KORTLAEG_NATURTYPER_PKT]
-Extract one record from Natur dai sqd to the public Geoserver
+Extract one record per activity from Naturdatabasen that belongs to the Program "Kortlægning af naturtyper" and is a point geometry.
 
 ## WFS example of data
 https://naturarealdatageo.miljoeportal.dk/geoserver/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:KORTLAEG_NATURTYPER_PKT&version=2.0.0
@@ -279,7 +279,7 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | P25-noeglepunkt | nvarchar(250) | [dbo].[KORTLAEG_NATURTYPER_PKT].[P25-noeglepunkt] | 
 
 ## Distribution Table: [NAT_BESIGTIGELSER_FL]
-Extract one record from Natur dai sqd to the public Geoserver
+Extract one record per activity from Naturdatabasen that belongs to the Program "Besigtigelser" and is a polygon geometry.
 
 ## WFS example of data
 https://naturarealdatageo.miljoeportal.dk/geoserver/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:NAT_BESIGTIGELSER_FL&version=2.0.0
@@ -314,7 +314,7 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 
 
 ## Distribution Table: [NAT_BESIGTIGELSER_LN]
-Extract one record from Natur dai sqd to the public Geoserver
+Extract one record per activity from Naturdatabasen that belongs to the Program "Besigtigelser" and is a line geometry.
 
 ## WFS example of data
 https://naturarealdatageo.miljoeportal.dk/geoserver/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:NAT_BESIGTIGELSER_LN&version=2.0.0
@@ -348,7 +348,7 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | EstimeretNaturtilstand | nvarchar(250) | [dbo].[NAT_BESIGTIGELSER_LN].[EstimeretNaturtilstand] | 
 
 ## Distribution Table: [NAT_BESIGTIGELSER_PKT]
-Extract one record from Natur dai sqd to the public Geoserver
+Extract one record per activity from Naturdatabasen that belongs to the Program "Besigtigelser" and is a point geometry.
 
 ## WFS example of data
 https://naturarealdatageo.miljoeportal.dk/geoserver/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:NAT_BESIGTIGELSER_PKT&version=2.0.0
@@ -382,7 +382,7 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | EstimeretNaturtilstand | nvarchar(250) | [dbo].[NAT_BESIGTIGELSER_PKT].[EstimeretNaturtilstand] | 
 
 ## Distribution Table: [OVERVAAGN_BILAGSARTER_FL]
-Extract one record from Natur dai sqd to the public Geoserver
+Extract one record per activity from Naturdatabasen that belongs to the Program "Overvågning af bilagsarter m.m." and is a polygon geometry.
 
 ## WFS example of data
 https://naturarealdatageo.miljoeportal.dk/geoserver/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:OVERVAAGN_BILAGSARTER_FL&version=2.0.0
@@ -407,7 +407,7 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | Fladegeometri | geometry | [dbo].[OVERVAAGN_BILAGSARTER_FL].[Fladegeometri] | 
 
 ## Distribution Table: [OVERVAAGN_BILAGSARTER_PKT]
-Extract one record from Natur dai sqd to the public Geoserver
+Extract one record per activity from Naturdatabasen that belongs to the Program "Overvågning af bilagsarter m.m." and is a point geometry.
 
 ## WFS example of data
 https://naturarealdatageo.miljoeportal.dk/geoserver/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:OVERVAAGN_BILAGSARTER_PKT&version=2.0.0
@@ -432,7 +432,7 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | Punktgeometri | geometry | [dbo].[OVERVAAGN_BILAGSARTER_PKT].[Punktgeometri] | 
 
 ## Distribution Table: [OVERVAAGN_FUGLE_FL]
-Extract one record from Natur dai sqd to the public Geoserver
+Extract one record per activity from Naturdatabasen that belongs to the Program "Overvågning af fugle" and is a polygon geometry.
 
 ## WFS example of data
 https://naturarealdatageo.miljoeportal.dk/geoserver/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:OVERVAAGN_FUGLE_FL&version=2.0.0
@@ -457,7 +457,7 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | Fladegeometri | geometry | [dbo].[OVERVAAGN_FUGLE_FL].[Fladegeometri] | 
 
 ## Distribution Table: [OVERVAAGN_FUGLE_PKT]
-Extract one record from Natur dai sqd to the public Geoserver
+Extract one record per activity from Naturdatabasen that belongs to the Program "Overvågning af fugle" and is a point geometry.
 
 ## WFS example of data
 https://naturarealdatageo.miljoeportal.dk/geoserver/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:OVERVAAGN_FUGLE_PKT&version=2.0.0
@@ -482,7 +482,7 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | Punktgeometri | geometry | [dbo].[OVERVAAGN_FUGLE_PKT].[Punktgeometri] | 
 
 ## Distribution Table: [OVERVAAGN_FUGLE_LN]
-Extract one record from Natur dai sqd to the public Geoserver
+Extract one record per activity from Naturdatabasen that belongs to the Program "Overvågning af fugle" and is a line geometry.
 
 ## WFS example of data
 https://naturarealdatageo.miljoeportal.dk/geoserver/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:OVERVAAGN_FUGLE_LN&version=2.0.0
@@ -507,7 +507,7 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | Linjegeometri | geometry | [dbo].[OVERVAAGN_FUGLE_LN].[Linjegeometri] | 
 
 ## Distribution Table: [OVERVAAGN_NATURTYPER_FL]
-Extract one record from Natur dai sqd to the public Geoserver
+Extract one record per activity from Naturdatabasen that belongs to the Program "Overvågning af naturtyper" and is a polygon geometry.
 
 ## WFS example of data
 https://naturarealdatageo.miljoeportal.dk/geoserver/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:OVERVAAGN_NATURTYPER_FL&version=2.0.0
@@ -533,7 +533,7 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | Naturtype | nvarchar(250) | [dbo].[OVERVAAGN_NATURTYPER_FL].[Naturtype ] | 
 
 ## Distribution Table: [OVERVAAGN_NATURTYPER_PKT]
-Extract one record from Natur dai sqd to the public Geoserver
+Extract one record per activity from Naturdatabasen that belongs to the Program "Overvågning af naturtyper" and is a point geometry.
 
 ## WFS example of data
 https://naturarealdatageo.miljoeportal.dk/geoserver/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:OVERVAAGN_NATURTYPER_PKT&version=2.0.0
@@ -558,11 +558,8 @@ https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&servi
 | Punktgeometri | geometry | [dbo].[OVERVAAGN_NATURTYPER_PKT].[Punktgeometri] | 
 | Naturtype | nvarchar(250) | [dbo].[OVERVAAGN_NATURTYPER_PKT].[Naturtype ] | 
 
-
 ## Distribution View: [Naturmaessigt_Saerlig_Vaerdifuld_Skov_2016_2017_Offentlige_Arealer]
-This view get data form 2 tables : KORTLAEG_NATURTYPER_FL (Startdato >= '2016-01-01' AND Startdato <= '2017-12-31') and KORTLAEG_NATURTYPER_PKT (Startdato >= '2016-01-01' AND Startdato <= '2017-12-31') where Aktivitetstype like 'Skovnaturtyper (2016-)' AND AnsvarligInstitutionCVR=25798376 AND Indsamlingsformal='Andre myndighedsdata' AND Naturtype = '4 - §25 Skov' AND [P25-noeglepunkt] IS NOT NULL
-
-Extract one record from Natur dai sqd to the public Geoserver
+This view gets data from 2 the two tables: KORTLAEG_NATURTYPER_FL (Startdato >= '2016-01-01' AND Startdato <= '2017-12-31') and KORTLAEG_NATURTYPER_PKT (Startdato >= '2016-01-01' AND Startdato <= '2017-12-31') where Aktivitetstype like 'Skovnaturtyper (2016-)' AND AnsvarligInstitutionCVR=25798376 AND Indsamlingsformal='Andre myndighedsdata' AND Naturtype = '4 - §25 Skov' AND [P25-noeglepunkt] IS NOT NULL
 
 ## WFS example of data
 https://naturarealdatageo.miljoeportal.dk/geoserver/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:Naturmaessigt_Saerlig_Vaerdifuld_Skov_2016_2017_Offentlige_Arealer&version=2.0.0
@@ -595,11 +592,8 @@ https://naturarealdatageo.udv.miljoeportal.dk/geoserver/ows?request=GetFeature&s
 | Problemarter | int | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2016_2017_Offentlige_Arealer].[Problemarter] | 
 | P25-noeglepunkt | nvarchar(250) | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2016_2017_Offentlige_Arealer].[P25-noeglepunkt] | 
 
-
 ## Distribution View: [Naturmaessigt_Saerlig_Vaerdifuld_Skov_2022_2024_Private_Arealer]
-This view get data 2 tables : KORTLAEG_NATURTYPER_FL (Startdato >= '2021-01-01' AND Startdato <= '2024-12-31') and KORTLAEG_NATURTYPER_PKT (Startdato >= '2021-01-01' AND Startdato <= '2024-12-31') where Aktivitetstype like 'Skovnaturtyper (2016-)' AND AnsvarligInstitutionCVR=25798376 AND Indsamlingsformal='Andre myndighedsdata' AND Naturtype = '4 - §25 Skov' AND [P25-noeglepunkt] IS NOT NULL
-
-Extract one record from Natur dai sqd to the public Geoserver
+This view gets data from 2 the two tables: KORTLAEG_NATURTYPER_FL (Startdato >= '2021-01-01' AND Startdato <= '2024-12-31') and KORTLAEG_NATURTYPER_PKT (Startdato >= '2021-01-01' AND Startdato <= '2024-12-31') where Aktivitetstype like 'Skovnaturtyper (2016-)' AND AnsvarligInstitutionCVR=25798376 AND Indsamlingsformal='Andre myndighedsdata' AND Naturtype = '4 - §25 Skov' AND [P25-noeglepunkt] IS NOT NULL
 
 ## WFS example of data
 https://naturarealdatageo.miljoeportal.dk/geoserver/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:Naturmaessigt_Saerlig_Vaerdifuld_Skov_2022_2024_Private_Arealer&version=2.0.0
@@ -631,5 +625,3 @@ https://naturarealdatageo.udv.miljoeportal.dk/geoserver/ows?request=GetFeature&s
 | Stjernearter2 | int | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2022_2024_Private_Arealer].[Stjernearter2] | 
 | Problemarter | int | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2022_2024_Private_Arealer].[Problemarter] | 
 | P25-noeglepunkt | nvarchar(250) | [dbo].[Naturmaessigt_Saerlig_Vaerdifuld_Skov_2022_2024_Private_Arealer].[P25-noeglepunkt] | 
-
-
