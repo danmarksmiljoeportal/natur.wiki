@@ -6,3 +6,6 @@ You will use the method `POST/activities` to create a new activity. But before y
 # Activity Type
 Before you post an Activity, you need to find out what type of Activity Type it will belong to.
 You can find the list of Activity Types via the method `GET/metadata/programs`.
+What you need is the id of active children programs. Fx.
+![image](https://github.com/user-attachments/assets/b8f6e883-d1ae-4c47-9d93-2fc0efb3ba78)
+
