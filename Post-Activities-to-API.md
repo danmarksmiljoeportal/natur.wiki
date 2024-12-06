@@ -21,16 +21,11 @@ For attributes that are not explained in the following, we expect developers to 
 
 ## Activity Definition Core Object Attributes
 
-`id`: the activity type identifier
-
-`name`: the name of the activity type
-
-`active`: whether the activity type allows new activities to be added
-
-`isLine`: activities require a main location geometry to be added. This attribute defines whether the geometry type of this location can be a line.
-
-`isPoint`: activities require a main location geometry to be added. This attribute defines whether the geometry type of this location can be a point.
-
-`isShape`: activities require a main location geometry to be added. This attribute defines whether the geometry type of this location can be a polygon.
+* `id`: the activity type identifier
+* `name`: the name of the activity type
+* `active`: whether the activity type allows new activities to be added
+* `isLine`: activities require a main location geometry to be added. This attribute defines whether the geometry type of this location can be a line.
+* `isPoint`: activities require a main location geometry to be added. This attribute defines whether the geometry type of this location can be a point.
+* `isShape`: activities require a main location geometry to be added. This attribute defines whether the geometry type of this location can be a polygon.
 
 
