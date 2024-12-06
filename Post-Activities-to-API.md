@@ -36,11 +36,16 @@ Data in activities are grouped into sub activities under which are then the regi
 * `name`: the name of the sub activity type.
 * `isMultiChoice`: when true, it means an activity can consist of multiple sub activities of this sub activity type.
 * `isLocationVisible`: when true, it means that a geometry object can be added to a subactivity of this type.
-* `isPoint`: when true and when IsLocationVisible is true it means that a geometry object can be added to a subactivity of this type.
+* `isPoint`: when true and when `IsLocationVisible` is true, it means that a Point geometry object can be added to a subactivity of this type.
+* `isShape`: when true and when `IsLocationVisible` is true, it means that a Shape geometry object can be added to a subactivity of this type.
+* `isLine`: when true and when `IsLocationVisible` is true, it means that a Line geometry object can be added to a subactivity of this type.
+* `isLocationRequired`: when true and when `IsLocationVisible` is true, it means that the sub activity must include a geometry to be completed.
 * `vbvid`: when it has a value, it means that this type of sub activity may only be added given a registration somewhere else in the activity has a specific value set. Read [this section](https://github.com/danmarksmiljoeportal/natur/wiki/Post-Activities-to-API#vbv-rules) to understand VBV rules in detail.
 
-
-
+## Activity Type Definition - Reg Definition Object Attributes
+* `id`: the registration type identifier. You will need this when adding the registration object to a sub activity object to explain the definition being used.
+* `name`: the name of the reg definition type.
+* `regTypeID`: defines the kind of data that can be entered into the registration. The regType also decides which attributes on a reg that will be accepted. When an attribute can only be used with certain regTypes, we will tag them below as fx (RegType: 2,3)
 
 
 
