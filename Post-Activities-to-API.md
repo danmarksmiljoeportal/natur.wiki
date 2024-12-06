@@ -17,3 +17,5 @@ You will now be presented with a definition of the object structure in which you
 
 In the following, we will only explain those attributes that an external data provider will need. The definition contains attributes, which are relevant when building up a user interface for inserting data to the activity, but which will not be relevant when just needing to transfer data from an external data repository. For attributes that are not explained in the following, we expect developers to just send _null_ or exclude from input.
 
+## Core Object Attributes
+`id`: when creating a new activity, you will set this value to `0`
