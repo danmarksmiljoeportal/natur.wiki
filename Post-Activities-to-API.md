@@ -20,6 +20,7 @@ In the following, we will only explain those attributes that an external data pr
 For attributes that are not explained in the following, we expect developers to just send _null_ or exclude from input.
 
 ## Activity Definition Core Object Attributes
+Contains general information of how data of activities of this activity type must be set up.
 
 * `id`: the activity type identifier
 * `name`: the name of the activity type
