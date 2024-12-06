@@ -1,8 +1,8 @@
 Please refer to Swagger for reference when we refer to methods in the API. List of Swagger enndpoints is [here](https://github.com/danmarksmiljoeportal/natur/wiki).
 
-You will use the method 'Post/activities' to create a new activity. But before you can do this, you need to investigate how to format your input object. This requires extensive configuration of your data.
+You will use the method `POST/activities` to create a new activity. But before you can do this, you need to investigate how to format your input object. This requires extensive configuration of your data.
 
 
 # Activity Type
 Before you post an Activity, you need to find out what type of Activity Type it will belong to.
-You can find the list of Activity Types via the method
+You can find the list of Activity Types via the method `GET/metadata/programs`.
