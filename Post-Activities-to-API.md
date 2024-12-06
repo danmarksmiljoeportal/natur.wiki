@@ -36,7 +36,9 @@ Data in activities are grouped into sub activities under which are then the regi
 * `name`: the name of the sub activity type.
 * `isMultiChoice`: when true, it means an activity can consist of multiple sub activities of this sub activity type.
 * `isLocationVisible`: when true, it means that a geometry object can be added to a subactivity of this type.
+* `isPoint`: when true and when IsLocationVisible is true it means that a geometry object can be added to a subactivity of this type.
 * `vbvid`: when it has a value, it means that this type of sub activity may only be added given a registration somewhere else in the activity has a specific value set. Read [this section](https://github.com/danmarksmiljoeportal/natur/wiki/Post-Activities-to-API#vbv-rules) to understand VBV rules in detail.
+
 
 
 
