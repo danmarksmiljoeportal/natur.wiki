@@ -1,4 +1,4 @@
-Please refer to Swagger for reference when we refer to methods in the API. List of Swagger enndpoints is [here](https://github.com/danmarksmiljoeportal/natur/wiki).
+Please refer to Swagger for reference when we refer to methods in the API. List of Swagger endpoints is [here](https://github.com/danmarksmiljoeportal/natur/wiki).
 
 You will use the method `POST/activities` to create a new activity. But before you can do this, you need to investigate how to format your input object. This requires extensive configuration of your data.
 
