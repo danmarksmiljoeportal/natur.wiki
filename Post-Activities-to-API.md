@@ -30,12 +30,13 @@ Contains general information of how data of activities of this activity type mus
 * `isShape`: activities require a main location geometry to be added. This attribute defines whether the geometry type of this location can be a polygon.
 
 ## Activity Type Definition - Sub Activity Object Attributes
-Data in activities are grouped into sub activities. Some data can be species directly on the sub activity object. 
+Data in activities are grouped into sub activities under which are then the registrations. Some data can also be specified directly on the sub activity object. 
 
-* `id`: the sub activity type identifier. You will need this when adding the sub activity object to explain the definition being used.
+* `id`: the sub activity type identifier. You will need this when adding the sub activity object to an activty to explain the definition being used.
 * `name`: the name of the sub activity type.
 * `isMultiChoice`: when true, it means an activity can consist of multiple sub activities of this sub activity type.
-* `isLocationVisible`: 
+* `isLocationVisible`: when true, it means that a geometry object can be added to a subactivity of this type.
+* `vbvid`: when it has a value, it means that this type of sub activity may only be added given a registration somewhere else in the activity has a specific value set. Read this section to understand VBV rules in detail.
 
 
 
