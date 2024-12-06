@@ -1,3 +1,5 @@
+The following page aims to support external parties who wish to transfer nature occurrence data to Naturdatabasen from an exising data repository. I.e. it is not intended for developers who wish to build up a new flexible data entry software that can support existing and future activity types. 
+
 Please refer to Swagger for reference when we refer to methods in the API. List of Swagger endpoints is [here](https://github.com/danmarksmiljoeportal/natur/wiki).
 
 You will use the method `POST/activities` to create a new activity. But before you can do this, you need to investigate how to format your input object. This requires extensive configuration of your data.
@@ -10,3 +12,7 @@ What you need is the `id` of active children programs. Fx.
 
 # Activity Type Definition
 Once you have found the `id` of the relevant activity type, you need to know how that activity type is configured.
+Insert the id into the method `GET/metadata/programs/{id}` and set includeActivityDefinitions=TRUE.
+You will now be presented with a definition of the object structure in which you can insert data.
+
+In the following, we will only explain those attributes that an external data provider will need. The definition contains attributes, which are relevant when building up a user interface for inserting data to the activity, but which will not be relevant when just needing to transfer data from an external data repository.
