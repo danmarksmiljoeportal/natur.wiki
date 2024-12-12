@@ -70,7 +70,7 @@ It is important that you understand VBV rules before you send in data, as it wil
 
 * `id`: the rule that is referenced on a regDef or a delAktDef
 * `name`: the name of the rule. Generally does not contain useful information.
-* `active`: whether or not the rule is in use. Currently not relavant as it is always true.
+* `active`: whether or not the rule is in use. Currently not relevant as it is always true.
 * `regDefinitionId`: we will look at the reg of this regDef to find the field whose value will decide whether the rule is applied or not.
 * `codeIds`: any of the values that the referenced regDefinitionId field must have to be applied.
 * `visible`: when true, it means that the field will be shown when the rule is applied (and else the field is hidden). When false, it means that the field will be hidden when the rule is applied (and else the field is shown).
