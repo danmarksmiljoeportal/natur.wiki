@@ -30,7 +30,7 @@ Contains general information of how data of activities of this activity type mus
 * `isShape`: activities require a main location geometry to be added. This attribute defines whether the geometry type of this location can be a polygon.
 
 ## Activity Type Definition - Sub Activity Object Attributes
-Data in activities are grouped into sub activities under which are then the registrations. Some data can also be specified directly on the sub activity object. 
+Data in activities (akts) are grouped into sub activities (delakts) under which are then the registrations (regs). The definition of what data can be attached to a sub activity (delAkts) are configured on a Sub Activity Definition (delAktDefs).
 
 * `id`: the sub activity type identifier. You will need this when adding the sub activity object to an activty to explain the definition being used.
 * `name`: the name of the sub activity type.
@@ -43,11 +43,11 @@ Data in activities are grouped into sub activities under which are then the regi
 * `vbvid`: when it has a value, it means that this type of sub activity may only be added given a registration somewhere else in the activity has a specific value set. Read [this section](https://github.com/danmarksmiljoeportal/natur/wiki/Post-Activities-to-API#vbv-rules) to understand VBV rules in detail.
 
 ## Activity Type Definition - Reg Definition Object Attributes
-Registrations are specific fields that collect data and belong to sub activities. The system supports 6 types of attributes. Label, Number, Code, Text, Species, Nature Type, and Location. Label does not collect data but is purely meant to present information in collection forms. Typically used as sub section headers or explanatory help text.
+Registration definitions (regDefs) are fields that collect data (regs) and that belong to sub activity definitions (DelAktDefs). The system supports 6 types of regDefs. Label, Number, Code, Text, Species, Nature Type, and Location. Label does not collect data but is purely meant to present information in collection forms. Typically used as sub section headers or explanatory help text.
 
-* `regTypeID`: defines the kind of data that can be entered into the registration. There are 6 possible regtypes. 0: Label, 1: NumReg, 2: KodeReg, 3: TxtReg, 4: ArtReg, 5: NatTypereg, 6: StedReg. The regType also decides which attributes on a reg that will be accepted. When an attribute can only be used with certain regTypes, we will tag them as fx "(RegType: 2,3)" meaning that this attribute is only used for KodeReg and TxtReg.
-* `id`: the registration definition identifier. You will need this when adding the registration object to a sub activity object to explain the definition being used (RegType: All).
-* `name`: the name of the reg definition type (RegType: All).
+* `regTypeID`: defines the kind of data that can be entered into the registration. There are 6 possible regtypes. 0: Label, 1: NumReg, 2: KodeReg, 3: TxtReg, 4: ArtReg, 5: NatTypereg. The regType also decides which attributes on a reg that will be accepted. When an attribute can only be used with certain regTypes, we will tag them below as fx "(RegType: 2,3)" meaning that this attribute is only used for KodeReg and TxtReg.
+* `id`: the registration definition identifier. You will need this when adding the registration object to a sub activity object to explain the definition being used (RegType: 0,1,2,3,4,5).
+* `name`: the name of the reg definition type (RegType: 0,1,2,3,4,5).
 * `unit`: The unit of measurement for data collected (RegType: 1).
 * `codeListId`: A reference to the list of possible codes that can be selected for a field (RegType: 2). You must use the method `GET/metadata/codes` in order to find out what the possible codes are for the list.
 * `speciesListTypeId`: A reference to possible species that can be selected for this field (RegType: 4). You must use the method `GET/metadata/species/search` in order to find out what the possible codes are for the list. Use it with the ListTypeId value and IncludeChildren=FALSE. 
@@ -57,7 +57,22 @@ Registrations are specific fields that collect data and belong to sub activities
 * `isFrequency`: when true, it means that user can add an integer to specify the number of occurrences of the species that was seen (RegType: 4). This setting is never used at the same time as `speciesFrequencyCodeListId` as they serve the same purpose but in different ways. The attributes `frequencyLabel` and `frequencyPostLabel` may offer additional information as to how this value is measured.
 * `natureTypeListId`: A reference to a list of nature types (RegType: 5). You must use the method `GET/metadata/natureTypes` in order to find out what the possible codes are for the list.
 * `isHidePercentShare`: When set to FALSE, it means that we allow collection of a percentage value together with the nature type registration (RegType: 5). The percentage value typically represents the percentage of the activity geometry that is covered by the chosen nature type.
-* `isOptional`: When set to FALSE, it means that this registration must contain a value before the activity is seen as completed. When not completed, it will be impossible to change the status of the activity to submitted (using method `POST/activities/{id}/status`).
+* `isOptional`: When set to FALSE, it means that this registration must contain a value before the activity is seen as completed (RegType: 1,2,3,4,5). When not completed, it will be impossible to change the status of the activity to submitted (using method `POST/activities/{id}/status`).
+* `isMultiChoice`: when true, it means that this registration definition can consist of multiple registrations (RegType: 1,2,3,4,5). I.e. for a species field it means that user can attach multiple species registrations.
+* `minimum`: the lowest allowed value (RegType: 1)
+* `maximum`: the highest allowed value (RegType: 1)
+* `decimals`: the highest number of allowed decimals (RegType: 1)
+* `defaultValue`: a forced value for a specific field. Usually used on species fields that must contain a specific species (RegType: 1,2,3,4,5).
+* `vbvid`: when it has a value, it means that this type of registration may only be added given a registration somewhere else in the activity has a specific value set (RegType: 0,1,2,3,4,5). Read [this section](https://github.com/danmarksmiljoeportal/natur/wiki/Post-Activities-to-API#vbv-rules) to understand VBV rules in detail.
+* `isPinpoint`: when set to TRUE, it means that this registration can contain pinpoint data, which consists of one ArtReg per species per pinpoint (RegType: 4). This setting overrides all other species specific settings.
+* `subActivityDefinitionId`: a reference to the DelAktDef that the RegDef defines the field for.
 
+# VBV (Visible by Value) Rules
+It is important that you understand VBV rules before you send in data, as it will restrict the delakts and regs that are allowed to be included in an activity. The logic of VBV rules are that regs (of certain regDefs) and delAkts (of certain DelAktDefs) are only allowed if the value of another reg in the activity is set to a specific value.
 
-# VBV Rules
+* `id`: the rule that is referenced on a regDef or a delAktDef
+* `name`: the name of the rule. Generally does not contain useful information.
+* `active`: whether or not the rule is in use. Currently not relavant as it is always true.
+* `regDefinitionId`: we will look at the reg of this regDef to find the field whose value will decide whether the rule is applied or not.
+* `codeIds`: any of the values that the referenced regDefinitionId field must have to be applied.
+* `visible`: when true, it means that the field will be shown when the rule is applied (and else the field is hidden). When false, it means that the field will be hidden when the rule is applied (and else the field is shown).
