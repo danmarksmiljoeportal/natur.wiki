@@ -43,12 +43,19 @@ Data in activities are grouped into sub activities under which are then the regi
 * `vbvid`: when it has a value, it means that this type of sub activity may only be added given a registration somewhere else in the activity has a specific value set. Read [this section](https://github.com/danmarksmiljoeportal/natur/wiki/Post-Activities-to-API#vbv-rules) to understand VBV rules in detail.
 
 ## Activity Type Definition - Reg Definition Object Attributes
-* `id`: the registration type identifier. You will need this when adding the registration object to a sub activity object to explain the definition being used.
-* `name`: the name of the reg definition type.
-* `regTypeID`: defines the kind of data that can be entered into the registration. The regType also decides which attributes on a reg that will be accepted. When an attribute can only be used with certain regTypes, we will tag them below as fx (RegType: 2,3)
+Registrations are specific fields that collect data and belong to sub activities. The system supports 6 types of attributes. Label, Number, Code, Text, Species, Nature Type, and Location.
+Label does not collect data but is purely meant to present information in collection forms. Typically used as sub section headers or explanatory help text.
 
-
-
+* `regTypeID`: defines the kind of data that can be entered into the registration. There are 6 possible regtypes. 0: Label, 1: NumReg, 2: KodeReg, 3: TxtReg, 4: ArtReg, 5: NatTypereg, 6: StedReg. The regType also decides which attributes on a reg that will be accepted. When an attribute can only be used with certain regTypes, we will tag them as fx "(RegType: 2,3)" meaning that this attribute is only used for KodeReg and TxtReg.
+* `id`: the registration definition identifier. You will need this when adding the registration object to a sub activity object to explain the definition being used (RegType: All).
+* `name`: the name of the reg definition type (RegType: All).
+* `unit`: The unit of measurement for data collected (RegType: 1).
+* `codeListId`: A reference to the list of possible codes that can be selected for a field (RegType: 2). You must use the method `GET/metadata/codes` in order to find out what the possible codes are for the specific codeList.
+* `speciesListTypeId`: A reference to possible species that can be selected for this field (RegType: 4). You must use the method `GET/metadata/species/search` in order to find out what the possible codes are for the specific codeList. Use it with the ListTypeId value and IncludeChildren=FALSE. 
+* `speciesTypeCodeListId`: A reference to a code list of additional information that can be attached to a species registration (RegType: 4). The label to explain what data is stored in this field is specified in attribute `typeCodeLabel`. You must use the method `GET/metadata/codes` in order to find out what the possible codes are for the specific codeList.
+* `speciesAreaCodeListId`: A reference to a code list of additional information that can be attached to a species registration (RegType: 4). The label to explain what data is stored in this field is specified in attribute `arealCodeLabel`. You must use the method `GET/metadata/codes` in order to find out what the possible codes are for the specific codeList.
+* `speciesFrequencyCodeListId`: A reference to a code list of additional information that can be attached to a species registration (RegType: 4). The labels to explain what data is stored in this field is specified in attributes `frequencyLabel` and `frequencyPostLabel`. You must use the method `GET/metadata/codes` in order to find out what the possible codes are for the specific codeList.
+* `isFrequency`: when true, it means that user can add an integer to specify the number of occurrences of the species that was seen (RegType: 4). This setting is never used at the same time as `speciesFrequencyCodeListId` as they serve the same purpose but in different ways. The attributes `frequencyLabel` and `frequencyPostLabel` may offer additional information as to how this value is measured.
 
 
 
