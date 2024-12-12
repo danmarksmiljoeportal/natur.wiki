@@ -15,9 +15,7 @@ Once you have found the `id` of the relevant activity type, you need to know how
 Insert the `id` into the method `GET/metadata/programs/{id}` and set `includeActivityDefinitions=TRUE`.
 You will now be presented with a definition of the object structure in which you can insert data.
 
-In the following, we will only explain those attributes that an external data provider will need to interpret. The definition contains attributes that developers will not need to understand as they are only relevant when building up a user interface for inserting data to the activity, but which will not be relevant when just needing to transfer data from an external data repository. 
-
-For attributes that are not explained in the following, we expect developers to just send _null_ or exclude from input.
+In the following, we will only explain those attributes that an external data provider needs to succesfully post data. The definition in the API contains several attributes that developers who merely wish to deliver data via the API will not need to understand as they are only relevant when building up a user interface. These attributes are not explained below as we expect developers to just send _null_ or exclude from input.
 
 ## Activity Type Definition - Core Object Attributes
 Contains general information of how data of activities of this activity type must be set up.
