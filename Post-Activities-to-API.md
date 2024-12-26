@@ -107,6 +107,7 @@ Reference to the inventors (people performing the occurrence data collection wor
 * `subActivityDefinitionId`: the sub activity definition (delaktdef) that defines what data is contained in the sub activity (delakt).
 * `noteText`:
 * `location`: you can only add location data to a delakt when the delaktdef allows it.
+
 ** `id`: set to 0 when creating.
 ** `name`:
 ** `shapeWkt`:
