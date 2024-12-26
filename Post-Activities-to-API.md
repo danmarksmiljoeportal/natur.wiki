@@ -110,6 +110,7 @@ Reference to the inventors (people performing the occurrence data collection wor
 ** `id`: set to 0 when creating.
 ** `name`:
 ** `shapeWkt`:
+
 * `s`:
 
 
