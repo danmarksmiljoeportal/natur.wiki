@@ -74,3 +74,43 @@ It is important that you understand VBV rules before you send in data, as it wil
 * `regDefinitionId`: we will look at the reg of this regDef to find the field whose value will decide whether the rule is applied or not.
 * `codeIds`: any of the values that the referenced regDefinitionId field must have to be applied.
 * `visible`: when true, it means that the field will be shown when the rule is applied (and else the field is hidden). When false, it means that the field will be hidden when the rule is applied (and else the field is shown).
+
+# Activity Objects
+Once you have understood the definition of the activity type that you wish to submit to the API, you can post data to the database as activities using the POST: /activities method. Below we explain the attributes of an activity object. We will only explain those necessary for external developers wishing to submit just basic activity objects. Attributes that are not explained below can be ignored.
+
+## Activity Core Object
+The main information of the activity that you wish to submit.
+
+* `startDateTime`:
+* `journalNumber`:
+* `noteText`:
+* `programId`:
+* `localGuid`:
+* `purposeId`:
+* `sourceId`:
+
+## Location Object
+Information of where the activity geographically has occurred.
+
+* `id`: set to 0 when creating.
+* `name`:
+* `shapeWkt`:
+
+## Inventor Objects
+Reference to the inventors (people performing the occurrence data collection work). To find the possible ids for this, you can use the method GET:/inventors with the user authority token as you will use to submit the activity.
+
+* `inventorIds`: Array of inventors on the activity
+
+## SubActivities Objects
+
+* `id`:
+* `subActivityDefinitionId`: the sub activity definition (delaktdef) that defines what data is contained in the sub activity (delakt).
+* `noteText`:
+* `location`: you can only add location data to a delakt when the delaktdef allows it.
+** `id`: set to 0 when creating.
+** `name`:
+** `shapeWkt`:
+* `s`:
+
+
+
