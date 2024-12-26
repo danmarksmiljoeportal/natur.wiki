@@ -81,38 +81,66 @@ Once you have understood the definition of the activity type that you wish to su
 ## Activity Core Object
 The main information of the activity that you wish to submit.
 
-* `startDateTime`:
-* `journalNumber`:
-* `noteText`:
-* `programId`:
-* `localGuid`:
-* `purposeId`:
-* `sourceId`:
+* `startDateTime`: date and time that the activity took place.
+* `journalNumber`: a string value when the activity has a related "journalnummer".
+* `noteText`: custom text added to explain the data in the activity.
+* `programId`: the id of the activity type that you wish to add data for. You choice will also decide what sub activities and registrations can be added to the activity.
+* `localGuid`: add a custom GUID.
+* `purposeId`: Indsamlingsformål. Vælg mellem: `1`: Novana; `2`: Kommunal besigtigelse; `3`: VVM-analyse; `4`: LIFE-projekt m.m.; `5`: Andre myndighedsdata; `6`: Øvrige data.
+* `sourceId`: ?
 
 ## Location Object
 Information of where the activity geographically has occurred.
 
 * `id`: set to 0 when creating.
-* `name`:
-* `shapeWkt`:
+* `name`: a name of the location.
+* `shapeWkt`: geometry of the location. ShapeWKT refers to the Well-Known Text (WKT) representation of geometric shapes. 
 
 ## Inventor Objects
 Reference to the inventors (people performing the occurrence data collection work). To find the possible ids for this, you can use the method GET:/inventors with the user authority token as you will use to submit the activity.
 
 * `inventorIds`: Array of inventors on the activity
 
-## SubActivities Objects
+## subActivities Objects
+What sub activity objects that can be added and how they are formatted is defined by the sub activity definition of the chosen ProgramID in the core object. Some sub activities are "multi", meaning that an activity can contain multiple objects with the same subActivityDefinitionId.
 
 * `id`:
 * `subActivityDefinitionId`: the sub activity definition (delaktdef) that defines what data is contained in the sub activity (delakt).
-* `noteText`:
-* `location`: you can only add location data to a delakt when the delaktdef allows it.
+* `noteText`: custom text added to explain the data in the sub activity.
+* `location`: you can only add location data to a delakt when the delaktdef allows it. `id`: set to 0 when creating. `name`: a name of the location. `shapeWkt`: geometry of the location. ShapeWKT refers to the Well-Known Text (WKT) representation of geometric shapes. 
 
-** `id`: set to 0 when creating.
-** `name`:
-** `shapeWkt`:
+## codeRegs Objects
+The data of regType=code added within the subactivity. The regDefinitionId must adhere to the allowed regdefs within the parent subActivityDefinitionId. When the regDef allows multi, you can also submit multiple objects with the same regDefId.
+* `id`: 
+* `regDefinitionId`: 
+* `codeId`: 
 
-* `s`:
+## natureTypeRegs Objects
+xxx
+* `id`: 
+* `regDefinitionId`: 
+* `natureTypeId`: 
+* `natureTypePercent`: 
 
+## numberRegs Objects
+xxx
+* `id`: 
+* `regDefinitionId`: 
+* `value`: 
 
+## speciesRegs Objects
+xxx
+* `id`: 
+* `regDefinitionId`: 
+* `speciesId`: 
+* `frequencyId`: 
+* `frequencyValue`: 
+* `areaCodeId`: 
+* `speciesRegTypeId`: 
+* `pinpoint`: 
 
+## textRegs Objects
+xxx
+* `id`:
+* `regDefinitionId`:
+* `value`:
