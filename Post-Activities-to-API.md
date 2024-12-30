@@ -108,34 +108,34 @@ What sub activity objects that can be added and how they are formatted is define
 The data of regType=code added within the subactivity. The regDefinitionId must adhere to the allowed regdefs within the parent subActivityDefinitionId. When the regDef allows multi, you can also submit multiple objects with the same regDefId.
 * `id`: set to 0 when creating. 
 * `regDefinitionId`: the reg definition (regdef) that defines what data is contained in the codeReg.
-* `codeId`: 
+* `codeId`: the codeID from the applied code list. See the regDef for what the legal codeID values are.
 
 ## natureTypeRegs Objects
-xxx
+What nature type data that can be added to the sub activity and how they are formatted is defined by the regDef definition of the sub activity definition. Some regDefs are "multi", meaning that the context sub activity can contain multiple objects with the same regDefinitionId.
 * `id`: set to 0 when creating.
 * `regDefinitionId`: the reg definition (regdef) that defines what data is contained in the natureTypeReg.
-* `natureTypeId`: 
-* `natureTypePercent`: 
+* `natureTypeId`: the natureTypeID from the applied nature type list definining the allowed nature types for this field. See the regDef for what the legal natureTypeID values are.
+* `natureTypePercent`: When percentage is allowed on the natureTypeReg, you can add a value from 0 to 100 to this attribute.
 
 ## numberRegs Objects
-xxx
+What numeric data that can be added to the sub activity and how they are formatted is defined by the regDef definition of the sub activity definition. Some regDefs are "multi", meaning that the context sub activity can contain multiple objects with the same regDefinitionId.
 * `id`: set to 0 when creating.
 * `regDefinitionId`: the reg definition (regdef) that defines what data is contained in the numberReg.
-* `value`: 
+* `value`: the number added to the field.
 
 ## speciesRegs Objects
-xxx
+What species data that can be added to the sub activity and how they are formatted is defined by the regDef definition of the sub activity definition. Some regDefs are "multi" or "pinpoint", meaning that the context sub activity can contain multiple objects with the same regDefinitionId.
 * `id`: set to 0 when creating.
 * `regDefinitionId`: the reg definition (regdef) that defines what data is contained in the speciesReg.
-* `speciesId`: 
-* `frequencyId`: 
-* `frequencyValue`: 
-* `areaCodeId`: 
-* `speciesRegTypeId`: 
-* `pinpoint`: 
+* `speciesId`: a reference to the species added to the field. See the regDef for what the legal species are.
+* `frequencyId`: the codeID from the applied code list definining frequency of occurrence of the species. See the regDef for what the legal codeID values are.
+* `frequencyValue`: A integer value when the regDef has specified that this attribute is applied for this regDef.
+* `areaCodeId`: the codeID from the applied code list definining custom information of the species. See the regDef for what the legal codeID values are.
+* `speciesRegTypeId`: the codeID from the applied code list definining custom information of the species. See the regDef for what the legal codeID values are.
+* `pinpoint`: when the regDef is defined as a Pinpoint field, you will need to add one speciesReg per pinpoint location of the reg. The allowed values are numbers from 1 to 16.
 
 ## textRegs Objects
-xxx
+What text data that can be added to the sub activity and how they are formatted is defined by the regDef definition of the sub activity definition. Some regDefs are "multi", meaning that the context sub activity can contain multiple objects with the same regDefinitionId.
 * `id`: set to 0 when creating.
 * `regDefinitionId`: the reg definition (regdef) that defines what data is contained in the textReg.
-* `value`:
+* `value`: the text added to the field.
