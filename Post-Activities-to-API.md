@@ -67,7 +67,6 @@ Registration definitions (regDefs) are fields that collect data (regs) and that 
 
 # VBV (Visible by Value) Rules
 It is important that you understand VBV rules before you send in data, as it will restrict the delakts and regs that are allowed to be included in an activity. The logic of VBV rules are that regs (of certain regDefs) and delAkts (of certain DelAktDefs) are only allowed if the value of another reg in the activity is set to a specific value.
-
 * `id`: the rule that is referenced on a regDef or a delAktDef
 * `name`: the name of the rule. Generally does not contain useful information.
 * `active`: whether or not the rule is in use. Currently not relevant as it is always true.
@@ -80,7 +79,6 @@ Once you have understood the definition of the activity type that you wish to su
 
 ## Activity Core Object
 The main information of the activity that you wish to submit.
-
 * `startDateTime`: date and time that the activity took place.
 * `journalNumber`: a string value when the activity has a related "journalnummer".
 * `noteText`: custom text added to explain the data in the activity.
@@ -91,47 +89,44 @@ The main information of the activity that you wish to submit.
 
 ## Location Object
 Information of where the activity geographically has occurred.
-
 * `id`: set to 0 when creating.
 * `name`: a name of the location.
 * `shapeWkt`: geometry of the location. ShapeWKT refers to the Well-Known Text (WKT) representation of geometric shapes. 
 
 ## Inventor Objects
 Reference to the inventors (people performing the occurrence data collection work). To find the possible ids for this, you can use the method GET:/inventors with the user authority token as you will use to submit the activity.
-
 * `inventorIds`: Array of inventors on the activity
 
 ## subActivities Objects
 What sub activity objects that can be added and how they are formatted is defined by the sub activity definition of the chosen ProgramID in the core object. Some sub activities are "multi", meaning that an activity can contain multiple objects with the same subActivityDefinitionId.
-
-* `id`:
+* `id`: set to 0 when creating.
 * `subActivityDefinitionId`: the sub activity definition (delaktdef) that defines what data is contained in the sub activity (delakt).
 * `noteText`: custom text added to explain the data in the sub activity.
 * `location`: you can only add location data to a delakt when the delaktdef allows it. `id`: set to 0 when creating. `name`: a name of the location. `shapeWkt`: geometry of the location. ShapeWKT refers to the Well-Known Text (WKT) representation of geometric shapes. 
 
 ## codeRegs Objects
 The data of regType=code added within the subactivity. The regDefinitionId must adhere to the allowed regdefs within the parent subActivityDefinitionId. When the regDef allows multi, you can also submit multiple objects with the same regDefId.
-* `id`: 
-* `regDefinitionId`: 
+* `id`: set to 0 when creating. 
+* `regDefinitionId`: the reg definition (regdef) that defines what data is contained in the codeReg.
 * `codeId`: 
 
 ## natureTypeRegs Objects
 xxx
-* `id`: 
-* `regDefinitionId`: 
+* `id`: set to 0 when creating.
+* `regDefinitionId`: the reg definition (regdef) that defines what data is contained in the natureTypeReg.
 * `natureTypeId`: 
 * `natureTypePercent`: 
 
 ## numberRegs Objects
 xxx
-* `id`: 
-* `regDefinitionId`: 
+* `id`: set to 0 when creating.
+* `regDefinitionId`: the reg definition (regdef) that defines what data is contained in the numberReg.
 * `value`: 
 
 ## speciesRegs Objects
 xxx
-* `id`: 
-* `regDefinitionId`: 
+* `id`: set to 0 when creating.
+* `regDefinitionId`: the reg definition (regdef) that defines what data is contained in the speciesReg.
 * `speciesId`: 
 * `frequencyId`: 
 * `frequencyValue`: 
@@ -141,6 +136,6 @@ xxx
 
 ## textRegs Objects
 xxx
-* `id`:
-* `regDefinitionId`:
+* `id`: set to 0 when creating.
+* `regDefinitionId`: the reg definition (regdef) that defines what data is contained in the textReg.
 * `value`:
