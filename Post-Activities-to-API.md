@@ -2,7 +2,7 @@ The following page aims to support external parties who wish to transfer nature 
 
 Please refer to Swagger for reference when we refer to methods in the API. List of Swagger endpoints is [here](https://github.com/danmarksmiljoeportal/natur/wiki).
 
-You will use the method `POST/activities` to create a new activity. But before you can do this, you need to investigate how to format your input object. This requires extensive configuration of your data.
+You will use the method `POST/activities/import` to create a new activity. But before you can do this, you need to investigate how to format your input object. This requires extensive configuration of your data.
 
 # Activity Type
 Before you post an Activity, you need to find out what type of Activity Type it will belong to.
@@ -84,8 +84,7 @@ The main information of the activity that you wish to submit.
 * `noteText`: custom text added to explain the data in the activity.
 * `programId`: the id of the activity type that you wish to add data for. You choice will also decide what sub activities and registrations can be added to the activity.
 * `localGuid`: add a custom GUID.
-* `purposeId`: Indsamlingsformål. Vælg mellem: `1`: Novana; `2`: Kommunal besigtigelse; `3`: VVM-analyse; `4`: LIFE-projekt m.m.; `5`: Andre myndighedsdata; `6`: Øvrige data.
-* `sourceId`: ?
+* `purposeId`: "Indsamlingsformål". Choose between: `1`: Novana; `2`: Kommunal besigtigelse; `3`: VVM-analyse; `4`: LIFE-projekt m.m.; `5`: Andre myndighedsdata; `6`: Øvrige data.
 
 ## Location Object
 Information of where the activity geographically has occurred.
