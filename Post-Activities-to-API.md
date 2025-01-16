@@ -14,6 +14,11 @@ What you need is the `id` of active children programs. Fx.
 Once you have found the `id` of the relevant activity type, you need to know how the activity type requires your activity object to be set up.
 Insert the `id` into the method `https://nature-api.miljoeportal.dk/metadata/activity-types/{id}` fx. `https://nature-api.miljoeportal.dk/metadata/activity-types/510`.
 
+`Other environments:`
+`UDV: `https://nature-api.udv.miljoeportal.dk/metadata/activity-types/{id}``
+`TEST: `https://nature-api.test.miljoeportal.dk/metadata/activity-types/{id}``
+`DEMO: `https://nature-api.demo.miljoeportal.dk/metadata/activity-types/{id}``
+
 You will now be presented with a definition of the object structure required to post data.
 
 In the following, we will only explain the attributes that an external data provider needs to succesfully post data. The definition in the API contains several attributes that developers - who merely wish to deliver data via the API - will not need to understand as they are only relevant when building up a user interface. These attributes are not explained below as we expect developers to just send _null_, ignore or exclude.
