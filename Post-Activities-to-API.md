@@ -81,7 +81,7 @@ It is important that you understand VBV rules before you send in data, as it wil
 * `visible`: when true, it means that the field will be shown when the rule is applied (and else the field is hidden). When false, it means that the field will be hidden when the rule is applied (and else the field is shown).
 
 # Activity Objects
-Once you have understood the definition of the activity type that you wish to submit to the API, you can post data to the database as activities using the `POST: /activities` method. 
+Once you have understood the definition of the activity type that you wish to submit to the API, you can post data to the database as activities using the `POST/activities/import` method. 
 
 We have generated a function you can call to get an example object. This object does not abide by the VBV and VVS rules, but does give an idea of how the structure of an activity for a specific ProgramID should look.
 
