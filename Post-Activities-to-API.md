@@ -14,9 +14,9 @@ What you need is the `id` of active children programs. Fx.
 Once you have found the `id` of the relevant activity type, you need to know how the activity type requires your activity object to be set up.
 Insert the `id` into the method `https://nature-api.miljoeportal.dk/metadata/activity-types/{id}` fx. `https://nature-api.miljoeportal.dk/metadata/activity-types/510`.
 
-> `Other environments:`
-> `UDV: https://nature-api.udv.miljoeportal.dk/metadata/activity-types/{id}`
-> `TEST: https://nature-api.test.miljoeportal.dk/metadata/activity-types/{id}`
+> `Other environments:`<br>
+> `UDV: https://nature-api.udv.miljoeportal.dk/metadata/activity-types/{id}`<br>
+> `TEST: https://nature-api.test.miljoeportal.dk/metadata/activity-types/{id}`<br>
 > `DEMO: https://nature-api.demo.miljoeportal.dk/metadata/activity-types/{id}`
 
 You will now be presented with a definition of the object structure required to post data.
