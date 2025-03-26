@@ -5,6 +5,7 @@ System rights depend on the roles and claim types that you bring along in your a
 | Type | Claim Type | Function |
 | -- | -- | -- |
 | Unique Account Key | unique_name | Used to uniquely identify your user account |
+| Unique Account Name | sub | Used to uniquely identify your user account |
 | Roles | role  | Used to grant you system rights |
 | CVR Number | vat | Used to identify organisation data you can edit |
 | User Name | name  | Used to show logged in user |
