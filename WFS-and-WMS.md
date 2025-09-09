@@ -33,7 +33,7 @@ Extract one record per positive occurrence registration from Naturdatabasen that
 
 ### WFS example of data
 https://naturdatabasen.miljoeportal.dk/dist/geo/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:ART_INVASIVEARTER&version=2.0.0
-https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:ART_INVASIVEARTER&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
+https://naturdatabasen.miljoeportal.dk/dist/geo/wms?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:ART_INVASIVEARTER&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
 
 ### Columns
 
@@ -61,7 +61,7 @@ Extract one record per positive occurrence registration from Naturdatabasen that
 
 ### WFS example of data
 https://naturdatabasen.miljoeportal.dk/dist/geo/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:ART_ROEDLISTEARTER&version=2.0.0
-https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:ART_ROEDLISTEARTER&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
+https://naturdatabasen.miljoeportal.dk/dist/geo/wms?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws::ART_ROEDLISTEARTER&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
 
 ### Columns
 
@@ -89,7 +89,7 @@ Extract one record per activity from Naturdatabasen that belongs to the Program 
 
 ### WFS example of data
 https://naturdatabasen.miljoeportal.dk/dist/geo/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:GEN_ARTSFUND_LN&version=2.0.0
-https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:GEN_ARTSFUND_LN&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
+https://naturdatabasen.miljoeportal.dk/dist/geo/wms?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:GEN_ARTSFUND_LN&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
 
 ### Columns
 
@@ -114,7 +114,7 @@ Extract one record per activity from Naturdatabasen that belongs to the Program 
 
 ### WFS example of data
 https://naturdatabasen.miljoeportal.dk/dist/geo/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:GEN_ARTSFUND_FL&version=2.0.0
-https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:GEN_ARTSFUND_FL&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
+https://naturdatabasen.miljoeportal.dk/dist/geo/wms?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:GEN_ARTSFUND_FL&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
 
 ### Columns
 
@@ -139,7 +139,7 @@ Extract one record per activity from Naturdatabasen that belongs to the Program 
 
 ### WFS example of data
 https://naturdatabasen.miljoeportal.dk/dist/geo/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:GEN_ARTSFUND_PKT&version=2.0.0
-https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:GEN_ARTSFUND_PKT&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
+https://naturdatabasen.miljoeportal.dk/dist/geo/wms?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:GEN_ARTSFUND_PKT&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
 
 ### Columns
 
@@ -164,7 +164,7 @@ Extract one record per activity from Naturdatabasen that belongs to the Program 
 
 ### WFS example of data
 https://naturdatabasen.miljoeportal.dk/dist/geo/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:KORTLAEG_LEVESTEDER_FL&version=2.0.0
-https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:KORTLAEG_LEVESTEDER_FL&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
+https://naturdatabasen.miljoeportal.dk/dist/geo/wms?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:KORTLAEG_LEVESTEDER_FL&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
 
 ### Columns
 
@@ -189,7 +189,7 @@ Extract one record per activity from Naturdatabasen that belongs to the Program 
 
 ### WFS example of data
 https://naturdatabasen.miljoeportal.dk/dist/geo/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:KORTLAEG_LEVESTEDER_PKT&version=2.0.0
-https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:KORTLAEG_LEVESTEDER_PKT&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
+https://naturdatabasen.miljoeportal.dk/dist/geo/wms?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:KORTLAEG_LEVESTEDER_PKT&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
 
 ### Columns
 
@@ -214,7 +214,7 @@ Extract one record per activity from Naturdatabasen that belongs to the Program 
 
 ### WFS example of data
 https://naturdatabasen.miljoeportal.dk/dist/geo/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:KORTLAEG_NATURTYPER_FL&version=2.0.0
-https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:KORTLAEG_NATURTYPER_FL&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
+https://naturdatabasen.miljoeportal.dk/dist/geo/wms?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:KORTLAEG_NATURTYPER_FL&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
 
 ### Columns
 
@@ -249,7 +249,7 @@ Extract one record per activity from Naturdatabasen that belongs to the Program 
 
 ### WFS example of data
 https://naturdatabasen.miljoeportal.dk/dist/geo/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:KORTLAEG_NATURTYPER_PKT&version=2.0.0
-https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:KORTLAEG_NATURTYPER_PKT&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
+https://naturdatabasen.miljoeportal.dk/dist/geo/wms?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:KORTLAEG_NATURTYPER_PKT&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
 
 ### Columns
 
@@ -283,7 +283,7 @@ Extract one record per activity from Naturdatabasen that belongs to the Program 
 
 ### WFS example of data
 https://naturdatabasen.miljoeportal.dk/dist/geo/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws::NAT_BESIGTIGELSER_FL&version=2.0.0
-https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:NAT_BESIGTIGELSER_FL&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
+https://naturdatabasen.miljoeportal.dk/dist/geo/wms?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:NAT_BESIGTIGELSER_FL&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
 
 ### Columns
 
@@ -318,7 +318,7 @@ Extract one record per activity from Naturdatabasen that belongs to the Program 
 
 ### WFS example of data
 https://naturdatabasen.miljoeportal.dk/dist/geo/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:NAT_BESIGTIGELSER_LN&version=2.0.0
-https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:NAT_BESIGTIGELSER_LN&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
+https://naturdatabasen.miljoeportal.dk/dist/geo/wms?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:NAT_BESIGTIGELSER_LN&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
 
 ### Columns
 
@@ -352,7 +352,7 @@ Extract one record per activity from Naturdatabasen that belongs to the Program 
 
 ### WFS example of data
 https://naturdatabasen.miljoeportal.dk/dist/geo/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:NAT_BESIGTIGELSER_PKT&version=2.0.0
-https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:NAT_BESIGTIGELSER_PKT&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
+https://naturdatabasen.miljoeportal.dk/dist/geo/wms?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:NAT_BESIGTIGELSER_PKT&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
 
 ### Columns
 
@@ -386,7 +386,7 @@ Extract one record per activity from Naturdatabasen that belongs to the Program 
 
 ### WFS example of data
 https://naturdatabasen.miljoeportal.dk/dist/geo/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:OVERVAAGN_BILAGSARTER_FL&version=2.0.0
-https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:OVERVAAGN_BILAGSARTER_FL&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
+https://naturdatabasen.miljoeportal.dk/dist/geo/wms?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:OVERVAAGN_BILAGSARTER_FL&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
 
 ### Columns
 
@@ -411,7 +411,7 @@ Extract one record per activity from Naturdatabasen that belongs to the Program 
 
 ### WFS example of data
 https://naturdatabasen.miljoeportal.dk/dist/geo/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:OVERVAAGN_BILAGSARTER_PKT&version=2.0.0
-https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:OVERVAAGN_BILAGSARTER_PKT&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
+https://naturdatabasen.miljoeportal.dk/dist/geo/wms?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:OVERVAAGN_BILAGSARTER_PKT&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
 
 ### Columns
 
@@ -436,7 +436,7 @@ Extract one record per activity from Naturdatabasen that belongs to the Program 
 
 ### WFS example of data
 https://naturdatabasen.miljoeportal.dk/dist/geo/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:OVERVAAGN_FUGLE_FL&version=2.0.0
-https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:OVERVAAGN_FUGLE_FL&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
+https://naturdatabasen.miljoeportal.dk/dist/geo/wms?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:OVERVAAGN_FUGLE_FL&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
 
 ### Columns
 
@@ -461,7 +461,7 @@ Extract one record per activity from Naturdatabasen that belongs to the Program 
 
 ### WFS example of data
 https://naturdatabasen.miljoeportal.dk/dist/geo/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:OVERVAAGN_FUGLE_PKT&version=2.0.0
-https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:OVERVAAGN_FUGLE_PKT&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
+https://naturdatabasen.miljoeportal.dk/dist/geo/wms?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:OVERVAAGN_FUGLE_PKT&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
 
 ### Columns
 
@@ -486,7 +486,7 @@ Extract one record per activity from Naturdatabasen that belongs to the Program 
 
 ### WFS example of data
 https://naturdatabasen.miljoeportal.dk/dist/geo/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:OVERVAAGN_FUGLE_LN&version=2.0.0
-https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:OVERVAAGN_FUGLE_LN&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
+https://naturdatabasen.miljoeportal.dk/dist/geo/wms?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:OVERVAAGN_FUGLE_LN&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
 
 ### Columns
 
@@ -511,7 +511,7 @@ Extract one record per activity from Naturdatabasen that belongs to the Program 
 
 ### WFS example of data
 https://naturdatabasen.miljoeportal.dk/dist/geo/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:OVERVAAGN_NATURTYPER_FL&version=2.0.0
-https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:OVERVAAGN_NATURTYPER_FL&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
+https://naturdatabasen.miljoeportal.dk/dist/geo/wms?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:OVERVAAGN_NATURTYPER_FL&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
 
 ### Columns
 
@@ -537,7 +537,7 @@ Extract one record per activity from Naturdatabasen that belongs to the Program 
 
 ### WFS example of data
 https://naturdatabasen.miljoeportal.dk/dist/geo/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:OVERVAAGN_NATURTYPER_PKT&version=2.0.0
-https://naturarealdatageo.miljoeportal.dk/geoserver/ows?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:OVERVAAGN_NATURTYPER_PKT&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
+https://naturdatabasen.miljoeportal.dk/dist/geo/wms?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:OVERVAAGN_NATURTYPER_PKT&CQL_Filter=OpdateretDato%3E=2024-10-03T00:00:00Z
 
 ### Columns
 
@@ -563,7 +563,7 @@ This view gets data from 2 the two tables: KORTLAEG_NATURTYPER_FL (Startdato >= 
 
 ### WFS example of data
 https://naturdatabasen.miljoeportal.dk/dist/geo/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:Naturmaessigt_Saerlig_Vaerdifuld_Skov_2016_2017_Offentlige_Arealer&version=2.0.0
-https://naturarealdatageo.udv.miljoeportal.dk/geoserver/ows?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:NATURMAESSIGT_SAERLIG_VAERDIFULD_SKOV_2016_2017_OFFENTLIGE_AREALER&CQL_Filter=OpdateretDato%3E=2020-10-03T00:00:00
+https://naturdatabasen.miljoeportal.dk/dist/geo/wms?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:NATURMAESSIGT_SAERLIG_VAERDIFULD_SKOV_2016_2017_OFFENTLIGE_AREALER&CQL_Filter=OpdateretDato%3E=2020-10-03T00:00:00
 
 ### Columns
 
@@ -597,7 +597,7 @@ This view gets data from 2 the two tables: KORTLAEG_NATURTYPER_FL (Startdato >= 
 
 ### WFS example of data
 https://naturdatabasen.miljoeportal.dk/dist/geo/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:Naturmaessigt_Saerlig_Vaerdifuld_Skov_2022_2024_Private_Arealer&version=2.0.0
-https://naturarealdatageo.udv.miljoeportal.dk/geoserver/ows?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:NATURMAESSIGT_SAERLIG_VAERDIFULD_SKOV_2022_2024_PRIVATE_AREALER&CQL_Filter=OpdateretDato%3E=2020-10-03T00:00:00
+https://naturdatabasen.miljoeportal.dk/dist/geo/wms?request=GetFeature&service=WFS&version=1.0.0&Typename=nature_ws:NATURMAESSIGT_SAERLIG_VAERDIFULD_SKOV_2022_2024_PRIVATE_AREALER&CQL_Filter=OpdateretDato%3E=2020-10-03T00:00:00
 
 ### Columns
 
