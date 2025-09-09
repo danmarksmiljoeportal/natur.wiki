@@ -34,7 +34,7 @@ You can learn more about using the REST service via Swagger or OpenAPI. You can 
 | PROD | Swagger | https://nature-api.miljoeportal.dk/swagger/index.html |
 | PROD | API Document | https://nature-api.miljoeportal.dk/openapi/ |
 | PROD | Report | https://naturereport.miljoeportal.dk/ |
-| PROD | Geoserver WFS/WMS | hhttps://naturdatabasen.miljoeportal.dk/dist/geo/ |
+| PROD | Geoserver WFS/WMS | https://naturdatabasen.miljoeportal.dk/dist/geo/ |
 
 
 
