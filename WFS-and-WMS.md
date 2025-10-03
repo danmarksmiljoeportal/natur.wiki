@@ -29,7 +29,7 @@ https://naturdatabasen.miljoeportal.dk/dist/geo/wms?request=GetFeature&service=W
 | Godkendt| bit | [dbo].[ART_BILAGSARTER].[Godkendt] | 
 
 ## Distribution Table: [ART_INVASIVEARTER]
-Extract one record per positive occurrence registration from Naturdatabasen that is specied to belong to the list "Invasive arter" AND where status is ("KS3 Godkendt" OR "KS3B Delgodkendt")..
+Extract one record per positive occurrence registration from Naturdatabasen that is specied to belong to the either list ("EU-listen" OR "Invasive arter") AND where status is ("KS3 Godkendt" OR "KS3B Delgodkendt").
 
 ### WFS example of data
 https://naturdatabasen.miljoeportal.dk/dist/geo/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:ART_INVASIVEARTER&version=2.0.0
