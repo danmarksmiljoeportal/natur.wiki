@@ -1,7 +1,7 @@
 Natur offers distribution tables that extract data from the main database and expose these in a simplified model to data consumers. These data consumers are e.g. geoserver (exposing the data as wfs/wms as well as "data banks" that offer ease access to large datasets). Below, we will explain each distribution table offered, where each column in each distribution table gets its data from, as well as how this data is consumed (especially how the geoserver filters the data for different themes).
 
 ## Distribution Table: [ART_BILAGSARTER]
-Extract one record per positive occurrence registration from Naturdatabasen that is specied to belong to the list "Bilagsarter".
+Extract one record per positive occurrence registration from Naturdatabasen that is specied to belong to one of the lists ("Habitatdirektivet - Bilag II" OR "Habitatdirektivet - Bilag IV" OR "Habitatdirektivet - Bilag V") AND where status is ("KS3 Godkendt" OR "KS3B Delgodkendt").
 
 ### WFS example of data
 https://naturdatabasen.miljoeportal.dk/dist/geo/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:ART_BILAGSARTER&version=2.0.0
@@ -29,7 +29,7 @@ https://naturdatabasen.miljoeportal.dk/dist/geo/wms?request=GetFeature&service=W
 | Godkendt| bit | [dbo].[ART_BILAGSARTER].[Godkendt] | 
 
 ## Distribution Table: [ART_INVASIVEARTER]
-Extract one record per positive occurrence registration from Naturdatabasen that is specied to belong to the list "Invasive arter".
+Extract one record per positive occurrence registration from Naturdatabasen that is specied to belong to the list "Invasive arter" AND where status is ("KS3 Godkendt" OR "KS3B Delgodkendt")..
 
 ### WFS example of data
 https://naturdatabasen.miljoeportal.dk/dist/geo/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:ART_INVASIVEARTER&version=2.0.0
@@ -57,7 +57,7 @@ https://naturdatabasen.miljoeportal.dk/dist/geo/wms?request=GetFeature&service=W
 | Godkendt| bit | [dbo].[ART_INVASIVEARTER].[Godkendt] | 
 
 ## Distribution Table: [ART_ROEDLISTEARTER]
-Extract one record per positive occurrence registration from Naturdatabasen that is specied to belong to the list "Rødlistearter".
+Extract one record per positive occurrence registration from Naturdatabasen that is specied to belong to the list "Rødlistearter" (either "Kritisk truet (CR)" OR "Truet (EN)" OR "Næsten truet (NT)" OR "Regionalt uddød (RE)" OR "Sårbar (VU)") AND where status is ("KS3 Godkendt" OR "KS3B Delgodkendt").
 
 ### WFS example of data
 https://naturdatabasen.miljoeportal.dk/dist/geo/wfs?&request=describeFeatureType&service=WFS&typeName=nature_ws:ART_ROEDLISTEARTER&version=2.0.0
