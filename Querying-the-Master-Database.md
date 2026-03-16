@@ -10,7 +10,8 @@ The "NFI skovstatistik" form is ProgID=1125 and it is identified by data in this
 
 If you want to extract all the answer sheets (instances of answering the form which in the system is called "aktivitet") for the activity type, you will use the following script:
 
-'SELECT * FROM [A02Akt].[Aktivitet] WHERE ProgID=1125'
+`SELECT * FROM [A02Akt].[Aktivitet] WHERE ProgID=1125`
+
 * To see the location and geometry of any activity of this activity type, use `SELECT * FROM [A01Sted].[Sted] WHERE StedID IN (SELECT StedID FROM [A02Akt].[Aktivitet] WHERE ProgID=1125)`
 
 # DelAktivitetDefinition and DelAktivitet
