@@ -1,6 +1,6 @@
 The following page is intended for users receiving a backup of the Naturdatabasen Master Database and using it to query relevant data for the "NFI skovstatistik" Activity Type ("form" for collecting data).
 
-#Activity Type and Activity
+# Activity Type and Activity
 
 First we will explain all the tables that have information about the form and how you can extract these "defintions".
 
@@ -13,7 +13,7 @@ If you want to extract all the answer sheets (instances of answering the form wh
 'SELECT * FROM [A02Akt].[Aktivitet] WHERE ProgID=1125'
 * To see the location and geometry of any activity of this activity type, use `SELECT * FROM [A01Sted].[Sted] WHERE StedID IN (SELECT StedID FROM [A02Akt].[Aktivitet] WHERE ProgID=1125)`
 
-#DelAktivitetDefinition and DelAktivitet
+# DelAktivitetDefinition and DelAktivitet
 
 The form contains a number of sections called [DelAktivitetDefinition]. The list of these can be extracted using this script.
 
@@ -30,7 +30,7 @@ When a user fills in fields of a section, an object called a DelAktivitet will b
 * DelAktDefID is a reference to the section to which the object belongs.
 * Bemaerk is a comment field in which the user may have added text.
 
-#RegDefs and Regs
+# RegDefs and Regs
 
 Within each section are a number of RegDefs (fields). To find all fields in a section, you need to extract the [DelAktDefID] from the relevant section (see table above) and insert into the following query. We used "Sampling Unit" section as example which has DelAktDefID=20690.
 
