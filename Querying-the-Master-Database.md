@@ -40,6 +40,7 @@ Within each section are a number of RegDefs (fields). To find all fields in a se
 
 `SELECT * FROM [C01Sys].[RegDefinition] WHERE DelAktDefID=20690`
 <img width="782" height="67" alt="image" src="https://github.com/user-attachments/assets/bc65a41d-4b50-43d3-92c5-e3e1693b652b" />
+
 * RegTypeID identifies what types of answers the fields allows. Options are:
 * * 1: NumReg - receives answers as numbers _(see more information on the definition via [C01Sys].[NumRegDef])_
 * * 2: KodeReg - multichoice field receiving answers from a definite list of options _(see more information on the definition via [C01Sys].[KodeRegDef])_
@@ -60,7 +61,9 @@ To extract answers from a KodeReg field for a specific RegDefID, you will fx use
 `SELECT * FROM [D01Data].[KodeReg] WHERE RegDefID=103672`
 
 <img width="721" height="119" alt="image" src="https://github.com/user-attachments/assets/6f7c547a-0fd4-4c82-8313-76a8a8e5ee94" />
+
 * To interpret the answered KodeID, use the following script: 
+
 `SELECT * FROM [C01Sys].[Kode] WHERE KodeID=4086602`
 
 To extract answers from a TxtReg field for a specific RegDefID, you will fx use the following script.
@@ -71,6 +74,7 @@ To extract answers from a ArtReg field for a specific RegDefID, you will fx use 
 `SELECT * FROM [D01Data].[ArtReg] WHERE RegDefID=103828`
 
 <img width="1377" height="121" alt="image" src="https://github.com/user-attachments/assets/4bf6de6e-3af0-4650-8a77-6f0beaaeba24" />
+
 * The type of species is found in column ArtID. To look up what species it is, use `SELECT * FROM [C02Art].[Art] WHERE ArtID=767`
 * If Hyppighed column has values, it means we collected additional information (count) of the species.
 * You can ignore most other columns as they are not used for this activity type.
