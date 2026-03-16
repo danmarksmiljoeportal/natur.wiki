@@ -27,7 +27,7 @@ The form contains a number of sections called [DelAktivitetDefinition]. The list
 When a user fills in fields of a section, an object called a DelAktivitet will be created to contain those answers. Get these using the following script.
 
 `SELECT * FROM [A02Akt].[DelAktivitet] WHERE DelAktDefID IN (SELECT DelAktDefID FROM [C01Sys].[DelAktivitetDefinition] WHERE ProgID=1125)`
-<img width="457" height="185" alt="image" src="https://github.com/user-attachments/assets/271ddc40-1801-479e-9254-e1a9b0c8f6e0" />
+<img width="457" height="185" alt="image" src="https://github.com/user-attachments/assets/271ddc40-1801-479e-9254-e1a9b0c8f6e0"/><br>
 
 * Use AktID to find out what specific answer sheet the answer object belongs to.
 * DelAktDefID is a reference to the section to which the object belongs.
