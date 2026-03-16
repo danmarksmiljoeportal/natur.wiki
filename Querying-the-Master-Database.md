@@ -52,11 +52,13 @@ So if you want to find out what answer was given to any fields within sections, 
 To extract answers from a NumReg field for a specific RegDefID, you will fx use the following script.
 
 `SELECT * FROM [D01Data].[NumReg] WHERE RegDefID=103710`
+
 <img width="458" height="129" alt="image" src="https://github.com/user-attachments/assets/ad4ebc25-b8fb-44c2-a604-5ac14cccf34b" />
 
 To extract answers from a KodeReg field for a specific RegDefID, you will fx use the following script.
 
 `SELECT * FROM [D01Data].[KodeReg] WHERE RegDefID=103672`
+
 <img width="721" height="119" alt="image" src="https://github.com/user-attachments/assets/6f7c547a-0fd4-4c82-8313-76a8a8e5ee94" />
 * To interpret the answered KodeID, use the following script: 
 `SELECT * FROM [C01Sys].[Kode] WHERE KodeID=4086602`
@@ -67,6 +69,7 @@ NOT RELEVANT AS "NFI skovstatistik" DOES NOT USE TXTREG
 To extract answers from a ArtReg field for a specific RegDefID, you will fx use the following script.
 
 `SELECT * FROM [D01Data].[ArtReg] WHERE RegDefID=103828`
+
 <img width="1377" height="121" alt="image" src="https://github.com/user-attachments/assets/4bf6de6e-3af0-4650-8a77-6f0beaaeba24" />
 * The type of species is found in column ArtID. To look up what species it is, use `SELECT * FROM [C02Art].[Art] WHERE ArtID=767`
 * If Hyppighed column has values, it means we collected additional information (count) of the species.
