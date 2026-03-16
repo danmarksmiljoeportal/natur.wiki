@@ -62,9 +62,7 @@ To extract answers from a KodeReg field for a specific RegDefID, you will fx use
 
 <img width="721" height="119" alt="image" src="https://github.com/user-attachments/assets/6f7c547a-0fd4-4c82-8313-76a8a8e5ee94" />
 
-* To interpret the answered KodeID, use the following script: 
-
-`SELECT * FROM [C01Sys].[Kode] WHERE KodeID=4086602`
+* To interpret the answered KodeID, use the following script: `SELECT * FROM [C01Sys].[Kode] WHERE KodeID=4086602`
 
 To extract answers from a TxtReg field for a specific RegDefID, you will fx use the following script.
 NOT RELEVANT AS "NFI skovstatistik" DOES NOT USE TXTREG
