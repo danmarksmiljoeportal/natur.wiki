@@ -19,6 +19,7 @@ If you want to extract all the answer sheets (instances of answering the form wh
 The form contains a number of sections called [DelAktivitetDefinition]. The list of these can be extracted using this script.
 
 `SELECT * FROM [C01Sys].[DelAktivitetDefinition] WHERE ProgID=1125`
+
 <img width="773" height="199" alt="image" src="https://github.com/user-attachments/assets/079a651d-f197-40e8-988d-3b2cbec0bc93" />
 
 * VBVID refers to rules that specify that the section is only available given certain answers have been given to certain fields in the form. Basically, it means that not all answer sheets have data for this section as the section is only shown in certain circumstances.
