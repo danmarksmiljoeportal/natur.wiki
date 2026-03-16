@@ -19,6 +19,7 @@ The form contains a number of sections called [DelAktivitetDefinition]. The list
 
 `SELECT * FROM [C01Sys].[DelAktivitetDefinition] WHERE ProgID=1125`
 <img width="773" height="199" alt="image" src="https://github.com/user-attachments/assets/079a651d-f197-40e8-988d-3b2cbec0bc93" />
+
 * VBVID refers to rules that specify that the section is only available given certain answers have been given to certain fields in the form. Basically, it means that not all answer sheets have data for this section as the section is only shown in certain circumstances.
 * MultiChoice=1 means that for one answer sheet, a user may answer the section multiple times. In pseudo technical terms, the class (section) may have more than one object for one answer sheet with multiple attributes for each object.
 
