@@ -10,6 +10,7 @@ System rights depend on the roles and claim types that you bring along in your a
 | CVR Number | vat | Used to identify organisation data you can edit |
 | User Name | name  | Used to show logged in user |
 | Mail | email | Used to send you information from system |
+| Client | client_id | Identifies the calling client application (API or Mobile) |
 
 ## Roles
 | Name | Rights |
