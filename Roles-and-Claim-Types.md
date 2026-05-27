@@ -23,8 +23,9 @@ System rights depend on the roles and claim types that you bring along in your a
 | miljoe_natur_indsamlingsformaal_kom | Ability to choose "Indsamlingsformål" options: Kommunal besigtigelse, VVM-analyse, LIFE-projekt m.m., Andre myndighedsdata, Øvrige data |
 | miljoe_natur_indsamlingsformaal_stat | Ability to choose "Indsamlingsformål" options: NOVANA, VVM-analyse, LIFE-projekt m.m., Andre myndighedsdata, Øvrige data |
 | miljoe_natur_indsamlingsformaal_ekstern | Ability to choose "Indsamlingsformål" options: VVM-analyse, Øvrige data |
-| miljoe_natur_indsamlingsformaal_nst | Ability to choose "Indsamlingsformål" options: VVM-analyse, LIFE-projekt m.m., Andre myndighedsdata, Øvrige data |
-| miljoe_natur_support_administration | Read only used for support purposes |
+| miljoe_natur_indsamlingsformaal_nst | Ability to choose "Indsamlingsformål" options: VVM-analyse, LIFE-projekt m.m., Andre myndighedsdata, Øvrige data | miljoe_natur_artslisten_taxon_admin | Ability for MST/SGAV to manage several admin features of the Admin site |
+| miljoe_natur_support_administration | Read only used for support purposes and access to DMP related admin pages|
+| 
 | miljoe_natur_naturdata_inventoer | Allows a user to manage inventors within organization |
 
 ## Super Role Conversion
